@@ -15,9 +15,9 @@ internal data class EggheadRelease(
 
 internal const val EGGHEAD_ARTWORK = "https://raw.githubusercontent.com/lincutto/MuhnPaceCloudstream/" +
     "e998a8b732cd90684e5cd368e8308c9fa4189daa/assets/egghead/episodes"
-// Stills for the One Pace Reverie and Wano 01–04 gap fills, pinned to the commit that added them.
-internal const val GAP_FILL_ARTWORK = "https://raw.githubusercontent.com/lincutto/MuhnPaceCloudstream/" +
-    "71818398402ecd6d3a3e6b8eef38fc7e787d8194/assets/expansion/episodes"
+// Stills for One Pace gap fills, pinned to the commit that added each one (artwork_commit in the review CSV).
+internal fun gapFillArtwork(commit: String) =
+    "https://raw.githubusercontent.com/lincutto/MuhnPaceCloudstream/$commit/assets/expansion/episodes"
 
 /** Every reviewed release the provider can play, keyed by "season/position". */
 internal val reviewedReleases: Map<String, EggheadRelease> by lazy { reviewedEggheadReleases + reviewedGapFillReleases }
@@ -34,18 +34,22 @@ internal data class ExpansionEpisode(
 
 /** Release facts only. Source approvals and availability are evaluated separately. */
 internal object ExpansionMetadata {
+    const val FISH_MAN_ISLAND_SEASON = 9
     const val REVERIE_SEASON = 15
     const val WANO_SEASON = 16
-    val seasonNames = mapOf(REVERIE_SEASON to "Reverie Arc", WANO_SEASON to "Wano Arc", 17 to "Egghead Arc")
+    val seasonNames = mapOf(FISH_MAN_ISLAND_SEASON to "Fish-Man Island Arc", REVERIE_SEASON to "Reverie Arc", WANO_SEASON to "Wano Arc", 17 to "Egghead Arc")
 
     private fun onePace(number: Int, title: String, vararg originals: Int) = onePace(17, number, title, *originals)
 
     private fun onePace(season: Int, number: Int, title: String, vararg originals: Int) =
         ExpansionEpisode(season, number, title, originals.toList(), SourceType.ONE_PACE)
 
-    // Muhn Pace never released Reverie or Wano 01–04. Coverage from onepace.net/en/watch#reverie and #wano.
-    // Wano positions equal edit numbers, so these sit directly before Muhn Pace Wano 05.
+    // Story Muhn Pace never released, or whose Muhn Pace file is gone. Coverage from onepace.net/en/watch.
+    // Fishman Island 03 replaces deleted Muhn Pace Fish-Man Island 03 (A7NRZuaf) in the slot it owned.
+    // Wano positions equal edit numbers: 01–04 sit before Muhn Pace Wano 05, and 63 replaces the deleted
+    // Muhn Pace Wano 71 (8ZxdEP7k, also 1034–1036). A live Muhn Pace edit in the same slot still wins.
     val gapFills = listOf(
+        onePace(FISH_MAN_ISLAND_SEASON, 1, "10,000 Meters Under the Sea", 526, 527),
         onePace(REVERIE_SEASON, 1, "The Fifth Emperor", 878, 879, 880),
         onePace(REVERIE_SEASON, 2, "A Beautiful World", 881, 882, 883, 884, 885),
         onePace(REVERIE_SEASON, 3, "The Empty Throne", 886, 887, 888, 889),
@@ -53,6 +57,7 @@ internal object ExpansionMetadata {
         onePace(WANO_SEASON, 2, "Seppuku", 892, 893, 894),
         onePace(WANO_SEASON, 3, "Amigasa Village", 894, 897),
         onePace(WANO_SEASON, 4, "Tsuru Returns the Favor", 898, 899),
+        onePace(WANO_SEASON, 63, "The Ham", 1034, 1035, 1036),
     )
 
     // Release order and original-anime coverage from onepace.net/en/watch#egghead.
@@ -92,4 +97,7 @@ internal object ExpansionMetadata {
 
     // Chronological: Reverie and early Wano precede Egghead.
     val episodes = gapFills + egghead
+
+    /** Gap fills standing in for a deleted Muhn Pace file. If that file is listed again, the Muhn Pace edit wins. */
+    val replacedMuhnPaceFiles = mapOf("$FISH_MAN_ISLAND_SEASON/1" to "A7NRZuaf", "$WANO_SEASON/63" to "8ZxdEP7k")
 }

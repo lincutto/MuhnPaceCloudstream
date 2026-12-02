@@ -1,9 +1,9 @@
 {
  "snapshot": "2026-12-02",
- "catalogue_edits": 310,
+ "catalogue_edits": 312,
  "catalogue_unavailable": [
-  "Fish-Man Island: Muhn Pace 10,000 Meters Under the Sea (A7NRZuaf, 526–527)",
-  "Wano: Muhn Pace Robin and Her Friends (8ZxdEP7k, 1034–1036)"
+  "Fish-Man Island: Muhn Pace 10,000 Meters Under the Sea (A7NRZuaf, 526–527) — replaced by One Pace 10,000 Meters Under the Sea",
+  "Wano: Muhn Pace Robin and Her Friends (8ZxdEP7k, 1034–1036) — replaced by One Pace The Ham"
  ],
  "arcs": [
   {
@@ -4501,14 +4501,15 @@
    "one_pace_edits": 24,
    "one_pace_dub_edits": 3,
    "catalogue_projects": [
-    "Muhn Pace"
+    "Muhn Pace",
+    "One Pace"
    ],
-   "catalogue_edits": 22,
+   "catalogue_edits": 23,
    "unavailable_catalogue_edits": [
     "Muhn Pace 10,000 Meters Under the Sea (A7NRZuaf)"
    ],
-   "missing_story": "523–527",
-   "missing_count": 5,
+   "missing_story": "523–525",
+   "missing_count": 3,
    "unedited_story": "—",
    "missing_one_pace_edits": [
     {
@@ -4523,35 +4524,23 @@
       "720p"
      ],
      "file_id": "dr8q6iT7"
-    },
+    }
+   ],
+   "partial_one_pace_edits": [
     {
      "release": "One Pace Fishman Island 02",
      "title": "Adventure in the Deep Sea",
      "anime": "524–526",
-     "state": "missing",
-     "uncovered": "524–526",
+     "state": "partial",
+     "uncovered": "524–525",
      "english_dub": [
       "1080p",
       "480p",
       "720p"
      ],
      "file_id": "9hay35NS"
-    },
-    {
-     "release": "One Pace Fishman Island 03",
-     "title": "10,000 Meters Under the Sea",
-     "anime": "526–527",
-     "state": "missing",
-     "uncovered": "526–527",
-     "english_dub": [
-      "1080p",
-      "480p",
-      "720p"
-     ],
-     "file_id": "aEb7DHcf"
     }
    ],
-   "partial_one_pace_edits": [],
    "integrable": [
     {
      "release": "One Pace Fishman Island 01",
@@ -4565,32 +4554,6 @@
       "720p"
      ],
      "file_id": "dr8q6iT7"
-    },
-    {
-     "release": "One Pace Fishman Island 02",
-     "title": "Adventure in the Deep Sea",
-     "anime": "524–526",
-     "state": "missing",
-     "uncovered": "524–526",
-     "english_dub": [
-      "1080p",
-      "480p",
-      "720p"
-     ],
-     "file_id": "9hay35NS"
-    },
-    {
-     "release": "One Pace Fishman Island 03",
-     "title": "10,000 Meters Under the Sea",
-     "anime": "526–527",
-     "state": "missing",
-     "uncovered": "526–527",
-     "english_dub": [
-      "1080p",
-      "480p",
-      "720p"
-     ],
-     "file_id": "aEb7DHcf"
     }
    ],
    "no_english_dub": [],
@@ -4706,12 +4669,12 @@
     "Muhn Pace",
     "One Pace"
    ],
-   "catalogue_edits": 54,
+   "catalogue_edits": 55,
    "unavailable_catalogue_edits": [
     "Muhn Pace Robin and Her Friends (8ZxdEP7k)"
    ],
-   "missing_story": "957–1028, 1031–1036",
-   "missing_count": 78,
+   "missing_story": "957–1028, 1031–1033",
+   "missing_count": 75,
    "unedited_story": "—",
    "missing_one_pace_edits": [
     {
@@ -5099,35 +5062,23 @@
       "720p"
      ],
      "file_id": "xPKYVsvY"
-    },
+    }
+   ],
+   "partial_one_pace_edits": [
     {
      "release": "One Pace Wano 62",
      "title": "Anarchy in the BM (Big Mom)",
      "anime": "1032–1034",
-     "state": "missing",
-     "uncovered": "1032–1034",
+     "state": "partial",
+     "uncovered": "1032–1033",
      "english_dub": [
       "1080p",
       "480p",
       "720p"
      ],
      "file_id": "TUDvhULR"
-    },
-    {
-     "release": "One Pace Wano 63",
-     "title": "The Ham",
-     "anime": "1034–1036",
-     "state": "missing",
-     "uncovered": "1034–1036",
-     "english_dub": [
-      "1080p",
-      "480p",
-      "720p"
-     ],
-     "file_id": "BA1YiBCW"
     }
    ],
-   "partial_one_pace_edits": [],
    "integrable": [
     {
      "release": "One Pace Wano 31",
@@ -5514,32 +5465,6 @@
       "720p"
      ],
      "file_id": "xPKYVsvY"
-    },
-    {
-     "release": "One Pace Wano 62",
-     "title": "Anarchy in the BM (Big Mom)",
-     "anime": "1032–1034",
-     "state": "missing",
-     "uncovered": "1032–1034",
-     "english_dub": [
-      "1080p",
-      "480p",
-      "720p"
-     ],
-     "file_id": "TUDvhULR"
-    },
-    {
-     "release": "One Pace Wano 63",
-     "title": "The Ham",
-     "anime": "1034–1036",
-     "state": "missing",
-     "uncovered": "1034–1036",
-     "english_dub": [
-      "1080p",
-      "480p",
-      "720p"
-     ],
-     "file_id": "BA1YiBCW"
     }
    ],
    "no_english_dub": [],
@@ -5610,7 +5535,7 @@
   {
    "season": "Wano",
    "after": "Muhn Pace Enma",
-   "before": "Muhn Pace Robin and Her Friends",
+   "before": "One Pace The Ham",
    "missing_story": "957–1028, 1031–1033"
   }
  ],

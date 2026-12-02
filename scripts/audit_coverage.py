@@ -149,8 +149,13 @@ def audit():
                       for f in index if not f["in_catalogue"]]
     extras = [dict(collection=c["title"], **x) for c in live.values() for x in c["unreviewed_extra"]
               if x["file_id"] not in listed and x["file_id"] not in {u["file_id"] for u in unincorporated}]
+    def replacement(lost):
+        """A live edit of the same story that the provider shows while the lost file is gone."""
+        same = [e for e in edits if e["available"] and e["episodes"] == lost["episodes"] and e is not lost]
+        return f" — replaced by {same[0]['project']} {same[0]['title']}" if same else " — not replaced"
     return dict(snapshot=SNAPSHOT, catalogue_edits=len(edits),
-                catalogue_unavailable=[f"{SEASON_NAMES[e['season']]}: {e['project']} {e['title']} ({e['file_id']}, {label(e['episodes'])})"
+                catalogue_unavailable=[f"{SEASON_NAMES[e['season']]}: {e['project']} {e['title']} ({e['file_id']}, "
+                                       f"{label(e['episodes'])}){replacement(e)}"
                                        for e in edits if not e["available"]],
                 arcs=arcs, gaps_between_edits=joins, duplicate_coverage=duplicates,
                 non_story_episodes_in_catalogue=label(extra),

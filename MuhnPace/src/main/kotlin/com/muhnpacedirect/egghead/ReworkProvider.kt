@@ -41,10 +41,10 @@ internal class ReworkProvider(
         url: String,
         filesByCollection: Map<String, JSONArray>,
     ): TvSeriesLoadResponse? = super.seriesFromFiles(url, filesByCollection)?.apply {
-        plot = "${SeriesCatalogue.DESCRIPTION} Reverie and the opening of Wano use One Pace edits. " +
+        plot = "${SeriesCatalogue.DESCRIPTION} One Pace edits cover Reverie, the opening of Wano and Muhn Pace edits that were deleted. " +
             "Egghead features One Pace, Kuma Cut and Shaved Egghead edits."
         // Gap fills join existing seasons, so the combined list is sorted into viewing order.
-        episodes = (episodes.mapNotNull { legacy ->
+        val legacyEpisodes = episodes.mapNotNull { legacy ->
             val fileId = legacy.data.substringAfterLast('/')
             // Only this reviewed second copy of Fish-Man edit 15 is hidden.
             if (fileId == FISHMAN_DUPLICATE) return@mapNotNull null
@@ -63,7 +63,10 @@ internal class ReworkProvider(
                     episode = edit.editNumber
                 }
             }
-        } + expansionByUrl.map { (route, story) ->
+        }
+        episodes = (legacyEpisodes + expansionByUrl.filterValues { story ->
+            !supersededByLegacy(story, legacyEpisodes)
+        }.map { (route, story) ->
             val release = reviewedReleases[story.key]
             newEpisode(route) {
                 season = story.season
@@ -74,6 +77,14 @@ internal class ReworkProvider(
             }
         }).sortedWith(compareBy({ it.season }, { it.episode }))
         seasonNames = arcNames.toSortedMap().map { (season, title) -> SeasonData(season, title, displaySeason = null) }
+    }
+
+    private fun supersededByLegacy(story: ExpansionEpisode, legacy: List<Episode>): Boolean {
+        val replaced = ExpansionMetadata.replacedMuhnPaceFiles[story.key]
+        return legacy.any {
+            (it.season == story.season && it.episode == story.number) ||
+                (replaced != null && it.data.substringAfterLast('/') == replaced)
+        }
     }
 
     private fun titleWithCoverage(title: String, numbers: List<Int>): String {

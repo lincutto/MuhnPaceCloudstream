@@ -78,7 +78,7 @@ class ReworkProviderTest {
         }
         assertEquals(catalogue.availableEpisodes.map { it.key }.toSet(), reviewedReleases.keys)
         assertEquals(30, reviewedEggheadReleases.values.map { it.file.id }.toSet().size)
-        assertEquals(37, reviewedReleases.values.map { it.file.id }.toSet().size)
+        assertEquals(39, reviewedReleases.values.map { it.file.id }.toSet().size)
     }
 
     @Test
@@ -266,8 +266,13 @@ class ReworkProviderTest {
             subset[list] = JSONArray((0 until rows.length()).map(rows::getJSONObject).filter { it.getString("id") != missing })
         }
         val reduced = provider.savedSeries(subset)
+        // The deleted Fish-Man Island 03 is replaced in its own slot by One Pace; nothing else moves.
+        val fishMan03 = "${provider.seriesUrl}/9/1"
         assertEquals(result.episodes.filterNot { it.data.substringAfterLast('/') in setOf("6dQ6oqti", "A7NRZuaf") },
-            reduced.episodes)
+            reduced.episodes.filterNot { it.data == fishMan03 })
+        val replacement = reduced.episodes.single { it.data == fishMan03 }
+        assertEquals(result.episodes.single { it.data.endsWith("/A7NRZuaf") }.let { it.season to it.episode },
+            replacement.season to replacement.episode)
     }
 
     @Test
@@ -402,7 +407,7 @@ class ReworkProviderTest {
             assertEquals(id, release.file.id)
             assertEquals(SourceType.ONE_PACE, release.file.type)
             assertEquals(setOf("en"), release.file.audioTracks)
-            assertEquals("$GAP_FILL_ARTWORK/$id.jpg", ep.posterUrl)
+            assertEquals("${gapFillArtwork(REVERIE_WANO_STILLS)}/$id.jpg", ep.posterUrl)
             assertEquals(release.synopsis, ep.description)
             assertTrue(release.releaseName.endsWith(ep.name!!.substringBefore(" • ")))
         }
@@ -415,6 +420,42 @@ class ReworkProviderTest {
         val covered = fills.flatMap { reviewedGapFillReleases.getValue("${it.season}/${it.episode}").file.originalEpisodes }
         // One Pace omits filler episodes 895–896 from Wano 03.
         assertEquals((878..899).toSet() - setOf(895, 896), covered.toSet())
+    }
+
+    @Test
+    fun deletedMuhnPaceEditsAreReplacedByOnePaceOnlyWhileTheirFilesAreGone() = runBlocking {
+        val provider = ReworkProvider()
+        val full = provider.savedSeries().episodes
+        val fillRoutes = setOf("${provider.seriesUrl}/9/1", "${provider.seriesUrl}/16/63")
+        // While Pixeldrain still lists the Muhn Pace files, they win and the One Pace edits stay hidden.
+        assertTrue(full.none { it.data in fillRoutes })
+        val gone = setOf("A7NRZuaf", "8ZxdEP7k")
+        val live = savedFiles.mapValues { (_, rows) ->
+            JSONArray((0 until rows.length()).map(rows::getJSONObject).filter { it.getString("id") !in gone })
+        }
+        val episodes = provider.savedSeries(live).episodes
+        assertEquals(310, episodes.size)
+        assertEquals(full.filterNot { it.data.substringAfterLast('/') in gone }, episodes.filterNot { it.data in fillRoutes })
+        assertEquals(episodes.sortedWith(compareBy({ it.season }, { it.episode })), episodes)
+        val fishMan = episodes.single { it.data == "${provider.seriesUrl}/9/1" }
+        val ham = episodes.single { it.data == "${provider.seriesUrl}/16/63" }
+        assertEquals("10,000 Meters Under the Sea • Episodes 526–527", fishMan.name)
+        assertEquals(9 to 1, fishMan.season to fishMan.episode)
+        assertEquals("The Ham • Episodes 1034–1036", ham.name)
+        assertEquals(16 to 63, ham.season to ham.episode)
+        for ((ep, id) in listOf(fishMan to "aEb7DHcf", ham to "BA1YiBCW")) {
+            val release = reviewedGapFillReleases.getValue("${ep.season}/${ep.episode}")
+            assertEquals(id, release.file.id)
+            assertEquals(SourceType.ONE_PACE, release.file.type)
+            assertEquals(setOf("en"), release.file.audioTracks)
+            assertEquals(1080, release.file.quality)
+            assertEquals("${gapFillArtwork(REPLACEMENT_STILLS)}/$id.jpg", ep.posterUrl)
+            assertEquals(release.synopsis, ep.description)
+        }
+        // Viewing order: Fish-Man Island 03 opens season 9; The Ham follows Muhn Pace Wano 30 and precedes Wano 72.
+        val wano = episodes.filter { it.season == 16 }.map { it.episode }
+        assertEquals((1..30).toList() + 63 + (72..95), wano)
+        assertEquals(1, episodes.filter { it.season == 9 }.minOf { it.episode!! })
     }
 
     @Test
@@ -451,3 +492,6 @@ class ReworkProviderTest {
         assertEquals("b396740f0b72951c7676958674dc60e34e418a6852b8dbf0aec60c602c5ef082", firstFile.sha256)
     }
 }
+
+private const val REVERIE_WANO_STILLS = "71818398402ecd6d3a3e6b8eef38fc7e787d8194"
+private const val REPLACEMENT_STILLS = "edcbb63f605fd063160715b7fbb13825ccbd1d09"

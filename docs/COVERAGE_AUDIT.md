@@ -46,22 +46,28 @@ Muhn Pace and One Pace number Wano edits identically: Muhn Pace Wano 16 correspo
 Cloudstream orders seasons by number, and no number fits between Whole Cake Island (14) and Wano (15). The owner chose these changes:
 
 - **Season 15 becomes *Reverie Arc*. Wano moves to season 16.**
-- **Wano positions equal Wano edit numbers:** One Pace 1–4, Muhn Pace 5–30 and Muhn Pace 71–95. Positions 31–70 stay free for the missing middle of Wano, so filling it later will not renumber anything.
+- **Wano positions equal Wano edit numbers:** One Pace 1–4, Muhn Pace 5–30, One Pace 63 and Muhn Pace 72–95. The other positions from 31 to 70 stay free for the missing middle of Wano, so filling it later will not renumber anything.
 
 Cloudstream keys resume history on season and episode position, so saved Wano progress from v8 will not line up after this update. Cloudstream may show stale v8 progress from Wano positions 1–3 on Reverie 1–3.
 
 ## Remaining gaps, by priority
 
-### 1. Missing now in production (edits deleted from Pixeldrain)
+### 1. Edits deleted from Pixeldrain (fixed on this branch)
 
-| Original episodes | Lost edit | Replacement available |
-| --- | --- | --- |
-| 1034–1036 | Muhn Pace Wano 71 *Robin and Her Friends* (`8ZxdEP7k`), `not_found` since v8 | One Pace Wano 63 *The Ham*, 1080p English dub (`BA1YiBCW`, live) |
-| 526–527 | Muhn Pace Fish-Man Island 03 *10,000 Meters Under the Sea* (`A7NRZuaf`), `not_found` | One Pace Fishman Island 03, 1080p English dub (`aEb7DHcf`) |
+Production v8 still lists these two Muhn Pace edits, but their files are gone, so the stories are missing there. This branch replaces them with the matching One Pace English-dub edit.
+
+| Original episodes | Lost edit | Replacement | Position |
+| --- | --- | --- | --- |
+| 526–527 | Muhn Pace Fish-Man Island 03 *10,000 Meters Under the Sea* (`A7NRZuaf`) | One Pace Fishman Island 03 *10,000 Meters Under the Sea*, 1080p (`aEb7DHcf`) | 9/1, the slot the Muhn Pace edit held |
+| 1034–1036 | Muhn Pace Wano 71 *Robin and Her Friends* (`8ZxdEP7k`) | One Pace Wano 63 *The Ham*, 1080p (`BA1YiBCW`) | 16/63, its One Pace edit number |
+
+Both replacements have one AAC track tagged und. Whisper identified spoken English at 240 s and 540 s, scoring 0.97. Hashes, sizes and durations are in [`research/gap-fill-fan-edits.csv`](research/gap-fill-fan-edits.csv). Each has its own still, and neither still is a near-duplicate of any other (dHash > 5). The synopses are original text, checked against the episode summaries.
+
+The provider shows a replacement only while the Muhn Pace file it stands in for is absent from the live Pixeldrain list (`ExpansionMetadata.replacedMuhnPaceFiles`). If Muhn Pace re-uploads either file under the same id, the Muhn Pace edit returns and the One Pace edit is hidden, so the story is never listed twice. Saved progress on the old Muhn Pace Wano 71 position does not carry over to Wano 63.
 
 ### 2. Middle of Wano: 957–1033 (the largest gap)
 
-Muhn Pace Wano 31–67 is not in the index, and Wano 68–70 are listed but deleted. One Pace has English dubs for Wano 31–39 at 720p only (they sit in the 1080p list) and for 40–62 at 1080p. With Wano 63 above, this would fill 957–1036 in full. Positions 31–63 are already reserved.
+Muhn Pace Wano 31–67 is not in the index, and Wano 68–70 are listed but deleted. One Pace has English dubs for Wano 31–39 at 720p only (they sit in the 1080p list) and for 40–62 at 1080p. These would fill 957–1033 up to Wano 63 *The Ham*. Positions 31–62 are already reserved.
 
 ### 3. Arc openings and endings, where One Pace already had a dub
 
@@ -72,7 +78,7 @@ Muhn Pace Wano 31–67 is not in the index, and Wano 68–70 are listed but dele
 | Post-Enies Lobby | 313–322 | Post-Enies Lobby 01–04, 1080p (Muhn Pace 01–03 are deleted) |
 | Post-War | 490–509 | Post-War 01–06, 720p |
 | Return to Sabaody | 517–522 | Return to Sabaody 01–03, 720p |
-| Fish-Man Island | 523–526 | Fishman Island 01–02, 1080p (Muhn Pace 01–02 are deleted) |
+| Fish-Man Island | 523–525 | Fishman Island 01–02, 1080p (Muhn Pace 01–02 are deleted) |
 
 ### 4. Before Enies Lobby: episodes 1–262
 
@@ -89,7 +95,7 @@ The catalogue starts at Enies Lobby. One Pace has English dubs for every arc fro
 - **Duplicates:** none. The Fish-Man Island 15 copy from the group-shot list is still hidden. Episodes that two consecutive edits share are split episodes.
 - **Non-story episodes the editor kept:** 466 (Marineford) and 1084 (Muhn Pace *Wano 94 - Filler*). Both are intentional.
 - **Partial units (mapping artefacts, not missing story):** Enies Lobby 15 (291–292), Enies Lobby 23 (308–309, which is real and listed above), Post-Enies Lobby 02 (315–316), Post-War 06 (507–509) and the *If You Could Go Anywhere…* special (453, 455–456).
-- **Arcs that look populated but are not complete:** Enies Lobby starts at edit 11, Post-Enies Lobby has 2 of 6 One Pace units, Post-War has 2 of 8, Fish-Man Island has lost edit 03 and never had 01–02, and Wano has lost edit 71 and lacks 31–70.
+- **Arcs that look populated but are not complete:** Enies Lobby starts at edit 11, Post-Enies Lobby has 2 of 6 One Pace units, Post-War has 2 of 8, Fish-Man Island has no edits 01–02 (523–525), and Wano lacks 31–62.
 
 ## Re-running the audit
 

@@ -11,11 +11,11 @@ REVIEW = ROOT / "docs/research/egghead-fan-edits.csv"
 GAP_REVIEW = ROOT / "docs/research/gap-fill-fan-edits.csv"
 GAP_MANIFEST = ROOT / "assets/expansion/manifest.json"
 # Seasons a gap-fill edit may occupy. Legacy Muhn Pace seasons 1-14 are never written here.
-GAP_SEASONS = {15: "Reverie", 16: "Wano"}
+GAP_SEASONS = {9: "Fishman Island", 15: "Reverie", 16: "Wano"}
 ANIME_TITLES = ROOT / "metadata/egghead-original-anime-titles.csv"
 WANO_REVIEW = ROOT / "metadata/wano-act-3-coverage.json"
 WANO_BASELINE = ROOT / "metadata/phase4b/season-16.json"
-COLLECTION_TYPES = {"nKaeVsMp": "ONE_PACE", "ef1wn8dY": "COMMUNITY_EDIT", "Cp4KrdKb": "ONE_PACE", "NADiYYhV": "ONE_PACE"}
+COLLECTION_TYPES = {"nKaeVsMp": "ONE_PACE", "ef1wn8dY": "COMMUNITY_EDIT", "Cp4KrdKb": "ONE_PACE", "NADiYYhV": "ONE_PACE", "5Z489ko1": "ONE_PACE"}
 
 
 def kotlin_string(text):
@@ -67,10 +67,11 @@ def gap_fill_releases(seen_files):
             season, slot = int(row["season"]), int(row["position"])
             file_id, digest = row["pixeldrain_file_id"], row["published_sha256"]
             synopsis, height = row["synopsis"].strip(), int(row["video_height"])
+            commit = row["artwork_commit"]
             key = f"{season}/{slot}"
             if (GAP_SEASONS.get(season) != row["arc"] or slot <= 0 or key in keys or file_id in seen_files
                     or not re.fullmatch(r"[A-Za-z0-9_-]{1,64}", file_id) or not re.fullmatch(r"[a-f0-9]{64}", digest)
-                    or not synopsis or height <= 0 or "[En Dub]" not in row["filename"]
+                    or not re.fullmatch(r"[a-f0-9]{40}", commit) or not synopsis or height <= 0 or "[En Dub]" not in row["filename"]
                     or stills.get(file_id, {}).get("file") != f"assets/expansion/episodes/{file_id}.jpg"):
                 raise ValueError(f"Incomplete or duplicate reviewed gap fill at {key}")
             keys.add(key)
@@ -80,7 +81,8 @@ def gap_fill_releases(seen_files):
             entries.append(f'    "{key}" to EggheadRelease(\n'
                            f'        ApprovedFile(SourceType.{kind}, "{file_id}", "{digest}",\n'
                            f'            setOf("en"), listOf({numbers}), {height}),\n'
-                           f'        {kotlin_string(row["release"])}, {kotlin_string(synopsis)}, GAP_FILL_ARTWORK,\n    ),\n')
+                           f'        {kotlin_string(row["release"])}, {kotlin_string(synopsis)},\n'
+                           f'        gapFillArtwork("{commit}"),\n    ),\n')
     return "internal val reviewedGapFillReleases = mapOf<String, EggheadRelease>(\n" + "".join(entries) + ")\n"
 
 

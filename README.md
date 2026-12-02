@@ -22,7 +22,7 @@ The video host controls availability and transfer limits. The plugin uses Pixeld
 
 ## Version 9 development candidate (unreleased)
 
-This branch fills original episodes 878–899, which Muhn Pace never released. Season 15 is now **Reverie Arc** with One Pace Reverie 01–03 (878–889). Wano moves to season 16, and One Pace Wano 01–04 (890–899) sit ahead of Muhn Pace Wano 05. Wano positions now equal edit numbers (1–30 and 71–95), so the missing middle of Wano (31–70) can be added later without renumbering. Saved Wano progress from v8 will not line up. Each new edit has its own still, description and verified English-dub file. See [the coverage audit](docs/COVERAGE_AUDIT.md) for remaining gaps.
+This branch fills original episodes 878–899, which Muhn Pace never released. Season 15 is now **Reverie Arc** with One Pace Reverie 01–03 (878–889). Wano moves to season 16, and One Pace Wano 01–04 (890–899) sit ahead of Muhn Pace Wano 05. Wano positions now equal edit numbers (1–30 and 71–95), so the missing middle of Wano (31–70) can be added later without renumbering. Saved Wano progress from v8 will not line up. Two Muhn Pace edits were deleted from Pixeldrain, and One Pace now stands in for them: Fishman Island 03 (526–527) takes season 9 position 1, the slot the Muhn Pace edit held, and Wano 63 *The Ham* (1034–1036) takes Wano position 63 in place of Muhn Pace Wano 71. If Pixeldrain lists either Muhn Pace file again, the Muhn Pace edit is shown instead. Each new edit has its own still, description and verified English-dub file. See [the coverage audit](docs/COVERAGE_AUDIT.md) for remaining gaps.
 
 ## Updates and saved progress
 

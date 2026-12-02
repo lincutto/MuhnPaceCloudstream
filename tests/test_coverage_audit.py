@@ -17,10 +17,16 @@ class CoverageAuditChecks(unittest.TestCase):
             self.assertNotIn(f"One Pace Wano {number:02}", wano_missing)
 
     def test_known_gaps_stay_visible(self):
-        self.assertEqual(["Muhn Pace Enma → Muhn Pace Robin and Her Friends: 957–1028, 1031–1033"],
+        self.assertEqual(["Muhn Pace Enma → One Pace The Ham: 957–1028, 1031–1033"],
                          [f"{g['after']} → {g['before']}: {g['missing_story']}" for g in self.report["gaps_between_edits"]])
         self.assertEqual("1141–1155", self.arcs["Egghead"]["unedited_story"])
-        self.assertTrue(any("8ZxdEP7k" in x for x in self.report["catalogue_unavailable"]))
+        # Both deleted Muhn Pace files stay listed as unavailable, with the One Pace edit that stands in for them.
+        self.assertEqual(
+            ["Fish-Man Island: Muhn Pace 10,000 Meters Under the Sea (A7NRZuaf, 526–527)"
+             " — replaced by One Pace 10,000 Meters Under the Sea",
+             "Wano: Muhn Pace Robin and Her Friends (8ZxdEP7k, 1034–1036) — replaced by One Pace The Ham"],
+            self.report["catalogue_unavailable"])
+        self.assertEqual("523–525", self.arcs["Fishman Island"]["missing_story"])
         # Whisky Peak has no English-dub fan edit at all, so it must not appear integrable.
         self.assertEqual([], self.arcs["Whisky Peak"]["integrable"])
 
