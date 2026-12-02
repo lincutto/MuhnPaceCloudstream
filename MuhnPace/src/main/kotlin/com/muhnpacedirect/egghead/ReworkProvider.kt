@@ -20,7 +20,7 @@ internal class ReworkProvider(
     private val arcNames = SeriesCatalogue.arcs.filterNot {
         it.listId == WANO_ACT_3 || it.listId == FISHMAN_ALTERNATE
     }.associate { arc ->
-        arc.season to when (arc.listId) {
+        displaySeason(arc.listId, arc.season) to when (arc.listId) {
             WANO_ACTS_1_2 -> "Wano Arc"
             "jVhFqouN" -> "Post-Enies Lobby Arc"
             "MH7AQkgr" -> "Post-War Arc"
@@ -41,8 +41,10 @@ internal class ReworkProvider(
         url: String,
         filesByCollection: Map<String, JSONArray>,
     ): TvSeriesLoadResponse? = super.seriesFromFiles(url, filesByCollection)?.apply {
-        plot = "${SeriesCatalogue.DESCRIPTION} Egghead features One Pace, Kuma Cut and Shaved Egghead edits."
-        episodes = episodes.mapNotNull { legacy ->
+        plot = "${SeriesCatalogue.DESCRIPTION} Reverie and the opening of Wano use One Pace edits. " +
+            "Egghead features One Pace, Kuma Cut and Shaved Egghead edits."
+        // Gap fills join existing seasons, so the combined list is sorted into viewing order.
+        episodes = (episodes.mapNotNull { legacy ->
             val fileId = legacy.data.substringAfterLast('/')
             // Only this reviewed second copy of Fish-Man edit 15 is hidden.
             if (fileId == FISHMAN_DUPLICATE) return@mapNotNull null
@@ -54,13 +56,15 @@ internal class ReworkProvider(
             }
             legacy.apply {
                 name = legacyTitle(name.orEmpty(), edit)
-                if (edit.collectionId == WANO_ACT_3) {
-                    season = WANO_SEASON
-                    episode = WANO_ACT_3_OFFSET + requireNotNull(episode)
+                if (edit.collectionId == WANO_ACTS_1_2 || edit.collectionId == WANO_ACT_3) {
+                    // Wano positions equal Muhn Pace edit numbers: One Pace Wano 01–04 take 1–4,
+                    // and 31–70 stay free for the unreleased middle of the arc.
+                    season = ExpansionMetadata.WANO_SEASON
+                    episode = edit.editNumber
                 }
             }
         } + expansionByUrl.map { (route, story) ->
-            val release = reviewedEggheadReleases[story.key]
+            val release = reviewedReleases[story.key]
             newEpisode(route) {
                 season = story.season
                 episode = story.number
@@ -68,8 +72,8 @@ internal class ReworkProvider(
                 description = release?.synopsis
                 posterUrl = release?.thumbnailUrl
             }
-        }
-        seasonNames = arcNames.map { (season, title) -> SeasonData(season, title, displaySeason = null) }
+        }).sortedWith(compareBy({ it.season }, { it.episode }))
+        seasonNames = arcNames.toSortedMap().map { (season, title) -> SeasonData(season, title, displaySeason = null) }
     }
 
     private fun titleWithCoverage(title: String, numbers: List<Int>): String {
@@ -96,9 +100,10 @@ internal class ReworkProvider(
         const val FISHMAN_DUPLICATE = "DujFEHwH"
         const val WANO_ACTS_1_2 = "QZw3Ejpy"
         const val WANO_ACT_3 = "sF9stHJo"
-        const val WANO_SEASON = 15
-        // The reviewed first collection owns slots 1–26, even when a file is temporarily missing.
-        const val WANO_ACT_3_OFFSET = 26
+
+        // Reverie takes season 15, so the Muhn Pace Wano collection is listed as season 16.
+        fun displaySeason(listId: String, season: Int) =
+            if (listId == WANO_ACTS_1_2) ExpansionMetadata.WANO_SEASON else season
         val PROVISIONAL_SUFFIX = Regex(""" - [0-9]+(?:[-–][0-9]+)?(?:, [0-9]+(?:[-–][0-9]+)?)*$""")
     }
 

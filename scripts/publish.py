@@ -27,7 +27,7 @@ def main():
     with ZipFile(source) as package:
         manifest = json.loads(package.read('manifest.json'))
         dex = package.read('classes.dex')
-        if (package.testzip() is not None or manifest['name'] != 'MuhnPace' or manifest['version'] != 8
+        if (package.testzip() is not None or manifest['name'] != 'MuhnPace' or manifest['version'] != 9
                 or manifest['pluginClassName'] != 'com.muhnpacedirect.MuhnPacePlugin'
                 or b'Lcom/muhnpacedirect/egghead/ReworkProvider;' not in dex
                 or b'Lcom/muhnpaceeggheaddev/' in dex or b'Lcom/muhnpacepreview/' in dex):

@@ -4,14 +4,23 @@ internal enum class SourceType(val label: String) {
     MUHN_PACE("Muhn Pace"), ONE_PACE("One Pace"), COMMUNITY_EDIT("Community edit"), ORIGINAL("Original anime")
 }
 
-internal data class EggheadRelease(val file: ApprovedFile, val releaseName: String, val synopsis: String) {
-    val thumbnailUrl get() = "$ARTWORK_BASE/${file.id}.jpg"
-
-    private companion object {
-        const val ARTWORK_BASE = "https://raw.githubusercontent.com/lincutto/MuhnPaceCloudstream/" +
-            "e998a8b732cd90684e5cd368e8308c9fa4189daa/assets/egghead/episodes"
-    }
+internal data class EggheadRelease(
+    val file: ApprovedFile,
+    val releaseName: String,
+    val synopsis: String,
+    val artworkBase: String = EGGHEAD_ARTWORK,
+) {
+    val thumbnailUrl get() = "$artworkBase/${file.id}.jpg"
 }
+
+internal const val EGGHEAD_ARTWORK = "https://raw.githubusercontent.com/lincutto/MuhnPaceCloudstream/" +
+    "e998a8b732cd90684e5cd368e8308c9fa4189daa/assets/egghead/episodes"
+// Stills for the One Pace Reverie and Wano 01–04 gap fills, pinned to the commit that added them.
+internal const val GAP_FILL_ARTWORK = "https://raw.githubusercontent.com/lincutto/MuhnPaceCloudstream/" +
+    "71818398402ecd6d3a3e6b8eef38fc7e787d8194/assets/expansion/episodes"
+
+/** Every reviewed release the provider can play, keyed by "season/position". */
+internal val reviewedReleases: Map<String, EggheadRelease> by lazy { reviewedEggheadReleases + reviewedGapFillReleases }
 
 internal data class ExpansionEpisode(
     val season: Int,
@@ -25,14 +34,30 @@ internal data class ExpansionEpisode(
 
 /** Release facts only. Source approvals and availability are evaluated separately. */
 internal object ExpansionMetadata {
-    val seasonNames = mapOf(17 to "Egghead Arc")
+    const val REVERIE_SEASON = 15
+    const val WANO_SEASON = 16
+    val seasonNames = mapOf(REVERIE_SEASON to "Reverie Arc", WANO_SEASON to "Wano Arc", 17 to "Egghead Arc")
 
-    private fun onePace(number: Int, title: String, vararg originals: Int) =
-        ExpansionEpisode(17, number, title, originals.toList(), SourceType.ONE_PACE)
+    private fun onePace(number: Int, title: String, vararg originals: Int) = onePace(17, number, title, *originals)
+
+    private fun onePace(season: Int, number: Int, title: String, vararg originals: Int) =
+        ExpansionEpisode(season, number, title, originals.toList(), SourceType.ONE_PACE)
+
+    // Muhn Pace never released Reverie or Wano 01–04. Coverage from onepace.net/en/watch#reverie and #wano.
+    // Wano positions equal edit numbers, so these sit directly before Muhn Pace Wano 05.
+    val gapFills = listOf(
+        onePace(REVERIE_SEASON, 1, "The Fifth Emperor", 878, 879, 880),
+        onePace(REVERIE_SEASON, 2, "A Beautiful World", 881, 882, 883, 884, 885),
+        onePace(REVERIE_SEASON, 3, "The Empty Throne", 886, 887, 888, 889),
+        onePace(WANO_SEASON, 1, "Onward to Wano", 890, 891),
+        onePace(WANO_SEASON, 2, "Seppuku", 892, 893, 894),
+        onePace(WANO_SEASON, 3, "Amigasa Village", 894, 897),
+        onePace(WANO_SEASON, 4, "Tsuru Returns the Favor", 898, 899),
+    )
 
     // Release order and original-anime coverage from onepace.net/en/watch#egghead.
     // Edits can use different scenes from the same original episode.
-    val episodes = listOf(
+    val egghead = listOf(
         onePace(1, "New Emperors", 1086, 1087, 1088),
         onePace(2, "The Matter Involving Captain Koby", 1087, 1088),
         onePace(3, "Future Island Egghead", 1089, 1090),
@@ -64,4 +89,7 @@ internal object ExpansionMetadata {
     ) + (1141..1155).map { original ->
         ExpansionEpisode(17, 31 + original - 1141, eggheadAnimeTitles.getValue(original), listOf(original), SourceType.ORIGINAL)
     }
+
+    // Chronological: Reverie and early Wano precede Egghead.
+    val episodes = gapFills + egghead
 }

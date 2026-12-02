@@ -20,6 +20,10 @@ The catalogue has **15 arcs**. Wano has 51 edits in one arc. Fish-Man Island lis
 
 The video host controls availability and transfer limits. The plugin uses Pixeldrain directly and contains no video files. [Pixeldrain API documentation](https://pixeldrain.dev/api)
 
+## Version 9 development candidate (unreleased)
+
+This branch fills original episodes 878–899, which Muhn Pace never released. Season 15 is now **Reverie Arc** with One Pace Reverie 01–03 (878–889). Wano moves to season 16, and One Pace Wano 01–04 (890–899) sit ahead of Muhn Pace Wano 05. Wano positions now equal edit numbers (1–30 and 71–95), so the missing middle of Wano (31–70) can be added later without renumbering. Saved Wano progress from v8 will not line up. Each new edit has its own still, description and verified English-dub file. See [the coverage audit](docs/COVERAGE_AUDIT.md) for remaining gaps.
+
 ## Updates and saved progress
 
 Cloudstream updates the existing `MuhnPace` package at the repository URL above. The provider name, plugin class, series URL and legacy arc URLs are the same as v7. Wano Act 3 moves from season 16 to Wano positions 27–51. Cloudstream uses season and episode positions for resume history, so those 25 edits may need their positions restored manually.
