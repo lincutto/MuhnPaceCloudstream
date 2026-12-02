@@ -18,7 +18,7 @@ def main():
     with ZipFile(package) as archive:
         assert archive.testzip() is None
         manifest = json.loads(archive.read("manifest.json"))
-        assert manifest["name"] == MODULE and manifest["version"] == 9
+        assert manifest["name"] == MODULE and manifest["version"] == 10
         assert manifest["pluginClassName"] == "com.muhnpaceeggheaddev.EggheadDevPlugin"
         dex = archive.read("classes.dex")
         assert dex.startswith(b"dex\n")
@@ -31,7 +31,7 @@ def main():
     shutil.copyfile(package, out / package.name)
     digest = hashlib.sha256(package.read_bytes()).hexdigest()
     entry = dict(internalName=MODULE, name=NAME, version=manifest["version"], apiVersion=1, status=3,
-                 description="English-dub edits in 16 arcs with original anime numbering, including One Pace Reverie and Wano 01–04.",
+                 description="English-dub edits in 16 arcs with original anime numbering, including One Pace Reverie, Wano 01–04 and stand-ins for deleted Muhn Pace edits.",
                  authors=["lincutto"], tvTypes=["TvSeries"], language="en",
                  repositoryUrl=f"https://github.com/{REPO}/tree/{BRANCH}",
                  url=f"{BASE}/{package.name}", fileSize=package.stat().st_size, fileHash="sha256-" + digest)

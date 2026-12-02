@@ -89,7 +89,7 @@ class EggheadDevTest {
         }
         assertEquals(catalogue.availableEpisodes.map { it.key }.toSet(), reviewedReleases.keys)
         assertEquals(30, reviewedEggheadReleases.values.map { it.file.id }.toSet().size)
-        assertEquals(37, reviewedReleases.values.map { it.file.id }.toSet().size)
+        assertEquals(39, reviewedReleases.values.map { it.file.id }.toSet().size)
     }
 
     @Test
@@ -334,7 +334,9 @@ class EggheadDevTest {
         // Viewing order is the v5 order with Reverie and Wano 01–04 between Whole Cake Island and Wano 05.
         val v5Routes = v5.episodes.map { it.data }
         val join = v5Routes.indexOfLast { it.endsWith("/QkSQW23p") } + 1
-        val fills = ExpansionMetadata.gapFills.map { "${provider.previousSeriesUrl}/${it.key}" }
+        // Stand-ins for deleted Muhn Pace files stay hidden while the fixture still lists those files.
+        val fills = ExpansionMetadata.gapFills.filter { it.key !in ExpansionMetadata.replacedMuhnPaceFiles }
+            .map { "${provider.previousSeriesUrl}/${it.key}" }
         val viewingOrder = v5Routes.take(join) + fills + v5Routes.drop(join)
         assertEquals("https://pixeldrain.dev/api/file/yTL9wksM", viewingOrder[join + fills.size])
         assertEquals(viewingOrder, sorted.map { it.data })
@@ -371,9 +373,13 @@ class EggheadDevTest {
         val releases = reviewedReleases.filterKeys { it != "17/2" }.mapValues { listOf(it.value.file) }
         val dev = EggheadDevProvider(catalogue = ExpansionCatalogue(releases), loadBaseline = { savedSeries(subset) })
         val reduced = dev.load(dev.seriesUrl)!!
+        // One Pace Fishman Island 03 stands in for the deleted Muhn Pace file at the same number.
+        val fishMan03 = "${dev.previousSeriesUrl}/9/1"
         assertEquals(current.episodes.filterNot {
             it.data.substringAfterLast('/') in absent || it.data == "${dev.previousSeriesUrl}/17/2"
-        }, reduced.episodes)
+        }, reduced.episodes.filterNot { it.data == fishMan03 })
+        assertEquals(current.episodes.single { it.data.endsWith("/A7NRZuaf") }.let { it.season to it.episode },
+            reduced.episodes.single { it.data == fishMan03 }.let { it.season to it.episode })
         assertEquals(1087, reduced.episodes.first { it.season == 17 }.episode)
     }
 
@@ -525,7 +531,7 @@ class EggheadDevTest {
         for ((ep, id) in fills.zip(ids)) {
             val release = reviewedGapFillReleases.getValue(ep.data.substringAfter("/one-piece/"))
             assertEquals(id, release.file.id)
-            assertEquals("$GAP_FILL_ARTWORK/$id.jpg", ep.posterUrl)
+            assertEquals("${gapFillArtwork(REVERIE_WANO_STILLS)}/$id.jpg", ep.posterUrl)
             val label = originalEpisodeLabel(release.file.originalEpisodes).replace('-', '–')
             assertEquals("Covers original episodes $label<br><br>${release.synopsis}", ep.description)
         }
@@ -541,6 +547,43 @@ class EggheadDevTest {
         val previous = provider.load(provider.previousSeriesUrl)!!
         assertTrue(previous.episodes.none { it.season == 16 || it.data.removePrefix(provider.previousSeriesUrl).startsWith("/15/") })
         assertEquals("Wano Arc", previous.seasonNames!!.single { it.season == 15 }.name)
+    }
+
+    @Test
+    fun deletedMuhnPaceEditsAreReplacedByOnePaceOnlyOnTheNumberedSeriesWhileTheirFilesAreGone() = runBlocking {
+        val gone = setOf("A7NRZuaf", "8ZxdEP7k")
+        val live = savedFiles.mapValues { (_, rows) ->
+            JSONArray((0 until rows.length()).map(rows::getJSONObject).filter { it.getString("id") !in gone })
+        }
+        val full = EggheadDevProvider(loadBaseline = { savedSeries() })
+        val provider = EggheadDevProvider(loadBaseline = { savedSeries(live) })
+        val fillRoutes = setOf("${provider.previousSeriesUrl}/9/1", "${provider.previousSeriesUrl}/16/63")
+        val before = full.load(full.seriesUrl)!!.episodes
+        assertTrue(before.none { it.data in fillRoutes })
+        val numbered = provider.load(provider.seriesUrl)!!.episodes
+        assertEquals(310, numbered.size)
+        assertEquals(before.filterNot { it.data.substringAfterLast('/') in gone }, numbered.filterNot { it.data in fillRoutes })
+        assertEquals(numbered.sortedWith(compareBy({ it.season }, { it.episode })), numbered)
+        val fishMan = numbered.single { it.data == "${provider.previousSeriesUrl}/9/1" }
+        val ham = numbered.single { it.data == "${provider.previousSeriesUrl}/16/63" }
+        // Each takes the original-episode number the deleted Muhn Pace edit had.
+        for ((ep, lost) in listOf(fishMan to "A7NRZuaf", ham to "8ZxdEP7k")) {
+            assertEquals(before.single { it.data.endsWith("/$lost") }.let { it.season to it.episode }, ep.season to ep.episode)
+        }
+        assertEquals(9 to 527, fishMan.season to fishMan.episode)
+        assertEquals(16 to 1036, ham.season to ham.episode)
+        assertEquals(listOf("10,000 Meters Under the Sea", "The Ham"), listOf(fishMan.name, ham.name))
+        for ((ep, id) in listOf(fishMan to "aEb7DHcf", ham to "BA1YiBCW")) {
+            val release = reviewedGapFillReleases.getValue(ep.data.substringAfter("/one-piece/"))
+            assertEquals(id, release.file.id)
+            assertEquals(setOf("en"), release.file.audioTracks)
+            assertEquals("${gapFillArtwork(REPLACEMENT_STILLS)}/$id.jpg", ep.posterUrl)
+            val label = originalEpisodeLabel(release.file.originalEpisodes).replace('-', '–')
+            assertEquals("Covers original episodes $label<br><br>${release.synopsis}", ep.description)
+        }
+        // The older series keeps its v5 layout: it neither gains the fills nor loses its numbers.
+        val previous = provider.load(provider.previousSeriesUrl)!!.episodes
+        assertTrue(previous.none { it.data in fillRoutes })
     }
 
     @Test
@@ -577,3 +620,6 @@ class EggheadDevTest {
         assertEquals("b396740f0b72951c7676958674dc60e34e418a6852b8dbf0aec60c602c5ef082", firstFile.sha256)
     }
 }
+
+private const val REVERIE_WANO_STILLS = "71818398402ecd6d3a3e6b8eef38fc7e787d8194"
+private const val REPLACEMENT_STILLS = "edcbb63f605fd063160715b7fbb13825ccbd1d09"

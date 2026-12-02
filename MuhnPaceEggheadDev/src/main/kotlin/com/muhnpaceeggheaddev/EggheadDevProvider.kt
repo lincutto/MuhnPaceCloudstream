@@ -69,11 +69,11 @@ internal class EggheadDevProvider(
         url = pageUrl
         uniqueUrl = pageUrl
         apiName = this@EggheadDevProvider.name
-        plot = "${SeriesCatalogue.DESCRIPTION} " + (if (useAnimeNumbers) "Reverie and the opening of Wano use One Pace edits. " else "") +
+        plot = "${SeriesCatalogue.DESCRIPTION} " + (if (useAnimeNumbers) "One Pace edits cover Reverie, the opening of Wano and Muhn Pace edits that were deleted. " else "") +
             "Egghead features One Pace, Kuma Cut and Shaved Egghead edits."
         // Only the numbered series lists the gap fills. Reverie takes season 15 there, so Wano moves to 16.
         // The older series keeps its v5 seasons and numbers for saved entries.
-        episodes = (episodes.mapNotNull { legacy ->
+        val legacyEpisodes = episodes.mapNotNull { legacy ->
             val fileId = legacy.data.substringAfterLast('/')
             // Only this reviewed second copy of Fish-Man edit 15 is hidden.
             if (fileId == FISHMAN_DUPLICATE) return@mapNotNull null
@@ -100,11 +100,21 @@ internal class EggheadDevProvider(
                     description = descriptionWithCoverage(description, coverage)
                 }
             }
-        } + expansionByUrl.filter { (_, story) -> useAnimeNumbers || story.key !in gapFillKeys }.map { (route, story) ->
+        }
+        episodes = (legacyEpisodes + expansionByUrl.filter { (_, story) ->
+            useAnimeNumbers || story.key !in gapFillKeys
+        }.mapNotNull { (route, story) ->
+            val number = if (useAnimeNumbers) originalNumber(story.key, story.originalEpisodes) else story.number
+            // A live Muhn Pace edit in the same slot, or the deleted file a gap fill stands in for, wins.
+            val replaced = ExpansionMetadata.replacedMuhnPaceFiles[story.key]
+            if (legacyEpisodes.any {
+                    (it.season == story.season && it.episode == number) ||
+                        (replaced != null && it.data.substringAfterLast('/') == replaced)
+                }) return@mapNotNull null
             val release = reviewedReleases[story.key]
             newEpisode(route) {
                 season = story.season
-                episode = if (useAnimeNumbers) originalNumber(story.key, story.originalEpisodes) else story.number
+                episode = number
                 name = story.title
                 description = descriptionWithCoverage(release?.synopsis, story.originalEpisodes)
                 posterUrl = release?.thumbnailUrl

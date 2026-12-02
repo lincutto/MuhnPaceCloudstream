@@ -1,6 +1,8 @@
 """Cross-check the source review and the artwork actually delivered for those files."""
 import csv
+import hashlib
 import json
+import subprocess
 from pathlib import Path
 import unittest
 
@@ -28,14 +30,16 @@ class EggheadReleaseChecks(unittest.TestCase):
         old = json.loads((ROOT / "assets/phase4b/manifest.json").read_text())["images"]
         self.assertEqual([], near_duplicates(images + [r for r in old if r["role"] == "episode_thumbnail"]))
 
-    def test_gap_fills_have_distinct_stills_and_cover_878_to_899_without_filler(self):
+    def test_gap_fills_have_distinct_pinned_stills_and_cover_their_ranges(self):
         with GAP_REVIEW.open(newline="", encoding="utf-8") as source:
             rows = [r for r in csv.DictReader(source) if r["native_review"] == "verified"]
-        self.assertEqual([("15", str(n)) for n in (1, 2, 3)] + [("16", str(n)) for n in (1, 2, 3, 4)],
+        self.assertEqual([("9", "1")] + [("15", str(n)) for n in (1, 2, 3)]
+                         + [("16", str(n)) for n in (1, 2, 3, 4, 63)],
                          [(r["season"], r["position"]) for r in rows])
-        images = json.loads(GAP_MANIFEST.read_text())["images"]
-        self.assertEqual([r["pixeldrain_file_id"] for r in rows], [i["file_id"] for i in images])
-        for row, image in zip(rows, images):
+        images = {i["file_id"]: i for i in json.loads(GAP_MANIFEST.read_text())["images"]}
+        self.assertEqual(sorted(r["pixeldrain_file_id"] for r in rows), sorted(images))
+        for row in rows:
+            image = images[row["pixeldrain_file_id"]]
             self.assertIn("[En Dub]", row["filename"])
             self.assertEqual(row["thumbnail_frame_seconds"], image["frame_seconds"])
             self.assertEqual(f"assets/expansion/episodes/{image['file_id']}.jpg", image["file"])
@@ -43,11 +47,29 @@ class EggheadReleaseChecks(unittest.TestCase):
             self.assertEqual(("JPEG", 480, 270), (decoded["format"], decoded["width"], decoded["height"]))
             self.assertEqual((image["sha256"], image["dhash"]), (decoded["sha256"], decoded["dhash"]))
             self.assertGreater(decoded["stddev_luma"], 10)
-        covered = {int(n) for r in rows for n in anime_episodes(r["editor_anime_episodes"]).split(", ")}
-        self.assertEqual(set(range(878, 900)) - {895, 896}, covered)
+            # The poster URL is pinned to artwork_commit, so that commit must hold this exact still.
+            # A shallow CI checkout lacks older commits; any full clone must have them.
+            pinned = subprocess.run(["git", "show", f"{row['artwork_commit']}:{image['file']}"],
+                                    cwd=ROOT, capture_output=True)
+            if pinned.returncode == 0:
+                self.assertEqual(image["sha256"], hashlib.sha256(pinned.stdout).hexdigest())
+            else:
+                shallow = subprocess.run(["git", "rev-parse", "--is-shallow-repository"], cwd=ROOT,
+                                         capture_output=True, text=True, check=True).stdout.strip()
+                self.assertEqual("true", shallow, f"{row['artwork_commit']} does not hold {image['file']}")
+
+        def covered(*keys):
+            return {int(n) for r in rows if (r["season"], r["position"]) in keys
+                    for n in anime_episodes(r["editor_anime_episodes"]).split(", ")}
+        opening = {("15", "1"), ("15", "2"), ("15", "3"), ("16", "1"), ("16", "2"), ("16", "3"), ("16", "4")}
+        self.assertEqual(set(range(878, 900)) - {895, 896}, covered(*opening))
+        # Replacements for the deleted Muhn Pace Fish-Man Island 03 and Wano 71.
+        self.assertEqual({526, 527}, covered(("9", "1")))
+        self.assertEqual({1034, 1035, 1036}, covered(("16", "63")))
         egghead = json.loads((ROOT / "assets/egghead/manifest.json").read_text())["images"]
         old = json.loads((ROOT / "assets/phase4b/manifest.json").read_text())["images"]
-        self.assertEqual([], near_duplicates(images + egghead + [r for r in old if r["role"] == "episode_thumbnail"]))
+        self.assertEqual([], near_duplicates(list(images.values()) + egghead
+                                             + [r for r in old if r["role"] == "episode_thumbnail"]))
 
     def test_discontinuous_coverage_survives_embedding(self):
         self.assertEqual("1108, 1110, 1111", anime_episodes("1108, 1110–1111"))
