@@ -1,0 +1,6536 @@
+{
+ "source": "https://onepace.net/en/watch",
+ "retrieved_on": "2026-12-02",
+ "note": "Parsed from the public One Pace watch page. Pixeldrain ids are the English Dub 1080p files (u/ = file, arc rows = list).",
+ "arcs": [
+  {
+   "title": "Romance Dawn",
+   "chapters": "1–7",
+   "anime": "1–3, 19, Episode of East Blue",
+   "duration": "1 hr, 25 min",
+   "english_dub_1080p": "bypZ611Y",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "ROMANCE DAWN, ~The Dawn of an Adventure~",
+     "chapters": "1",
+     "anime": "Episode of East Blue",
+     "duration": "17 min",
+     "english_dub_1080p": "gpR8Tf9E",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "They Call Him \"Straw Hat\" Luffy",
+     "chapters": "2",
+     "anime": "1",
+     "duration": "20 min",
+     "english_dub_1080p": "7pSFkVRC",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "The Pirate King and the Master Swordsman",
+     "chapters": "3–5",
+     "anime": "2, 19",
+     "duration": "28 min",
+     "english_dub_1080p": "PLcDQwJP",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "The First",
+     "chapters": "5–7",
+     "anime": "3",
+     "duration": "18 min",
+     "english_dub_1080p": "uzBnorxP",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Orange Town",
+   "chapters": "8–21",
+   "anime": "4–8",
+   "duration": "1 hr, 28 min",
+   "english_dub_1080p": "bViNuyND",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Enter: Nami",
+     "chapters": "8–11",
+     "anime": "4–6",
+     "duration": "28 min",
+     "english_dub_1080p": "JDQK46kE",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Treasure",
+     "chapters": "12–19",
+     "anime": "6–7",
+     "duration": "36 min",
+     "english_dub_1080p": "shmXMyVW",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "Pirate Buggy \"the Clown\"",
+     "chapters": "19–21",
+     "anime": "8",
+     "duration": "22 min",
+     "english_dub_1080p": "pEFxJLP2",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Syrup Village",
+   "chapters": "23–41",
+   "anime": "9–17",
+   "duration": "2 hr, 49 min",
+   "english_dub_1080p": "rwKsdYhv",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Enter: Captain Usopp",
+     "chapters": "23–25",
+     "anime": "9–10",
+     "duration": "29 min",
+     "english_dub_1080p": "yFWobsW8",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Captain Kuro",
+     "chapters": "26–27",
+     "anime": "10–11",
+     "duration": "22 min",
+     "english_dub_1080p": "L84qW8wd",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "The Slope",
+     "chapters": "28–30",
+     "anime": "12–13",
+     "duration": "25 min",
+     "english_dub_1080p": "qfVwDGu4",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "The Silent Man",
+     "chapters": "31–34",
+     "anime": "13–14",
+     "duration": "31 min",
+     "english_dub_1080p": "2wmHmUPQ",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "The Pirate \"Kuro of a Hundred Plans\"",
+     "chapters": "35–37",
+     "anime": "15–16",
+     "duration": "23 min",
+     "english_dub_1080p": "upTQhf97",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "For Whom the Bell Tolls",
+     "chapters": "38–39",
+     "anime": "16–17",
+     "duration": "17 min",
+     "english_dub_1080p": "EfgzQNR6",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "To the Sea",
+     "chapters": "40–41",
+     "anime": "17",
+     "duration": "19 min",
+     "english_dub_1080p": "bDD9DbKZ",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Gaimon",
+   "chapters": "42, 22",
+   "anime": "18",
+   "duration": "21 min",
+   "english_dub_1080p": "UqmPsUCF",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "You're the Weird Animal",
+     "chapters": "42, 22",
+     "anime": "18",
+     "duration": "21 min",
+     "english_dub_1080p": "9oCeFp7K",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Baratie",
+   "chapters": "42–68",
+   "anime": "19–30, 135",
+   "duration": "3 hr, 36 min",
+   "english_dub_1080p": "tJVhNxyK",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Enter: Sanji",
+     "chapters": "42–44",
+     "anime": "19–21",
+     "duration": "30 min",
+     "english_dub_1080p": "N5FMXwW8",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Pirate Commodore Don Krieg",
+     "chapters": "45–47",
+     "anime": "21–23",
+     "duration": "31 min",
+     "english_dub_1080p": "EdV1jtH3",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "The Oath",
+     "chapters": "48–52",
+     "anime": "23–24, 29, 135",
+     "duration": "37 min",
+     "english_dub_1080p": "qJXtuVJn",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Pearl",
+     "chapters": "53–55",
+     "anime": "25",
+     "duration": "20 min",
+     "english_dub_1080p": "re43B2v4",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "Because of a Dream",
+     "chapters": "56–59",
+     "anime": "26",
+     "duration": "21 min",
+     "english_dub_1080p": "WLgeo1bC",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "MH5",
+     "chapters": "59–63",
+     "anime": "27–28",
+     "duration": "27 min",
+     "english_dub_1080p": "indDS32k",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "The Stalwart War Spear",
+     "chapters": "63–67",
+     "anime": "28–29",
+     "duration": "27 min",
+     "english_dub_1080p": "z3YAQVtf",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "The Fourth",
+     "chapters": "67–68",
+     "anime": "30",
+     "duration": "18 min",
+     "english_dub_1080p": "Q4U7uDTr",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Arlong Park",
+   "chapters": "69–95",
+   "anime": "31–44",
+   "duration": "4 hr, 21 min",
+   "english_dub_1080p": "6DatxPiL",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": "DWg4P7E9",
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Arlong Park",
+     "chapters": "69–71",
+     "anime": "31–32",
+     "duration": "30 min",
+     "english_dub_1080p": "8812v7R5",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Monsters of the Grand Line",
+     "chapters": "72–74",
+     "anime": "31–33",
+     "duration": "22 min",
+     "english_dub_1080p": "ueuiiiX7",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "Sea Charts and Fishmen",
+     "chapters": "74–76",
+     "anime": "33–34",
+     "duration": "24 min",
+     "english_dub_1080p": "wNoZeXqL",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Bell-mère",
+     "chapters": "77–78",
+     "anime": "34–36",
+     "duration": "26 min",
+     "english_dub_1080p": "v8rEaR8x",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "Live",
+     "chapters": "79–81",
+     "anime": "36–37",
+     "duration": "30 min",
+     "english_dub_1080p": "4tCdNtNe",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": "JsAdkRF1",
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "OK, LET'S STAND UP",
+     "chapters": "82–84",
+     "anime": "38–39",
+     "duration": "25 min",
+     "english_dub_1080p": "mtdNWJqa",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "Chivalry vs. Fishman Karate",
+     "chapters": "85–88",
+     "anime": "39–40",
+     "duration": "26 min",
+     "english_dub_1080p": "3kyoaxix",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "My Turn",
+     "chapters": "88–91",
+     "anime": "39–42",
+     "duration": "30 min",
+     "english_dub_1080p": "b6vgdkmN",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "The Second",
+     "chapters": "91–94",
+     "anime": "42–43",
+     "duration": "20 min",
+     "english_dub_1080p": "AMHE2rVh",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "Spin, Pinwheel, Spin",
+     "chapters": "94–95",
+     "anime": "43–44",
+     "duration": "22 min",
+     "english_dub_1080p": "G75ENRi8",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": "51rHgm8U",
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "The Adventures of Buggy's Crew",
+   "chapters": "35–75 cover stories",
+   "anime": "46–47",
+   "duration": "23 min",
+   "english_dub_1080p": "6oukgUQp",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "The Adventures of Buggy's Crew",
+     "chapters": "35–75 cover stories",
+     "anime": "46–47",
+     "duration": "23 min",
+     "english_dub_1080p": "pveeC3q2",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Loguetown",
+   "chapters": "96–100, Loguetown Arc (Novel)",
+   "anime": "45, 48–53",
+   "duration": "1 hr, 30 min",
+   "english_dub_1080p": "tCN8AiRQ",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": "M1e4d8LC",
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Kitetsu III",
+     "chapters": "96–97",
+     "anime": "45, 48–49",
+     "duration": "28 min",
+     "english_dub_1080p": "jFmEUngS",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": "n1cTJRZP",
+     "english_subtitles": true
+    },
+    {
+     "title": "Special: Daddy the Father, Daddy the Pirate",
+     "chapters": "Loguetown Arc (Novel)",
+     "anime": "48, 50",
+     "duration": "21 min",
+     "english_dub_1080p": "PjhXr3D9",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true,
+     "number": 1.5
+    },
+    {
+     "number": 2,
+     "title": "Luffy Is Dead",
+     "chapters": "98–99",
+     "anime": "51–52",
+     "duration": "19 min",
+     "english_dub_1080p": "R8SPBY6W",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "The Legend Begins",
+     "chapters": "100",
+     "anime": "52–53",
+     "duration": "19 min",
+     "english_dub_1080p": "Qv3S6Nji",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Reverse Mountain",
+   "chapters": "101–105",
+   "anime": "54–55, 61–63",
+   "duration": "55 min",
+   "english_dub_1080p": "gNP9sMRN",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": "ntwqiVfX",
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Reverse Mountain",
+     "chapters": "101–102",
+     "anime": "54–55, 61–62",
+     "duration": "21 min",
+     "english_dub_1080p": "6cLAfAAS",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Cape Promise",
+     "chapters": "103–105",
+     "anime": "62–63",
+     "duration": "33 min",
+     "english_dub_1080p": "vzU6MMV9",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": "SmXTaVhC",
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Whisky Peak",
+   "chapters": "106–114",
+   "anime": "64–67",
+   "duration": "1 hr, 11 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "The Town of Celebration",
+     "chapters": "106–109",
+     "anime": "64–65",
+     "duration": "30 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "The Secret Criminal Organization",
+     "chapters": "110–114",
+     "anime": "65–67",
+     "duration": "40 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "The Trials of Koby-Meppo",
+   "chapters": "83–119 cover stories",
+   "anime": "68–69",
+   "duration": "15 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "The Trials of Koby-Meppo",
+     "chapters": "83–119 cover stories",
+     "anime": "68–69",
+     "duration": "15 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Little Garden",
+   "chapters": "115–129",
+   "anime": "70–79",
+   "duration": "2 hr, 28 min",
+   "english_dub_1080p": "dokMzV7s",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Adventure on Little Garden",
+     "chapters": "115–117",
+     "anime": "70–71",
+     "duration": "30 min",
+     "english_dub_1080p": "pM3uwR2U",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Dorry and Brogy",
+     "chapters": "117–119",
+     "anime": "71–73",
+     "duration": "27 min",
+     "english_dub_1080p": "iPvzfpDW",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "Foul Play",
+     "chapters": "119–122",
+     "anime": "73–74",
+     "duration": "29 min",
+     "english_dub_1080p": "mthCPB4A",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Luffy vs. Mr. 3",
+     "chapters": "123–126",
+     "anime": "75–76",
+     "duration": "34 min",
+     "english_dub_1080p": "EQeSfUxh",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "Straight Ahead!!",
+     "chapters": "127–129",
+     "anime": "77–79",
+     "duration": "26 min",
+     "english_dub_1080p": "eviF2hm5",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Drum Island",
+   "chapters": "129–155",
+   "anime": "78–91",
+   "duration": "4 hr, 8 min",
+   "english_dub_1080p": "jg7Lja3K",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Tin Plate Wapol",
+     "chapters": "129–132",
+     "anime": "78–80",
+     "duration": "29 min",
+     "english_dub_1080p": "2LRt572F",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Adventure in a Nameless Country",
+     "chapters": "132–135",
+     "anime": "80–81",
+     "duration": "32 min",
+     "english_dub_1080p": "6GBh9JEP",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "The Summit",
+     "chapters": "136–139",
+     "anime": "82–83",
+     "duration": "34 min",
+     "english_dub_1080p": "NsUrRXeW",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Enter: Tony Tony Chopper",
+     "chapters": "139–141",
+     "anime": "83–84",
+     "duration": "21 min",
+     "english_dub_1080p": "7ozgCveS",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "Inherited Will",
+     "chapters": "140–145",
+     "anime": "85–86",
+     "duration": "39 min",
+     "english_dub_1080p": "bxGfiTMg",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "Unbreakable",
+     "chapters": "140–141, 145–148",
+     "anime": "83, 86–88",
+     "duration": "25 min",
+     "english_dub_1080p": "p97AUEoY",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "The Skies of Drum",
+     "chapters": "149–152",
+     "anime": "88–90",
+     "duration": "34 min",
+     "english_dub_1080p": "YhXdtA9h",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "Hiriluk's Cherry Blossoms",
+     "chapters": "153–155",
+     "anime": "90–91",
+     "duration": "30 min",
+     "english_dub_1080p": "6sUUcsGm",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Alabasta",
+   "chapters": "155–218",
+   "anime": "92–98, 100–101, 103–130",
+   "duration": "9 hr, 56 min",
+   "english_dub_1080p": "eyh7yEiv",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Sir Crocodile, the Pirate",
+     "chapters": "155–157",
+     "anime": "92, 94",
+     "duration": "24 min",
+     "english_dub_1080p": "R1VE1fkF",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Landfall in Alabasta",
+     "chapters": "157–159",
+     "anime": "93–95",
+     "duration": "27 min",
+     "english_dub_1080p": "uyn778dH",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "Adventure in the Kingdom of Sand",
+     "chapters": "159, 161–162",
+     "anime": "96–98",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Yuba, the Town of Rebels",
+     "chapters": "159–164",
+     "anime": "98, 100–101, 103",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "I Love My Country",
+     "chapters": "164–166",
+     "anime": "100, 103–104",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "Rainbase, the City of Dreams",
+     "chapters": "167–168",
+     "anime": "104–105",
+     "duration": "20 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "It Begins",
+     "chapters": "169–170",
+     "anime": "106",
+     "duration": "18 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "Rebellion",
+     "chapters": "171–174",
+     "anime": "107–108",
+     "duration": "35 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "Rush!!",
+     "chapters": "175–178",
+     "anime": "109–110",
+     "duration": "36 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "Showdown at Alubarna",
+     "chapters": "179–182",
+     "anime": "111–112",
+     "duration": "36 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 11,
+     "title": "Molehill Zone Four",
+     "chapters": "183–186",
+     "anime": "113–114",
+     "duration": "35 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 12,
+     "title": "Okama Kenpo",
+     "chapters": "187–189",
+     "anime": "115–116",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 13,
+     "title": "She Who Controls the Weather",
+     "chapters": "181, 189–192",
+     "anime": "113, 116–118",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 14,
+     "title": "Cutting Steel",
+     "chapters": "192–195",
+     "anime": "118–119",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 15,
+     "title": "The Leaders",
+     "chapters": "196–198",
+     "anime": "120–121",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 16,
+     "title": "HOPE!!",
+     "chapters": "199–201",
+     "anime": "121–122",
+     "duration": "22 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 17,
+     "title": "Croc-ish",
+     "chapters": "202–205",
+     "anime": "123–124",
+     "duration": "32 min",
+     "english_dub_1080p": "BK4L6sMq",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 18,
+     "title": "I Will Defeat You",
+     "chapters": "206–210",
+     "anime": "125–126",
+     "duration": "34 min",
+     "english_dub_1080p": "xLj3TEmy",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 19,
+     "title": "Some Justice",
+     "chapters": "211–213",
+     "anime": "127–128",
+     "duration": "29 min",
+     "english_dub_1080p": "ChgMZmmV",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 20,
+     "title": "Vivi's Adventure",
+     "chapters": "214–216",
+     "anime": "128–129",
+     "duration": "31 min",
+     "english_dub_1080p": "He8k5gbQ",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 21,
+     "title": "Stowaway",
+     "chapters": "217–218",
+     "anime": "130",
+     "duration": "17 min",
+     "english_dub_1080p": "14QzU6Fp",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Jaya",
+   "chapters": "218–236",
+   "anime": "143–152",
+   "duration": "2 hr, 56 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Why the Log Pose Is Spherical",
+     "chapters": "218–220",
+     "anime": "143–144",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Never Dream",
+     "chapters": "221–224",
+     "anime": "145–146",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "People's Dreams",
+     "chapters": "225–226",
+     "anime": "147",
+     "duration": "20 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Noland the Liar",
+     "chapters": "227–228",
+     "anime": "148",
+     "duration": "20 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "Let's Eat",
+     "chapters": "229–230",
+     "anime": "149",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "The Hundred Million Man",
+     "chapters": "231–232",
+     "anime": "150",
+     "duration": "17 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "The Highest Authority in the World",
+     "chapters": "232–234",
+     "anime": "145, 151",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "The Knock-Up Stream",
+     "chapters": "235–236",
+     "anime": "152",
+     "duration": "19 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Skypiea",
+   "chapters": "237–303",
+   "anime": "153–195, 203, 207",
+   "duration": "11 hr, 30 min",
+   "english_dub_1080p": "TVGUu2hh",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Heaven's Gate",
+     "chapters": "237–238",
+     "anime": "153",
+     "duration": "19 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Angel Beach",
+     "chapters": "239–240",
+     "anime": "154",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "Divine Reckoning",
+     "chapters": "241–242",
+     "anime": "155–156",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Ordeal",
+     "chapters": "243–244",
+     "anime": "157–158",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "Adventure on God's Island",
+     "chapters": "245–246",
+     "anime": "159–160",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "The Village Hidden in the Clouds",
+     "chapters": "247–249",
+     "anime": "160–163",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "Overture",
+     "chapters": "250–251",
+     "anime": "163–164",
+     "duration": "20 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "Vearth",
+     "chapters": "252–254",
+     "anime": "165–167",
+     "duration": "36 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "Dial Battle",
+     "chapters": "255–257",
+     "anime": "168–169",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "Pirate Luffy vs. Berserker Wyper",
+     "chapters": "258–260",
+     "anime": "170–171",
+     "duration": "18 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 11,
+     "title": "Pirate Chopper vs. Priest Gedatsu",
+     "chapters": "261–263",
+     "anime": "171–173",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 12,
+     "title": "Pirate Robin vs. Commander Yama",
+     "chapters": "264–266, 268",
+     "anime": "172–174",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 13,
+     "title": "Concerto",
+     "chapters": "266–269",
+     "anime": "175–176",
+     "duration": "33 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 14,
+     "title": "Pirate Zoro vs. Priest Ohm",
+     "chapters": "270–273",
+     "anime": "177–179",
+     "duration": "29 min",
+     "english_dub_1080p": "ay3ydoQ5",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 15,
+     "title": "Quintet",
+     "chapters": "273–276",
+     "anime": "179–181",
+     "duration": "36 min",
+     "english_dub_1080p": "fW2fbcKt",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 16,
+     "title": "Conis",
+     "chapters": "277–279",
+     "anime": "181–182",
+     "duration": "26 min",
+     "english_dub_1080p": "fiiQKnpE",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 17,
+     "title": "Deathpiea",
+     "chapters": "280–283",
+     "anime": "183–185",
+     "duration": "31 min",
+     "english_dub_1080p": "YAXu4MtU",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 18,
+     "title": "On the Front Line of Love's Salvation",
+     "chapters": "283–286",
+     "anime": "185–186",
+     "duration": "33 min",
+     "english_dub_1080p": "Js6o2VyR",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 19,
+     "title": "Godkiller",
+     "chapters": "286–289",
+     "anime": "187",
+     "duration": "28 min",
+     "english_dub_1080p": "23bcWcD4",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 20,
+     "title": "The Light of Shandora",
+     "chapters": "290–291",
+     "anime": "188",
+     "duration": "23 min",
+     "english_dub_1080p": "iWYoNUZx",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 21,
+     "title": "Raigō",
+     "chapters": "292–295",
+     "anime": "189–190",
+     "duration": "29 min",
+     "english_dub_1080p": "ruCjAbn3",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 22,
+     "title": "Love Song",
+     "chapters": "295–298",
+     "anime": "191–192",
+     "duration": "32 min",
+     "english_dub_1080p": "og9SH55n",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 23,
+     "title": "Fantasia",
+     "chapters": "299–300",
+     "anime": "193",
+     "duration": "20 min",
+     "english_dub_1080p": "9Krz3cBv",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 24,
+     "title": "I Made It Here",
+     "chapters": "301",
+     "anime": "194",
+     "duration": "19 min",
+     "english_dub_1080p": "neC2WigV",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 25,
+     "title": "Finale",
+     "chapters": "302–303",
+     "anime": "195, 203, 207",
+     "duration": "20 min",
+     "english_dub_1080p": "vwVzLpJe",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Long Ring Long Land",
+   "chapters": "303–321",
+   "anime": "207–212, 215, 217–219, 225–228",
+   "duration": "2 hr, 47 min",
+   "english_dub_1080p": "KDhJiGow",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 0,
+     "title": "Untitled",
+     "chapters": "303",
+     "anime": "207, 225",
+     "duration": "2 min",
+     "english_dub_1080p": "EUsSh5FL",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 1,
+     "title": "Adventure on a Long Island",
+     "chapters": "304–306",
+     "anime": "207–209",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Donut Race!!",
+     "chapters": "307–309",
+     "anime": "209–210",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "Groggy Ring!!",
+     "chapters": "310–312",
+     "anime": "211–212",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Combat",
+     "chapters": "313–316",
+     "anime": "212, 215, 217–218",
+     "duration": "36 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "K.O.",
+     "chapters": "317–318",
+     "anime": "219, 226",
+     "duration": "15 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "Marine HQ Admiral Aokiji",
+     "chapters": "318–321",
+     "anime": "227–228",
+     "duration": "30 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Water Seven",
+   "chapters": "322–374",
+   "anime": "228–263, 320",
+   "duration": "9 hr, 46 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "The City of Water, Water Seven",
+     "chapters": "322–324",
+     "anime": "228–230",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Mr. Iceburg",
+     "chapters": "324–326",
+     "anime": "229–231",
+     "duration": "30 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "The Case of the Kidnapped Pirate",
+     "chapters": "326–329",
+     "anime": "232–234",
+     "duration": "43 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Impasse",
+     "chapters": "330–332",
+     "anime": "234–235",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "Luffy vs. Usopp",
+     "chapters": "332–333",
+     "anime": "235–236",
+     "duration": "20 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "Warning",
+     "chapters": "334–337",
+     "anime": "237–239",
+     "duration": "36 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "Rumors",
+     "chapters": "338–339",
+     "anime": "239–240",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "Devil",
+     "chapters": "340–342",
+     "anime": "240–241",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "Cipher Pol No. 9",
+     "chapters": "342–345",
+     "anime": "242–243",
+     "duration": "36 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "Six Powers",
+     "chapters": "346–348",
+     "anime": "244–246",
+     "duration": "30 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 11,
+     "title": "Klabautermann",
+     "chapters": "349–352",
+     "anime": "246–247",
+     "duration": "38 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 12,
+     "title": "The Legendary Shipwright",
+     "chapters": "353–355",
+     "anime": "248–249",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 13,
+     "title": "Mr. Tom",
+     "chapters": "355–357",
+     "anime": "249–250",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 14,
+     "title": "Bingo",
+     "chapters": "358–359",
+     "anime": "250–251, 256, 320",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 15,
+     "title": "Departing Shortly",
+     "chapters": "360–362",
+     "anime": "252–254",
+     "duration": "33 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 16,
+     "title": "Aqua Laguna",
+     "chapters": "363–365",
+     "anime": "254–255",
+     "duration": "31 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 17,
+     "title": "Sogeking",
+     "chapters": "366–367",
+     "anime": "256–257",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 18,
+     "title": "Ramen Kenpo",
+     "chapters": "368–369",
+     "anime": "258–259",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 19,
+     "title": "The Honorable Captain T-Bone",
+     "chapters": "370–371",
+     "anime": "259–261",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 20,
+     "title": "Necessary Evil",
+     "chapters": "372–374",
+     "anime": "261–263",
+     "duration": "31 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Enies Lobby",
+   "chapters": "375–430",
+   "anime": "263–278, 284–302, 304–312",
+   "duration": "10 hr, 45 min",
+   "english_dub_1080p": "AaZZzDQ6",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "The Superhumans of Enies Lobby",
+     "chapters": "375–376",
+     "anime": "263–264",
+     "duration": "26 min",
+     "english_dub_1080p": "KZN8FK5R",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "The Big Showdown on the Judiciary Island!!",
+     "chapters": "376–378",
+     "anime": "265–266",
+     "duration": "20 min",
+     "english_dub_1080p": "giMdxgZn",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "Express to the Main Island of Enies Lobby",
+     "chapters": "379–380",
+     "anime": "266–267",
+     "duration": "23 min",
+     "english_dub_1080p": "TraD4ybC",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Fired",
+     "chapters": "381–382",
+     "anime": "268–269",
+     "duration": "25 min",
+     "english_dub_1080p": "9N6N5xMr",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "Raise the Counterattack Signal",
+     "chapters": "383–385",
+     "anime": "269–271",
+     "duration": "32 min",
+     "english_dub_1080p": "WtoHoFXN",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "Unprecedented",
+     "chapters": "385–387",
+     "anime": "271–273",
+     "duration": "22 min",
+     "english_dub_1080p": "Bc9m3PjC",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "Gear Second",
+     "chapters": "388–390",
+     "anime": "273–274",
+     "duration": "29 min",
+     "english_dub_1080p": "YZ2dj4Lm",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "The Girl They Called a Devil",
+     "chapters": "391–393",
+     "anime": "275–276",
+     "duration": "32 min",
+     "english_dub_1080p": "R2RxaJtd",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "Ohara vs. The World Government",
+     "chapters": "394–396",
+     "anime": "276–277",
+     "duration": "32 min",
+     "english_dub_1080p": "ZYnq1EhS",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "Declaration of War",
+     "chapters": "397–398",
+     "anime": "278",
+     "duration": "22 min",
+     "english_dub_1080p": "mSVdN5EG",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 11,
+     "title": "Jump into the Waterfall!!",
+     "chapters": "399–400",
+     "anime": "284–285",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 12,
+     "title": "Pirates vs. CP9",
+     "chapters": "401–402",
+     "anime": "286–287",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 13,
+     "title": "Mr. Chivalry",
+     "chapters": "403–404",
+     "anime": "287–288",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 14,
+     "title": "Vital Response",
+     "chapters": "405–406",
+     "anime": "289–290",
+     "duration": "20 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 15,
+     "title": "Monster",
+     "chapters": "407–408",
+     "anime": "290–293",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 16,
+     "title": "The Terrifying Emergency Broadcast",
+     "chapters": "409–411",
+     "anime": "294–295",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 17,
+     "title": "The Hunter",
+     "chapters": "412–413",
+     "anime": "296–297",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 18,
+     "title": "Sanji vs. Jabra",
+     "chapters": "414–415",
+     "anime": "297–298",
+     "duration": "19 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 19,
+     "title": "Zoro vs. Kaku",
+     "chapters": "416–418",
+     "anime": "299–301",
+     "duration": "31 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 20,
+     "title": "Buster Call",
+     "chapters": "419–420",
+     "anime": "301–302",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 21,
+     "title": "Rob Lucci",
+     "chapters": "421–422",
+     "anime": "302, 304–305",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 22,
+     "title": "The Legend of the Mermaid",
+     "chapters": "423–424",
+     "anime": "306–307",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 23,
+     "title": "We're Not in Hell",
+     "chapters": "425–427",
+     "anime": "307–309",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 24,
+     "title": "Utter Defeat",
+     "chapters": "428–429",
+     "anime": "310–311",
+     "duration": "33 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 25,
+     "title": "A Gentle Snowfall of Remembrance",
+     "chapters": "430",
+     "anime": "312",
+     "duration": "16 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Post-Enies Lobby",
+   "chapters": "431–441",
+   "anime": "313–325",
+   "duration": "2 hr, 30 min",
+   "english_dub_1080p": "FfRgXmy2",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Fist of Love",
+     "chapters": "431–432",
+     "anime": "313–314",
+     "duration": "27 min",
+     "english_dub_1080p": "HWgXs8pM",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "The Name of That Sea",
+     "chapters": "433–434",
+     "anime": "315–316, 325",
+     "duration": "25 min",
+     "english_dub_1080p": "oW8LmvNJ",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "You Have My Sympathies",
+     "chapters": "435",
+     "anime": "316–320",
+     "duration": "15 min",
+     "english_dub_1080p": "LUuA6UcV",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Briefs from Franky House",
+     "chapters": "436–437",
+     "anime": "321–322",
+     "duration": "31 min",
+     "english_dub_1080p": "cVphdXkQ",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "The Astonishing Thousand Sunny and Usopp's Tearful Apology!",
+     "chapters": "438–439",
+     "anime": "323–324",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "The Circling Bounties and The Duel on Banaro Island!",
+     "chapters": "440–441",
+     "anime": "324–325",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Thriller Bark",
+   "chapters": "442–489",
+   "anime": "326, 337–381",
+   "duration": "8 hr, 59 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "The Mysterious Sea and The Skeleton Brook!",
+     "chapters": "442–443",
+     "anime": "326, 337–339",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Adventure on the Ghost Island and the Famous Doctor Hogback!",
+     "chapters": "444–445",
+     "anime": "339–340",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "The Invisible Man and the Secret of the Mansion!",
+     "chapters": "446–448",
+     "anime": "340–343",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "General Zombie Night! Thriller Bark's Mysterious Four",
+     "chapters": "449–450",
+     "anime": "342–344",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "Perona's Wonder Garden and the Charge of the General Zombies!",
+     "chapters": "451–452",
+     "anime": "345–346",
+     "duration": "18 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "Number 900?! Lola's Pursuit and the Humming Swordsman",
+     "chapters": "453–454",
+     "anime": "347–348",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "The Fearsome Ability of the Shadow Fruit! The Ultimate Number 900!",
+     "chapters": "455–456",
+     "anime": "349–350",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "Oars' Awakening and Brook vs. Ryuma!",
+     "chapters": "457–458",
+     "anime": "351–353",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "The Hope and Despair of the Skeleton and the Straw Hats' Counterattack!",
+     "chapters": "459–460",
+     "anime": "353–355",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "Already Negative! Usopp's Courageous Stand!",
+     "chapters": "461–462",
+     "anime": "356–357",
+     "duration": "22 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 11,
+     "title": "A Stolen Dream! Sanji vs. Absalom",
+     "chapters": "463–464",
+     "anime": "357–359",
+     "duration": "22 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 12,
+     "title": "Perona's Terror! Usopp vs. the Ghost Princess!",
+     "chapters": "465–466",
+     "anime": "360–362",
+     "duration": "20 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 13,
+     "title": "Zoro vs. Ryuuma and Chopper's Rage!",
+     "chapters": "467–468",
+     "anime": "362–363",
+     "duration": "19 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 14,
+     "title": "Show Yourselves, Straw Hat Pirates! The Crew's Hopeless Counterattack!",
+     "chapters": "469–470",
+     "anime": "364–365",
+     "duration": "19 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 15,
+     "title": "Clash! The Titanic Battle Against Zombie 900!",
+     "chapters": "471–472",
+     "anime": "365–367",
+     "duration": "20 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 16,
+     "title": "The Mysterious Visitor! The Two Warlords Meet!",
+     "chapters": "473–474",
+     "anime": "368–369",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 17,
+     "title": "Combination of Brains and Brawn! Oars and Moriah vs. the Straw Hats!",
+     "chapters": "475–476",
+     "anime": "370–371",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 18,
+     "title": "The Crew's Annihilation! Oars vs. Nightmare Luffy",
+     "chapters": "477–479",
+     "anime": "371–372",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 19,
+     "title": "Morning Comes! The Straw Hats' Ultimate Attack!",
+     "chapters": "480–482",
+     "anime": "373–374",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 20,
+     "title": "The Power That Can Deflect Anything?! Zoro Fights Prepared to Die!",
+     "chapters": "483–484",
+     "anime": "375–377",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 21,
+     "title": "Brook's Past! The Rumbar Pirates and Laboon!",
+     "chapters": "485–487",
+     "anime": "378–380",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 22,
+     "title": "Brook's Promise! The Eighth Member",
+     "chapters": "488–489",
+     "anime": "380–381",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Sabaody Archipelago",
+   "chapters": "490–513",
+   "anime": "385–405",
+   "duration": "5 hr, 3 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Flying Fish Riders",
+     "chapters": "490–491",
+     "anime": "385–386",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Iron Mask Duval",
+     "chapters": "492–493",
+     "anime": "387–388",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "Duval's Tragedy",
+     "chapters": "494–495",
+     "anime": "388–389",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Adventure on the Archipelago of Dancing Soap Bubbles",
+     "chapters": "496–497",
+     "anime": "390–391",
+     "duration": "31 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "The Embers of History",
+     "chapters": "498–500",
+     "anime": "392–394",
+     "duration": "44 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "The Auction House Incident",
+     "chapters": "501–502",
+     "anime": "395–396",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "An Island in Chaos",
+     "chapters": "503–504",
+     "anime": "397–398",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "Roger and Rayleigh",
+     "chapters": "505–506",
+     "anime": "399–400",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "Kizaru Arrives",
+     "chapters": "507–508",
+     "anime": "400–401",
+     "duration": "22 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "Kizaru vs. the Four Captains",
+     "chapters": "509–511",
+     "anime": "402–404",
+     "duration": "30 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 11,
+     "title": "I Couldn't Save Them!!!",
+     "chapters": "512–513",
+     "anime": "404–405",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Amazon Lily",
+   "chapters": "514–524",
+   "anime": "408–421",
+   "duration": "2 hr, 20 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Adventure on the Island of Women",
+     "chapters": "514–515",
+     "anime": "408–409",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Pirate Empress Boa Hancock",
+     "chapters": "516–517",
+     "anime": "410–411",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "The Arena",
+     "chapters": "518–519",
+     "anime": "412–413",
+     "duration": "22 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Hancock's Confession",
+     "chapters": "520–522",
+     "anime": "414–417",
+     "duration": "37 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "No One Can Stop This Now",
+     "chapters": "523–524",
+     "anime": "417–421",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Impel Down",
+   "chapters": "525–548",
+   "anime": "422–425, 430–451, 454",
+   "duration": "5 hr, 17 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "The Underwater Prison, Impel Down",
+     "chapters": "525–526",
+     "anime": "422–423, 454",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "First Son of the Sea",
+     "chapters": "527–528",
+     "anime": "424–425, 430",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "From One Hell to Another",
+     "chapters": "529–531",
+     "anime": "425, 430–432",
+     "duration": "39 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Inferno Hell",
+     "chapters": "532–533",
+     "anime": "433–434",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "Friend",
+     "chapters": "534–536",
+     "anime": "435–438, 446",
+     "duration": "35 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "A Ray of Hope",
+     "chapters": "537–538",
+     "anime": "438–440",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "Infinite Hell",
+     "chapters": "539–540",
+     "anime": "440–443",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "Yet Another Epic Incident",
+     "chapters": "541–543",
+     "anime": "443–446",
+     "duration": "37 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "To Sunshine and Freedom",
+     "chapters": "544–546",
+     "anime": "446–450",
+     "duration": "37 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "Thank You",
+     "chapters": "547–548",
+     "anime": "450–451",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "If You Could Go Anywhere... The Adventures of the Straw Hats",
+   "chapters": "543–560 cover stories",
+   "anime": "453–456",
+   "duration": "23 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "If You Could Go Anywhere... The Adventures of the Straw Hats",
+     "chapters": "543–560 cover stories",
+     "anime": "453–456",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Marineford",
+   "chapters": "549–580",
+   "anime": "452, 459–465, 467–489",
+   "duration": "7 hr, 18 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Marine Headquarters",
+     "chapters": "549–550",
+     "anime": "452, 459",
+     "duration": "31 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Ace and Whitebeard",
+     "chapters": "551–552",
+     "anime": "459–462",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "Conflict at the Summit",
+     "chapters": "553–554",
+     "anime": "462–463",
+     "duration": "16 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Justice Will Prevail!!",
+     "chapters": "555–556",
+     "anime": "464–465",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "Luffy and Whitebeard",
+     "chapters": "557–558",
+     "anime": "467–468",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "The Prisoners of Impel Down",
+     "chapters": "559–560",
+     "anime": "468–469",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "The Whirl Spider",
+     "chapters": "561–562",
+     "anime": "470–471",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "The Man Who Shook the World",
+     "chapters": "563–564",
+     "anime": "472–473",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "Assault",
+     "chapters": "565–566",
+     "anime": "474–475",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "Oris Plaza",
+     "chapters": "567",
+     "anime": "476",
+     "duration": "14 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 11,
+     "title": "The White Monster",
+     "chapters": "568–569",
+     "anime": "477–478",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 12,
+     "title": "The Execution Platform",
+     "chapters": "570–571",
+     "anime": "479–480",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 13,
+     "title": "The Times They Are A-Changin'",
+     "chapters": "572–573",
+     "anime": "481–482",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 14,
+     "title": "Thank You for Loving Me",
+     "chapters": "574",
+     "anime": "483–484",
+     "duration": "18 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 15,
+     "title": "Edward Newgate",
+     "chapters": "575–576",
+     "anime": "484–485",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 16,
+     "title": "A Gift to a New Era",
+     "chapters": "577–578",
+     "anime": "485–487",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 17,
+     "title": "The War's Conclusion",
+     "chapters": "579–580",
+     "anime": "488–489",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Post-War",
+   "chapters": "581–597",
+   "anime": "490–491, 493–498, 500–505, 507–516, Episode of Sabo",
+   "duration": "5 hr, 30 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Creeping Future",
+     "chapters": "581–582",
+     "anime": "490–491",
+     "duration": "30 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Gray Terminal",
+     "chapters": "583–584",
+     "anime": "493–495",
+     "duration": "40 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "Oath of Brotherhood",
+     "chapters": "585–586",
+     "anime": "496–498, 500–501, Episode of Sabo",
+     "duration": "42 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Sabo's Sea",
+     "chapters": "587–588",
+     "anime": "501–503",
+     "duration": "36 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "Will of the Winds",
+     "chapters": "589–590",
+     "anime": "503–505",
+     "duration": "45 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "Cheer",
+     "chapters": "591–592",
+     "anime": "507–510",
+     "duration": "39 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "NEWS",
+     "chapters": "593–594",
+     "anime": "510–512",
+     "duration": "36 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "3D2Y",
+     "chapters": "595–597",
+     "anime": "513–516",
+     "duration": "1 hr",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Return to Sabaody",
+   "chapters": "598–602",
+   "anime": "517–522",
+   "duration": "1 hr, 38 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Two Years Later",
+     "chapters": "598–599",
+     "anime": "517–519",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Island of New Beginnings",
+     "chapters": "599–600",
+     "anime": "518–520",
+     "duration": "31 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "Dive, Dive, Dive!",
+     "chapters": "601–602",
+     "anime": "520–522",
+     "duration": "33 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Fishman Island",
+   "chapters": "603–653",
+   "anime": "523–541, 543–573",
+   "duration": "13 hr, 3 min",
+   "english_dub_1080p": "5Z489ko1",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "To the Deep Sea",
+     "chapters": "603–604",
+     "anime": "523–524",
+     "duration": "31 min",
+     "english_dub_1080p": "dr8q6iT7",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Adventure in the Deep Sea",
+     "chapters": "605–606",
+     "anime": "524–526",
+     "duration": "28 min",
+     "english_dub_1080p": "9hay35NS",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "10,000 Meters Under the Sea",
+     "chapters": "607–608",
+     "anime": "526–527",
+     "duration": "27 min",
+     "english_dub_1080p": "aEb7DHcf",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Arrival at Coral Hill! The Nosebleed and the Devastating Prediction!",
+     "chapters": "609–610",
+     "anime": "528–529",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "The King of Fishman Island Invited to Ryugu Palace!",
+     "chapters": "611–612",
+     "anime": "530–531",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "The Mermaid Princess in Hard-Shell Tower! Shirahoshi of the Neptune Family!",
+     "chapters": "613–614",
+     "anime": "532–533",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "The Shirahoshi Kidnapping Incident and the Curse of the Mato Mato!",
+     "chapters": "614–615",
+     "anime": "533–534",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "The Beginning of the Vengeful Plan! Zoro vs. Hody!",
+     "chapters": "616–618",
+     "anime": "535–537",
+     "duration": "45 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "At the Sea Forest! Arlong and Hody",
+     "chapters": "619–620",
+     "anime": "538–539",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "Otohime, Fisher Tiger, and the Sun Pirates! The Fateful Encounter!",
+     "chapters": "621–622",
+     "anime": "540–541",
+     "duration": "35 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 11,
+     "title": "The Shocking Truth of Tiger! The End of the Sun Pirates",
+     "chapters": "623–624",
+     "anime": "543–545",
+     "duration": "35 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 12,
+     "title": "The Shipwrecked Celestial Dragon! A Bullet That Seals the Future",
+     "chapters": "625–626",
+     "anime": "545–546",
+     "duration": "39 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 13,
+     "title": "Shaking of the Kingdom! Luffy vs. Jinbe!",
+     "chapters": "627–629",
+     "anime": "547–550",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 14,
+     "title": "Gyoncorde Plaza Gathering! The Evil Drug's True Power",
+     "chapters": "630–631",
+     "anime": "550–551",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 15,
+     "title": "Hody's Dark Secret! The Straw Hats' Arrival",
+     "chapters": "632–633",
+     "anime": "552–553",
+     "duration": "30 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 16,
+     "title": "100,000 vs. 10! The Straw Hats' Explosive Moves",
+     "chapters": "634–635",
+     "anime": "554–556",
+     "duration": "36 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 17,
+     "title": "The General from the Future Land and the Crisis of Fishman Island's Destruction",
+     "chapters": "636–637",
+     "anime": "556–558",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 18,
+     "title": "I'll Protect Everything",
+     "chapters": "638–639",
+     "anime": "559–560",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 19,
+     "title": "What Are You?",
+     "chapters": "640–641",
+     "anime": "561–562",
+     "duration": "35 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 20,
+     "title": "Phantom",
+     "chapters": "642–645",
+     "anime": "562–567",
+     "duration": "30 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 21,
+     "title": "Death Is Also Revenge",
+     "chapters": "643–646",
+     "anime": "562–567",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 22,
+     "title": "The Path Toward the Sun",
+     "chapters": "647–649",
+     "anime": "567–569",
+     "duration": "42 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 23,
+     "title": "The Voice from the New World",
+     "chapters": "650–651",
+     "anime": "570–571",
+     "duration": "31 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 24,
+     "title": "The Hero's Hat",
+     "chapters": "652–653",
+     "anime": "572–573",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Punk Hazard",
+   "chapters": "654–699",
+   "anime": "574, 579–589, 591–626, 628",
+   "duration": "9 hr, 34 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Punk Hazard",
+     "chapters": "654–655",
+     "anime": "574, 579",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Adventure on the Burning Island",
+     "chapters": "656–658",
+     "anime": "580–583",
+     "duration": "45 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "About My Torso",
+     "chapters": "659–660",
+     "anime": "583–585",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "The Lake of Bandits",
+     "chapters": "661–662",
+     "anime": "585–587",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "CC",
+     "chapters": "663–664",
+     "anime": "588–589",
+     "duration": "35 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "Yeti Cool Brothers",
+     "chapters": "665–666",
+     "anime": "591–592",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "Pirate Alliance",
+     "chapters": "667–668",
+     "anime": "593–594",
+     "duration": "31 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "Blizzard with a Chance of Slime",
+     "chapters": "669–670",
+     "anime": "595–596",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "My Name Is Kin'emon!!",
+     "chapters": "671–672",
+     "anime": "597–598",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "Vergo and Joker! The Beginning of Caesar's Masterplan!",
+     "chapters": "673–674",
+     "anime": "599–600",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 11,
+     "title": "The Experiment Begins! Shinokuni Unleashed!",
+     "chapters": "675–676",
+     "anime": "601–602",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 12,
+     "title": "The Counterattack Begins!",
+     "chapters": "677–678",
+     "anime": "603–604",
+     "duration": "22 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 13,
+     "title": "G-5's Sacrifice and the Betrayal of the Vice Admiral!",
+     "chapters": "679–680",
+     "anime": "604–606",
+     "duration": "22 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 14,
+     "title": "The Mastermind in the Shadows and the Battle Between Gas and Rubber!",
+     "chapters": "681–682",
+     "anime": "607–608",
+     "duration": "19 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 15,
+     "title": "Vice Admiral vs. Vice Admiral and the Truth Behind Punk Hazard's Destruction!",
+     "chapters": "683–684",
+     "anime": "609–610",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 16,
+     "title": "The Dragon Named Momonosuke and the Menacing Snow Fruit User!",
+     "chapters": "685–686",
+     "anime": "611–612",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 17,
+     "title": "Zoro's Strongest One-Sword Style and Mocha's Plight!",
+     "chapters": "687–688",
+     "anime": "613–614",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 18,
+     "title": "Luffy and Law's All-out Attack! The Takeover of the New Era!",
+     "chapters": "689–690",
+     "anime": "615–616",
+     "duration": "20 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 19,
+     "title": "The Strongest Grizzly Magnum and the Assassins from Dressrosa!",
+     "chapters": "691–692",
+     "anime": "617–618",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 20,
+     "title": "Die for Me! The Dangerous Man Makes His Move!",
+     "chapters": "693–695",
+     "anime": "619–621",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 21,
+     "title": "The Alliance's Target and the Departure!",
+     "chapters": "696–697",
+     "anime": "622–623",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 22,
+     "title": "The Arrival of the Mysterious Man and the News Coo!",
+     "chapters": "698–699",
+     "anime": "624–626, 628",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Dressrosa",
+   "chapters": "700–800",
+   "anime": "628–745",
+   "duration": "22 hr, 6 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Arriving at Dressrosa! The Country of Passion, Love, and Toys!",
+     "chapters": "700–701",
+     "anime": "628–631",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Corrida Colosseum! The Great Tournament",
+     "chapters": "702–703",
+     "anime": "631–633",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "The Colosseum of Many New Faces and Maynard the Pursuer!",
+     "chapters": "704–705",
+     "anime": "633–635",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Bellamy's Changed Motivations and B Block's Start!",
+     "chapters": "706–707",
+     "anime": "634–637",
+     "duration": "18 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "B Block on Fire! Outlandish Competitors and King Punch!",
+     "chapters": "708–709",
+     "anime": "637–638",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "To Green Bit! The Adventure in the Land of Dwarves!",
+     "chapters": "710–711",
+     "anime": "639–642",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "Doflamingo Arrives! The Ultimate Schemer!",
+     "chapters": "712–713",
+     "anime": "640–643",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "Closely Contested Block C! Lucy and Ucy!",
+     "chapters": "714–715",
+     "anime": "643–645",
+     "duration": "20 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "C Block's Blazing Battle and the Forgotten of Dressrosa!",
+     "chapters": "716–717",
+     "anime": "646–647",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "The Tontatta Rebellion and the C Block Finale!",
+     "chapters": "718–719",
+     "anime": "648–649",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 11,
+     "title": "A Sad Past! Rebecca and Soldier-san",
+     "chapters": "720–721",
+     "anime": "650–651",
+     "duration": "30 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 12,
+     "title": "D Block's Fiery Start and the Heavenly Demon's Revelation!",
+     "chapters": "722–723",
+     "anime": "652–654",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 13,
+     "title": "Law's New Strategy and the Colosseum's Underground Nightmare!",
+     "chapters": "724–725",
+     "anime": "655–657",
+     "duration": "22 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 14,
+     "title": "The Plight of the Riku Clan! The Lurking Hero Awaits in the Shadows!",
+     "chapters": "726–727",
+     "anime": "648, 657–659",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 15,
+     "title": "Doflamingo's Relentless Pursuit",
+     "chapters": "728–729",
+     "anime": "660–661",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 16,
+     "title": "SOP Strategy",
+     "chapters": "730–731",
+     "anime": "657, 662–663",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 17,
+     "title": "The Underground World",
+     "chapters": "732–733",
+     "anime": "664–665",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 18,
+     "title": "Fujitora's Outlook",
+     "chapters": "734–735",
+     "anime": "666–667",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 19,
+     "title": "Diamante and Pica",
+     "chapters": "736–737",
+     "anime": "668–670",
+     "duration": "20 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 20,
+     "title": "Captain",
+     "chapters": "738–739",
+     "anime": "670–672",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 21,
+     "title": "Usoland the Liar",
+     "chapters": "740–741",
+     "anime": "672–675",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 22,
+     "title": "Dressrosa in Turmoil",
+     "chapters": "742–743",
+     "anime": "675–678",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 23,
+     "title": "Bird Cage",
+     "chapters": "744–745",
+     "anime": "678–680",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 24,
+     "title": "Executive Officer Pica",
+     "chapters": "746–747",
+     "anime": "681–683",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 25,
+     "title": "Onward!! Army of Rogues",
+     "chapters": "748–749",
+     "anime": "683–686",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 26,
+     "title": "The State of the War",
+     "chapters": "750–751",
+     "anime": "685–688",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 27,
+     "title": "Battle",
+     "chapters": "752–753",
+     "anime": "688–691",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 28,
+     "title": "A Man's World",
+     "chapters": "754–755",
+     "anime": "691–693",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 29,
+     "title": "Trump Card",
+     "chapters": "756–757",
+     "anime": "693–696",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 30,
+     "title": "Secret Plan",
+     "chapters": "758–759",
+     "anime": "694, 696–698",
+     "duration": "22 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 31,
+     "title": "The Operation Fruit",
+     "chapters": "760–761",
+     "anime": "699–700",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 32,
+     "title": "White Town",
+     "chapters": "762–763",
+     "anime": "701–702",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 33,
+     "title": "The Island of Fate: Minion",
+     "chapters": "764–765",
+     "anime": "703–704",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 34,
+     "title": "Cora",
+     "chapters": "766–767",
+     "anime": "705–706",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 35,
+     "title": "Bellamy the Pirate",
+     "chapters": "768–769",
+     "anime": "707–709",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 36,
+     "title": "The Spear of Elbaph and Don Sai",
+     "chapters": "770–771",
+     "anime": "708–711",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 37,
+     "title": "Cabbage and Lomeo",
+     "chapters": "772–773",
+     "anime": "711–713",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 38,
+     "title": "To Russian, with Love",
+     "chapters": "774–775",
+     "anime": "714–716",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 39,
+     "title": "Zoro vs. Pica",
+     "chapters": "776–778",
+     "anime": "716–719",
+     "duration": "42 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 40,
+     "title": "The Curse of Heart",
+     "chapters": "779–781",
+     "anime": "720–723",
+     "duration": "41 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 41,
+     "title": "In My Way",
+     "chapters": "782–783",
+     "anime": "723–725",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 42,
+     "title": "Gear Fourth",
+     "chapters": "784–785",
+     "anime": "726–728",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 43,
+     "title": "Gatz",
+     "chapters": "786–787",
+     "anime": "728–730",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 44,
+     "title": "Heaven and Earth",
+     "chapters": "788–790",
+     "anime": "730–733",
+     "duration": "39 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 45,
+     "title": "Prostration",
+     "chapters": "791–793",
+     "anime": "734–736",
+     "duration": "40 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 46,
+     "title": "Sabo's Adventure",
+     "chapters": "794–795",
+     "anime": "737–739",
+     "duration": "36 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 47,
+     "title": "Soldier's Conviction",
+     "chapters": "796–797",
+     "anime": "740–742",
+     "duration": "37 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 48,
+     "title": "Father and Sons",
+     "chapters": "798–800",
+     "anime": "742–745",
+     "duration": "42 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Zou",
+   "chapters": "801–822",
+   "anime": "746–747, 751–774, 776",
+   "duration": "5 hr",
+   "english_dub_1080p": null,
+   "english_dub_any": [],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Zou",
+     "chapters": "801–803",
+     "anime": "746–747, 751–753",
+     "duration": "38 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "The Mink Tribe",
+     "chapters": "804–805",
+     "anime": "753–754",
+     "duration": "20 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "At Rightflank Fortress",
+     "chapters": "806–807",
+     "anime": "755–757",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Duke Inuarashi and Master Nekomamushi",
+     "chapters": "808–809",
+     "anime": "757–760",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "The Curly Hat Pirates Arrive",
+     "chapters": "810–811",
+     "anime": "759–762",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "Tea Party Invitation",
+     "chapters": "812–813",
+     "anime": "762–764",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "Let's Go See Master Nekomamushi",
+     "chapters": "814–815",
+     "anime": "764–766",
+     "duration": "30 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "Raizo of the Mist",
+     "chapters": "816–817",
+     "anime": "767–769",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "Momonosuke, Heir of the Kozuki Family",
+     "chapters": "818–819",
+     "anime": "769–772",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "Understood",
+     "chapters": "820–822",
+     "anime": "772–774, 776",
+     "duration": "44 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Whole Cake Island",
+   "chapters": "823–902",
+   "anime": "777–779, 783–877",
+   "duration": "21 hr, 16 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "A World Abuzz",
+     "chapters": "823–824",
+     "anime": "777–779, 783",
+     "duration": "31 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "0 and 4",
+     "chapters": "825–826",
+     "anime": "783–785",
+     "duration": "33 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "Totto Land",
+     "chapters": "827–828",
+     "anime": "785–788",
+     "duration": "31 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Pirate Emperor, Charlotte Linlin",
+     "chapters": "829–830",
+     "anime": "788–790",
+     "duration": "31 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "Adventure in the Mysterious Forest",
+     "chapters": "831–832",
+     "anime": "791–793",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "Vinsmoke Judge",
+     "chapters": "833–834",
+     "anime": "793–795",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "Lola's Vivre Card",
+     "chapters": "835–836",
+     "anime": "796–798",
+     "duration": "31 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "Luffy vs. Commander Cracker",
+     "chapters": "837–838",
+     "anime": "798–800",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "The Iron Mask",
+     "chapters": "839–840",
+     "anime": "800–803, 807",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "To the East Blue",
+     "chapters": "841–842",
+     "anime": "804–806",
+     "duration": "35 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 11,
+     "title": "Luffy vs. Sanji",
+     "chapters": "843–844",
+     "anime": "806–808",
+     "duration": "26 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 12,
+     "title": "Forces of Rage",
+     "chapters": "845–846",
+     "anime": "809–812",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 13,
+     "title": "Luffy and Big Mom",
+     "chapters": "847–848",
+     "anime": "812–815",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 14,
+     "title": "A Ray of Light",
+     "chapters": "849–850",
+     "anime": "814–817",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 15,
+     "title": "Germa's Failure",
+     "chapters": "851–852",
+     "anime": "817–820",
+     "duration": "35 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 16,
+     "title": "Not Here",
+     "chapters": "853–854",
+     "anime": "820–822",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 17,
+     "title": "Liar",
+     "chapters": "855–856",
+     "anime": "823–825",
+     "duration": "33 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 18,
+     "title": "Rook",
+     "chapters": "857–858",
+     "anime": "826–828",
+     "duration": "36 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 19,
+     "title": "Emperor Assassination Plan",
+     "chapters": "859–860",
+     "anime": "828–830",
+     "duration": "33 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 20,
+     "title": "Veteran Actor",
+     "chapters": "861–862",
+     "anime": "831–832",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 21,
+     "title": "The Honorable",
+     "chapters": "863–864",
+     "anime": "831, 833–834",
+     "duration": "35 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 22,
+     "title": "Hey, Mother",
+     "chapters": "865–866",
+     "anime": "835–836",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 23,
+     "title": "HAPPY BIRTHDAY",
+     "chapters": "867–868",
+     "anime": "837–839",
+     "duration": "33 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 24,
+     "title": "Under Siege",
+     "chapters": "869–870",
+     "anime": "839–841",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 25,
+     "title": "You Can Do It, Caesar!!",
+     "chapters": "870–872",
+     "anime": "841–843",
+     "duration": "35 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 26,
+     "title": "Become My Servant",
+     "chapters": "873–874",
+     "anime": "843–846",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 27,
+     "title": "A Woman's Honor",
+     "chapters": "875–876",
+     "anime": "846–848",
+     "duration": "33 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 28,
+     "title": "Mink Pedro, Captain of the Guardians",
+     "chapters": "877–878",
+     "anime": "848–850",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 29,
+     "title": "Zero Escape",
+     "chapters": "879–880",
+     "anime": "851–853",
+     "duration": "30 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 30,
+     "title": "Wave Room",
+     "chapters": "881–883",
+     "anime": "853–855, 858",
+     "duration": "33 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 31,
+     "title": "Merienda",
+     "chapters": "883–884",
+     "anime": "856–858",
+     "duration": "31 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 32,
+     "title": "Way of Life",
+     "chapters": "885–886",
+     "anime": "858–860",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 33,
+     "title": "Lion",
+     "chapters": "887–888",
+     "anime": "860–862",
+     "duration": "30 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 34,
+     "title": "Unknown Mama",
+     "chapters": "889–891",
+     "anime": "862–865",
+     "duration": "37 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 35,
+     "title": "They Believe in Me",
+     "chapters": "891–893",
+     "anime": "865–868",
+     "duration": "36 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 36,
+     "title": "Pirate Luffy vs. Commander Katakuri",
+     "chapters": "892–895",
+     "anime": "865, 867–870",
+     "duration": "33 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 37,
+     "title": "One Last Thing",
+     "chapters": "896–897",
+     "anime": "871–872",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 38,
+     "title": "BAD END MUSICAL",
+     "chapters": "898–900",
+     "anime": "873–875",
+     "duration": "41 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 39,
+     "title": "END ROLL",
+     "chapters": "901–902",
+     "anime": "876–877",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Reverie",
+   "chapters": "903–908",
+   "anime": "878–889",
+   "duration": "1 hr, 37 min",
+   "english_dub_1080p": "Cp4KrdKb",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "The Fifth Emperor",
+     "chapters": "903–904",
+     "anime": "878–880",
+     "duration": "33 min",
+     "english_dub_1080p": "k9TAcApV",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "A Beautiful World",
+     "chapters": "905–906",
+     "anime": "881–885",
+     "duration": "35 min",
+     "english_dub_1080p": "XTYkykTo",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "The Empty Throne",
+     "chapters": "907–908",
+     "anime": "886–889",
+     "duration": "28 min",
+     "english_dub_1080p": "7N72un1a",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Wano",
+   "chapters": "909–1057",
+   "anime": "890–894, 897–906, 908–1028, 1031–1083, 1085",
+   "duration": "31 hr, 46 min so far",
+   "english_dub_1080p": "NADiYYhV",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": "Bpo6EuXK",
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Onward to Wano",
+     "chapters": "909–910",
+     "anime": "890–891",
+     "duration": "22 min",
+     "english_dub_1080p": "LMSmTxDn",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "Seppuku",
+     "chapters": "909–911",
+     "anime": "892–894",
+     "duration": "29 min",
+     "english_dub_1080p": "YizsqMyh",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": "oWvoEdGw",
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "Amigasa Village",
+     "chapters": "911–912",
+     "anime": "894, 897",
+     "duration": "34 min",
+     "english_dub_1080p": "gc6YnZSs",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Tsuru Returns the Favor",
+     "chapters": "913",
+     "anime": "898–899",
+     "duration": "20 min",
+     "english_dub_1080p": "QP29aCmT",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "Okobore Town",
+     "chapters": "914–915",
+     "anime": "900–902",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "Wano's Grand Sumo Tournament",
+     "chapters": "915–916",
+     "anime": "902–903",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "The Provisions Ship",
+     "chapters": "916–917",
+     "anime": "904–905",
+     "duration": "31 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "The Ruins of Oden Castle",
+     "chapters": "918–919",
+     "anime": "906, 908–909",
+     "duration": "38 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "I Love Oden",
+     "chapters": "919–920",
+     "anime": "909–911",
+     "duration": "30 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "Shutenmaru",
+     "chapters": "921–922",
+     "anime": "911–913",
+     "duration": "37 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 11,
+     "title": "Emperor Kaido vs. Luffy",
+     "chapters": "922–923",
+     "anime": "914–915",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 12,
+     "title": "Hah",
+     "chapters": "924",
+     "anime": "916",
+     "duration": "20 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 13,
+     "title": "Void",
+     "chapters": "925–926",
+     "anime": "917–919, 924",
+     "duration": "36 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 14,
+     "title": "Otoko the Kamuro",
+     "chapters": "926–927",
+     "anime": "919–922",
+     "duration": "38 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 15,
+     "title": "Oiran Komurasaki Arrives",
+     "chapters": "928–930",
+     "anime": "921–923",
+     "duration": "38 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 16,
+     "title": "Soba Mask",
+     "chapters": "930–931",
+     "anime": "923–926",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 17,
+     "title": "The Shogun and the Oiran",
+     "chapters": "932–933",
+     "anime": "926–928",
+     "duration": "39 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 18,
+     "title": "Hyogoro the Flower",
+     "chapters": "934–935",
+     "anime": "929–931",
+     "duration": "37 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 19,
+     "title": "Gyukimaru of Bandit's Bridge",
+     "chapters": "936–938",
+     "anime": "931–934",
+     "duration": "37 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 20,
+     "title": "A Woman's Secret",
+     "chapters": "938–939",
+     "anime": "934–936",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 21,
+     "title": "Sparks of Rebellion",
+     "chapters": "940–941",
+     "anime": "936–938",
+     "duration": "34 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 22,
+     "title": "Shimotsuki Yasuie, the Daimyo of Hakumai",
+     "chapters": "941–942",
+     "anime": "939–940",
+     "duration": "29 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 23,
+     "title": "SMILE",
+     "chapters": "943–944",
+     "anime": "941–943",
+     "duration": "39 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 24,
+     "title": "Olin",
+     "chapters": "944–945",
+     "anime": "942–944",
+     "duration": "22 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 25,
+     "title": "Queen vs. Olin",
+     "chapters": "946–947",
+     "anime": "945–947",
+     "duration": "33 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 26,
+     "title": "Mummy",
+     "chapters": "948–949",
+     "anime": "947–949",
+     "duration": "32 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 27,
+     "title": "A Soldier's Dream",
+     "chapters": "950–951",
+     "anime": "950–951",
+     "duration": "30 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 28,
+     "title": "RAMPAGE",
+     "chapters": "951–952",
+     "anime": "952–953",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 29,
+     "title": "Once a Fox",
+     "chapters": "953–954",
+     "anime": "954–955",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 30,
+     "title": "Enma",
+     "chapters": "954–955",
+     "anime": "955–956",
+     "duration": "27 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 31,
+     "title": "Big News",
+     "chapters": "956",
+     "anime": "957",
+     "duration": "18 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 32,
+     "title": "Ultimate",
+     "chapters": "957",
+     "anime": "958",
+     "duration": "16 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 33,
+     "title": "The Designated Port",
+     "chapters": "958–959",
+     "anime": "959–960",
+     "duration": "25 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 34,
+     "title": "The Day of the Mountain God",
+     "chapters": "960–961",
+     "anime": "960–961",
+     "duration": "23 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 35,
+     "title": "Daimyo and Retainers",
+     "chapters": "962–963",
+     "anime": "961–963",
+     "duration": "30 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 36,
+     "title": "Oden's Adventure",
+     "chapters": "964–965",
+     "anime": "963–964",
+     "duration": "28 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 37,
+     "title": "Roger and Whitebeard",
+     "chapters": "965–966",
+     "anime": "964–967",
+     "duration": "36 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 38,
+     "title": "Roger's Adventure",
+     "chapters": "967",
+     "anime": "967–968",
+     "duration": "21 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 39,
+     "title": "Fool of a Lord",
+     "chapters": "968–969",
+     "anime": "969–971",
+     "duration": "38 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 40,
+     "title": "Oden Was Meant to Boil",
+     "chapters": "970–972",
+     "anime": "971–975",
+     "duration": "41 min",
+     "english_dub_1080p": "Usn4fXut",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 41,
+     "title": "The Kozuki Clan",
+     "chapters": "972–974",
+     "anime": "975–977",
+     "duration": "35 min",
+     "english_dub_1080p": "Ug3nkXdy",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 42,
+     "title": "Kin'emon's Clever Ruse",
+     "chapters": "975–976",
+     "anime": "978–980",
+     "duration": "33 min",
+     "english_dub_1080p": "wDkXF1Ay",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 43,
+     "title": "The Party's Off!!!",
+     "chapters": "977–978",
+     "anime": "981–982",
+     "duration": "28 min",
+     "english_dub_1080p": "vr8153Sz",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 44,
+     "title": "A Family Matter",
+     "chapters": "978–979",
+     "anime": "983–985",
+     "duration": "27 min",
+     "english_dub_1080p": "ovDSCWQN",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 45,
+     "title": "Fighting Music",
+     "chapters": "980–981",
+     "anime": "985–988",
+     "duration": "30 min",
+     "english_dub_1080p": "gsdV8Bzf",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 46,
+     "title": "Thunder",
+     "chapters": "982–983",
+     "anime": "988–991",
+     "duration": "30 min",
+     "english_dub_1080p": "U6ZyPaSP",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 47,
+     "title": "My Bible",
+     "chapters": "984–985",
+     "anime": "991–994",
+     "duration": "33 min",
+     "english_dub_1080p": "ecBQqq6n",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 48,
+     "title": "Retainers of Glory",
+     "chapters": "986–987",
+     "anime": "994–997",
+     "duration": "34 min",
+     "english_dub_1080p": "yrnbGExM",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 49,
+     "title": "I Can't Imagine Losing",
+     "chapters": "988–989",
+     "anime": "997–1000",
+     "duration": "31 min",
+     "english_dub_1080p": "VFBFwoVK",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": "S2E4nqYD",
+     "english_subtitles": true
+    },
+    {
+     "number": 50,
+     "title": "Army of One",
+     "chapters": "990–991",
+     "anime": "1000–1003",
+     "duration": "31 min",
+     "english_dub_1080p": "r27ZyQk6",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 51,
+     "title": "Remnants",
+     "chapters": "992–993",
+     "anime": "1003–1006",
+     "duration": "29 min",
+     "english_dub_1080p": "pGypGGA8",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 52,
+     "title": "A Kunoichi's Oath",
+     "chapters": "994–995",
+     "anime": "1006–1009",
+     "duration": "26 min",
+     "english_dub_1080p": "aKUp22bQ",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 53,
+     "title": "Flame Clouds",
+     "chapters": "996–997",
+     "anime": "1009–1011",
+     "duration": "32 min",
+     "english_dub_1080p": "pbCbveKU",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 54,
+     "title": "The Sake I Brewed To Drink With You",
+     "chapters": "998–999",
+     "anime": "1012–1014",
+     "duration": "32 min",
+     "english_dub_1080p": "AzaAjTrS",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 55,
+     "title": "Straw Hat Luffy",
+     "chapters": "1000",
+     "anime": "1015",
+     "duration": "12 min",
+     "english_dub_1080p": "xqVMHPPz",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": "PxEe4MPa",
+     "english_subtitles": true
+    },
+    {
+     "number": 56,
+     "title": "Battle of Monsters on Onigashima",
+     "chapters": "1001–1002",
+     "anime": "1016–1017",
+     "duration": "25 min",
+     "english_dub_1080p": "oS3oLTc1",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 57,
+     "title": "Millet Dumplings",
+     "chapters": "1003–1004",
+     "anime": "1018–1020",
+     "duration": "29 min",
+     "english_dub_1080p": "ZnL4vfwQ",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 58,
+     "title": "The Honorable Hyogoro \"the Flower\"",
+     "chapters": "1005–1006",
+     "anime": "1020–1022",
+     "duration": "30 min",
+     "english_dub_1080p": "sNKZ6zXX",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 59,
+     "title": "Leader of the Mt. Atama Thieves, Ashura Doji",
+     "chapters": "1007–1008",
+     "anime": "1023–1025",
+     "duration": "30 min",
+     "english_dub_1080p": "BJdEfhTA",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 60,
+     "title": "Conqueror's Haki",
+     "chapters": "1009–1010",
+     "anime": "1025–1028",
+     "duration": "26 min",
+     "english_dub_1080p": "4DUKwnsi",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 61,
+     "title": "The Sweet Bean Code",
+     "chapters": "1011–1012",
+     "anime": "1028, 1031–1032",
+     "duration": "25 min",
+     "english_dub_1080p": "xPKYVsvY",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 62,
+     "title": "Anarchy in the BM (Big Mom)",
+     "chapters": "1012–1013",
+     "anime": "1032–1034",
+     "duration": "24 min",
+     "english_dub_1080p": "TUDvhULR",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": "V2x8N1h5",
+     "english_subtitles": true
+    },
+    {
+     "number": 63,
+     "title": "The Ham",
+     "chapters": "1014–1015",
+     "anime": "1034–1036",
+     "duration": "32 min",
+     "english_dub_1080p": "BA1YiBCW",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Egghead",
+   "chapters": "1058–1126",
+   "anime": "1086–1155",
+   "duration": "10 hr, 58 min so far",
+   "english_dub_1080p": "nKaeVsMp",
+   "english_dub_any": [
+    "1080p",
+    "480p",
+    "720p"
+   ],
+   "english_dub_extended_1080p": "BiCB3xar",
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "New Emperors",
+     "chapters": "1058–1059",
+     "anime": "1086–1088",
+     "duration": "24 min",
+     "english_dub_1080p": "HZ9VRHCV",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 2,
+     "title": "The Matter Involving Captain Koby",
+     "chapters": "1059–1060",
+     "anime": "1087–1088",
+     "duration": "23 min",
+     "english_dub_1080p": "6dAAEysn",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 3,
+     "title": "Future Island Egghead",
+     "chapters": "1060–1061",
+     "anime": "1089–1090",
+     "duration": "30 min",
+     "english_dub_1080p": "dViiCH7s",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 4,
+     "title": "Adventure in the Land of Science",
+     "chapters": "1062–1063",
+     "anime": "1091–1093",
+     "duration": "31 min",
+     "english_dub_1080p": "QLxB65mK",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 5,
+     "title": "The Six Vegapunks",
+     "chapters": "1064–1065",
+     "anime": "1093–1095",
+     "duration": "34 min",
+     "english_dub_1080p": "eWTZ5oqM",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 6,
+     "title": "The Will of Ohara",
+     "chapters": "1066",
+     "anime": "1096–1097",
+     "duration": "21 min",
+     "english_dub_1080p": "uxqFFfye",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 7,
+     "title": "Punk Records",
+     "chapters": "1067–1068",
+     "anime": "1097–1099",
+     "duration": "33 min",
+     "english_dub_1080p": "U5Wexonx",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 8,
+     "title": "The Strongest Form of Humanity",
+     "chapters": "1069–1070",
+     "anime": "1099–1102",
+     "duration": "35 min",
+     "english_dub_1080p": "pDnNX1Zt",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": "tqUzTiqy",
+     "english_subtitles": true
+    },
+    {
+     "number": 9,
+     "title": "The Weight of Memory",
+     "chapters": "1071–1072",
+     "anime": "1102–1104",
+     "duration": "36 min",
+     "english_dub_1080p": "npXzq1ea",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 10,
+     "title": "Miss Buckingham Stussy",
+     "chapters": "1073–1074",
+     "anime": "1104–1107",
+     "duration": "36 min",
+     "english_dub_1080p": "6ybBnKdw",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 11,
+     "title": "Labophase Death Game",
+     "chapters": "1075–1076",
+     "anime": "1107–1109",
+     "duration": "31 min",
+     "english_dub_1080p": "kHLnuMfV",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 12,
+     "title": "Escape Limit",
+     "chapters": "1077–1078",
+     "anime": "1108, 1110–1111",
+     "duration": "28 min",
+     "english_dub_1080p": "iCLnzB7x",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 13,
+     "title": "The Emperor's Crew, The Red Hair Pirates",
+     "chapters": "1079",
+     "anime": "1112",
+     "duration": "15 min",
+     "english_dub_1080p": "XsBTsSKS",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": "pEtBvN7g",
+     "english_subtitles": true
+    },
+    {
+     "number": 14,
+     "title": "The Legendary Hero",
+     "chapters": "1080–1081",
+     "anime": "1113–1115",
+     "duration": "39 min",
+     "english_dub_1080p": "2Jhsr7LC",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": "GfwwxsJm",
+     "english_subtitles": true
+    },
+    {
+     "number": 15,
+     "title": "Let's Go and Take It!!",
+     "chapters": "1082–1083",
+     "anime": "1116–1117",
+     "duration": "31 min",
+     "english_dub_1080p": "d4ALxqoq",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 16,
+     "title": "The Attempted Murder of a Celestial Dragon",
+     "chapters": "1084–1085",
+     "anime": "1118–1119",
+     "duration": "24 min",
+     "english_dub_1080p": "VibNH5zZ",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 17,
+     "title": "The Five Elders",
+     "chapters": "1085–1086",
+     "anime": "1119–1120",
+     "duration": "20 min",
+     "english_dub_1080p": "CidfdncY",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 18,
+     "title": "The Final Lesson",
+     "chapters": "1087–1088",
+     "anime": "1121–1122",
+     "duration": "34 min",
+     "english_dub_1080p": "tHsTGVSW",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 19,
+     "title": "Hostage Situation",
+     "chapters": "1089–1090",
+     "anime": "1123–1124",
+     "duration": "30 min",
+     "english_dub_1080p": "B7SbPRvR",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": "GMWotwFR",
+     "english_subtitles": true
+    },
+    {
+     "number": 20,
+     "title": "Sentomaru",
+     "chapters": "1091–1092",
+     "anime": "1125–1126",
+     "duration": "30 min",
+     "english_dub_1080p": "ptvLmfWn",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    },
+    {
+     "number": 21,
+     "title": "Luffy vs. Kizaru",
+     "chapters": "1093–1094",
+     "anime": "1127–1128",
+     "duration": "28 min",
+     "english_dub_1080p": "prkdaM2P",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": "8Ro2A3z8",
+     "english_subtitles": true
+    },
+    {
+     "number": 22,
+     "title": "Kuma Bear",
+     "chapters": "1095–1096",
+     "anime": "1129–1130",
+     "duration": "33 min",
+     "english_dub_1080p": "4ZrCZ3ZH",
+     "english_dub_any": [
+      "1080p",
+      "480p",
+      "720p"
+     ],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  },
+  {
+   "title": "Special: One Piece Fan Letter",
+   "chapters": "One Piece Novel: Straw Hat Stories",
+   "anime": "One Piece Fan Letter",
+   "duration": "24 min",
+   "english_dub_1080p": null,
+   "english_dub_any": [],
+   "english_dub_extended_1080p": null,
+   "english_subtitles": true,
+   "episodes": [
+    {
+     "number": 1,
+     "title": "Special: One Piece Fan Letter",
+     "chapters": "One Piece Novel: Straw Hat Stories",
+     "anime": "One Piece Fan Letter",
+     "duration": "24 min",
+     "english_dub_1080p": null,
+     "english_dub_any": [],
+     "english_dub_extended_1080p": null,
+     "english_subtitles": true
+    }
+   ]
+  }
+ ]
+}
