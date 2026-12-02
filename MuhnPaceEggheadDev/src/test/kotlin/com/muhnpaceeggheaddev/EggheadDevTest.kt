@@ -2,6 +2,7 @@ package com.muhnpaceeggheaddev
 
 import com.lagradost.cloudstream3.APIHolder
 import com.lagradost.cloudstream3.MainPageRequest
+import com.lagradost.cloudstream3.SeasonData
 import com.lagradost.cloudstream3.utils.ExtractorLink
 import com.lagradost.cloudstream3.utils.ExtractorLinkType
 import com.muhnpaceeggheaddev.baseline.EditResearchRegistry
@@ -19,7 +20,7 @@ import org.junit.Test
 import java.io.IOException
 
 class EggheadDevTest {
-    private val first = ExpansionMetadata.episodes.first()
+    private val first = ExpansionMetadata.egghead.first()
     // Offline transport fixtures only. No fixture file is registered in the shipped provider.
     private val file = ApprovedFile(SourceType.ONE_PACE, "testFixture", "a".repeat(64), setOf("en"), first.originalEpisodes)
 
@@ -44,7 +45,7 @@ class EggheadDevTest {
 
     private fun reviewedOriginals(data: String): List<Int> =
         legacyCoverage[data.substringAfterLast('/')]
-            ?: reviewedEggheadReleases.getValue(data.substringAfter("/one-piece/")).file.originalEpisodes
+            ?: reviewedReleases.getValue(data.substringAfter("/one-piece/")).file.originalEpisodes
 
     @Test
     fun bothPluginsRegisterWithSeparateNames() {
@@ -67,7 +68,8 @@ class EggheadDevTest {
 
     @Test
     fun reviewedStoryOrderAndUnreleasedSeason() {
-        val rows = ExpansionMetadata.episodes
+        val rows = ExpansionMetadata.egghead
+        assertEquals(ExpansionMetadata.gapFills + rows, ExpansionMetadata.episodes)
         assertEquals((1..45).toList(), rows.map { it.number })
         assertEquals(setOf(17), rows.map { it.season }.toSet())
         assertEquals((1086..1155).toSet(), rows.flatMap { it.originalEpisodes }.toSet())
@@ -79,14 +81,15 @@ class EggheadDevTest {
         assertEquals(listOf(1139, 1140), rows[29].originalEpisodes)
         assertEquals((1141..1155).toList(), rows.filter { it.preferred == SourceType.ORIGINAL }.map { it.originalEpisodes.single() })
         val catalogue = ExpansionCatalogue()
-        assertEquals(rows.take(30), catalogue.availableEpisodes)
+        assertEquals(ExpansionMetadata.gapFills + rows.take(30), catalogue.availableEpisodes)
         for (story in catalogue.availableEpisodes) {
             val source = catalogue.choices(story).single()
             assertEquals(story.preferred, source.type)
             assertEquals(story.originalEpisodes, source.originalEpisodes)
         }
-        assertEquals(catalogue.availableEpisodes.map { it.key }.toSet(), reviewedEggheadReleases.keys)
+        assertEquals(catalogue.availableEpisodes.map { it.key }.toSet(), reviewedReleases.keys)
         assertEquals(30, reviewedEggheadReleases.values.map { it.file.id }.toSet().size)
+        assertEquals(37, reviewedReleases.values.map { it.file.id }.toSet().size)
     }
 
     @Test
@@ -95,7 +98,7 @@ class EggheadDevTest {
         val partial = file.copy(type = SourceType.ORIGINAL, originalEpisodes = listOf(1086))
         val japanese = file.copy(audioTracks = setOf("ja"))
         val dual = file.copy(audioTracks = setOf("ja", "en"))
-        val third = ExpansionMetadata.episodes[2]
+        val third = ExpansionMetadata.egghead[2]
         val catalogue = ExpansionCatalogue(mapOf(first.key to (sources + listOf(partial, japanese, dual)),
             third.key to listOf(file.copy(originalEpisodes = third.originalEpisodes))))
         assertEquals(SourceType.entries, catalogue.choices(first).map { it.type })
@@ -270,14 +273,21 @@ class EggheadDevTest {
         val current = provider.load(provider.search("one piece").single().url)!!
         assertEquals("One Piece (Muhn Pace)", current.name)
         assertEquals(provider.seriesUrl, current.uniqueUrl)
-        assertEquals(previous.seasonNames, current.seasonNames)
-        assertEquals(15, current.seasonNames!!.size)
-        assertEquals(303, current.episodes.size)
+        // The numbered series adds Reverie as season 15 and lists Wano as season 16.
+        assertEquals((previous.seasonNames!!.map { if (it.season == 15) it.copy(season = 16) else it } +
+            SeasonData(15, "Reverie Arc", null)).sortedBy { it.season }, current.seasonNames)
+        assertEquals(16, current.seasonNames!!.size)
+        assertEquals(15, previous.seasonNames!!.size)
+        assertEquals(310, current.episodes.size)
+        assertEquals(303, previous.episodes.size)
 
         // Compare all metadata and route identities, independently of the number assignments.
-        assertEquals(previous.episodes.size, current.episodes.size)
-        for ((old, numbered) in previous.episodes.zip(current.episodes)) {
-            assertEquals(old.copy(episode = numbered.episode), numbered)
+        val gapFillRoutes = ExpansionMetadata.gapFills.map { "${provider.previousSeriesUrl}/${it.key}" }.toSet()
+        val existing = current.episodes.filterNot { it.data in gapFillRoutes }
+        assertEquals(previous.episodes.size, existing.size)
+        for ((old, numbered) in previous.episodes.sortedBy { it.data }.zip(existing.sortedBy { it.data })) {
+            assertEquals(if (old.season == 15) 16 else old.season, numbered.season)
+            assertEquals(old.copy(episode = numbered.episode, season = numbered.season), numbered)
         }
 
         // Work backwards through each full arc. The largest covered number below the next
@@ -293,7 +303,7 @@ class EggheadDevTest {
                 next = expected
             }
         }
-        assertEquals(294, exactEndings)
+        assertEquals(294 + 7, exactEndings)
 
         val examples = mapOf(
             "Emperor of the Sea, Charlotte Linlin" to 790,
@@ -302,6 +312,10 @@ class EggheadDevTest {
             "Escape Limit" to 1111,
             "Kuma's Life" to 1136,
             "The Height of Folly" to 1140,
+            "The Fifth Emperor" to 880,
+            "The Empty Throne" to 889,
+            "Amigasa Village" to 897,
+            "Tsuru Returns the Favor" to 899,
         )
         for ((title, number) in examples) {
             assertEquals(title, number, current.episodes.single { it.name == title }.episode)
@@ -317,7 +331,14 @@ class EggheadDevTest {
         assertEquals(v5Url, v5.uniqueUrl)
         assertEquals(4, v5.episodes.single { it.data.endsWith("/UaEAvqjm") }.episode)
         val sorted = numbered.episodes.sortedBy { it.season!! * 10_000 + it.episode!! }
-        assertEquals(v5.episodes.map { it.data }, sorted.map { it.data })
+        // Viewing order is the v5 order with Reverie and Wano 01–04 between Whole Cake Island and Wano 05.
+        val v5Routes = v5.episodes.map { it.data }
+        val join = v5Routes.indexOfLast { it.endsWith("/QkSQW23p") } + 1
+        val fills = ExpansionMetadata.gapFills.map { "${provider.previousSeriesUrl}/${it.key}" }
+        val viewingOrder = v5Routes.take(join) + fills + v5Routes.drop(join)
+        assertEquals("https://pixeldrain.dev/api/file/yTL9wksM", viewingOrder[join + fills.size])
+        assertEquals(viewingOrder, sorted.map { it.data })
+        assertEquals(viewingOrder, numbered.episodes.map { it.data })
 
         // These are the parent and TV episode key expressions in Cloudstream's ResultViewModel2.
         val productionAndV5Ids = mutableSetOf<Int>()
@@ -331,9 +352,9 @@ class EggheadDevTest {
             }
             val id = parent(numbered.uniqueUrl)
             val hostOrder = sorted.distinctBy { id + it.season!! * 100_000 + it.episode!! + 1 }
-            assertEquals(303, hostOrder.size)
+            assertEquals(310, hostOrder.size)
             // The player takes the next list index, including across arc boundaries.
-            assertEquals(v5.episodes.map { it.data }.zipWithNext(), hostOrder.map { it.data }.zipWithNext())
+            assertEquals(viewingOrder.zipWithNext(), hostOrder.map { it.data }.zipWithNext())
             numberedIds.add(id)
             hostOrder.mapTo(numberedIds) { id + it.season!! * 100_000 + it.episode!! + 1 }
         }
@@ -347,7 +368,7 @@ class EggheadDevTest {
         val subset = savedFiles.mapValues { (_, rows) ->
             JSONArray((0 until rows.length()).map(rows::getJSONObject).filter { it.getString("id") !in absent })
         }
-        val releases = reviewedEggheadReleases.filterKeys { it != "17/2" }.mapValues { listOf(it.value.file) }
+        val releases = reviewedReleases.filterKeys { it != "17/2" }.mapValues { listOf(it.value.file) }
         val dev = EggheadDevProvider(catalogue = ExpansionCatalogue(releases), loadBaseline = { savedSeries(subset) })
         val reduced = dev.load(dev.seriesUrl)!!
         assertEquals(current.episodes.filterNot {
@@ -358,7 +379,9 @@ class EggheadDevTest {
 
     @Test
     fun all51WanoFilesDisplayTheirReviewedTitlesAndCoverageInOrder() = runBlocking {
-        val rows = EggheadDevProvider().developmentSeries(savedSeries()).episodes.filter { it.season == 15 }
+        val dev = EggheadDevProvider()
+        val rows = dev.developmentSeries(savedSeries()).episodes
+            .filter { it.season == 16 && !it.data.startsWith(dev.previousSeriesUrl) }
         val expected = resource("wano-reviewed-titles.tsv").trimEnd().lines().drop(1)
         assertEquals(51, expected.size)
         assertEquals(51, rows.size)
@@ -447,8 +470,8 @@ class EggheadDevTest {
     fun all303DescriptionsUseReviewedCoverageAndKeepTheOriginalSynopsis() = runBlocking {
         val baseline = savedSeries().episodes.associateBy { it.data }
         val rows = EggheadDevProvider().developmentSeries(savedSeries()).episodes
-        assertEquals(303, rows.size)
-        assertEquals(15, rows.map { it.season }.distinct().size)
+        assertEquals(310, rows.size)
+        assertEquals(16, rows.map { it.season }.distinct().size)
         assertEquals("3D2Y", rows.single { it.data.endsWith("/r8HSo1Gp") }.name)
         val emperor = rows.single { it.data.endsWith("/UaEAvqjm") }
         assertEquals("Emperor of the Sea, Charlotte Linlin", emperor.name)
@@ -457,8 +480,8 @@ class EggheadDevTest {
         for (ep in rows) {
             val originals = reviewedOriginals(ep.data)
             assertTrue(ep.data, originals.isNotEmpty())
-            val synopsis = if (ep.season == 17) {
-                reviewedEggheadReleases.getValue(ep.data.substringAfter("/one-piece/")).synopsis
+            val synopsis = if ("/one-piece/" in ep.data) {
+                reviewedReleases.getValue(ep.data.substringAfter("/one-piece/")).synopsis
             } else baseline.getValue(ep.data).description
             if (originals.size == 1) {
                 singleOriginals++
@@ -486,7 +509,38 @@ class EggheadDevTest {
             assertEquals("One Piece", unrecognized.name)
             assertTrue(unrecognized.description.isNullOrEmpty())
         }
-        assertEquals(303, result.episodes.size)
+        assertEquals(310, result.episodes.size)
+    }
+
+    @Test
+    fun reverieAndOpeningWanoUseOriginalNumbersOnlyOnTheNumberedSeries() = runBlocking {
+        val provider = EggheadDevProvider(loadBaseline = { savedSeries() })
+        val numbered = provider.load(provider.seriesUrl)!!
+        val fills = numbered.episodes.filter { it.data.startsWith(provider.previousSeriesUrl) && it.season!! < 17 }
+        assertEquals(listOf(15 to 880, 15 to 885, 15 to 889, 16 to 891, 16 to 894, 16 to 897, 16 to 899),
+            fills.map { it.season to it.episode })
+        assertEquals(listOf("The Fifth Emperor", "A Beautiful World", "The Empty Throne", "Onward to Wano",
+            "Seppuku", "Amigasa Village", "Tsuru Returns the Favor"), fills.map { it.name })
+        val ids = listOf("k9TAcApV", "XTYkykTo", "7N72un1a", "LMSmTxDn", "YizsqMyh", "gc6YnZSs", "QP29aCmT")
+        for ((ep, id) in fills.zip(ids)) {
+            val release = reviewedGapFillReleases.getValue(ep.data.substringAfter("/one-piece/"))
+            assertEquals(id, release.file.id)
+            assertEquals("$GAP_FILL_ARTWORK/$id.jpg", ep.posterUrl)
+            val label = originalEpisodeLabel(release.file.originalEpisodes).replace('-', '–')
+            assertEquals("Covers original episodes $label<br><br>${release.synopsis}", ep.description)
+        }
+        assertEquals("Covers original episodes 894, 897", fills[5].description!!.substringBefore("<br>"))
+        // Wano 05 follows directly in the same season.
+        val wano = numbered.episodes.filter { it.season == 16 }
+        assertEquals("https://pixeldrain.dev/api/file/yTL9wksM", wano[4].data)
+        assertEquals(902, wano[4].episode)
+        assertEquals("Reverie Arc", numbered.seasonNames!!.single { it.season == 15 }.name)
+        assertEquals("Wano Arc", numbered.seasonNames!!.single { it.season == 16 }.name)
+        assertEquals(provider.seriesUrl, provider.search("Reverie").single().url)
+        // The older series keeps its v5 layout for saved entries.
+        val previous = provider.load(provider.previousSeriesUrl)!!
+        assertTrue(previous.episodes.none { it.season == 16 || it.data.removePrefix(provider.previousSeriesUrl).startsWith("/15/") })
+        assertEquals("Wano Arc", previous.seasonNames!!.single { it.season == 15 }.name)
     }
 
     @Test

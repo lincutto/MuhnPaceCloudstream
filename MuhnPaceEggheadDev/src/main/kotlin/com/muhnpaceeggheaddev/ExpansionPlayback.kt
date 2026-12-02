@@ -29,7 +29,7 @@ internal data class ApprovedFile(
 internal class ExpansionCatalogue(
     // Each key signs off equivalence to that particular cut. Matching anime numbers alone is insufficient.
     private val filesByStory: Map<String, List<ApprovedFile>> =
-        reviewedEggheadReleases.mapValues { listOf(it.value.file) },
+        reviewedReleases.mapValues { listOf(it.value.file) },
 ) {
     fun choices(episode: ExpansionEpisode): List<ApprovedFile> = filesByStory[episode.key].orEmpty()
         .filter { it.audioTracks == setOf("en") && it.originalEpisodes == episode.originalEpisodes }

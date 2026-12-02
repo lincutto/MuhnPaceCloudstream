@@ -1,0 +1,96 @@
+{
+  "credit": "One Piece © Eiichiro Oda/Shueisha, Toei Animation. Identification stills from the corresponding One Pace edit.",
+  "images": [
+    {
+      "role": "episode_thumbnail",
+      "file": "assets/expansion/episodes/k9TAcApV.jpg",
+      "file_id": "k9TAcApV",
+      "frame_seconds": "442",
+      "width": 480,
+      "height": 270,
+      "format": "JPEG",
+      "sha256": "b4119eec2570c80bfbdaf019e8c52db646adcb968ab79966a6c33a741b45a0c4",
+      "dhash": "28287c186b6b7070",
+      "mean_luma": 156.702,
+      "stddev_luma": 65.118
+    },
+    {
+      "role": "episode_thumbnail",
+      "file": "assets/expansion/episodes/XTYkykTo.jpg",
+      "file_id": "XTYkykTo",
+      "frame_seconds": "463",
+      "width": 480,
+      "height": 270,
+      "format": "JPEG",
+      "sha256": "2a1c6bf8f806d40b9c5a89c92d9e94fac6971786291857b4406e7bf3e6d6a9cf",
+      "dhash": "f9e7b5343666762c",
+      "mean_luma": 196.191,
+      "stddev_luma": 36.684
+    },
+    {
+      "role": "episode_thumbnail",
+      "file": "assets/expansion/episodes/7N72un1a.jpg",
+      "file_id": "7N72un1a",
+      "frame_seconds": "652",
+      "width": 480,
+      "height": 270,
+      "format": "JPEG",
+      "sha256": "9734180ccff6efc96f00940136cf9e29283cc9c2cd33539e5282bd6d60e25656",
+      "dhash": "5a5d373733060c2e",
+      "mean_luma": 168.059,
+      "stddev_luma": 50.792
+    },
+    {
+      "role": "episode_thumbnail",
+      "file": "assets/expansion/episodes/LMSmTxDn.jpg",
+      "file_id": "LMSmTxDn",
+      "frame_seconds": "902",
+      "width": 480,
+      "height": 270,
+      "format": "JPEG",
+      "sha256": "f478a00b94938efd047f1e4b07ca0a70439ef8c53d33697183ce8ae85963a26c",
+      "dhash": "3b2b2a6a2d8f968e",
+      "mean_luma": 85.793,
+      "stddev_luma": 45.337
+    },
+    {
+      "role": "episode_thumbnail",
+      "file": "assets/expansion/episodes/YizsqMyh.jpg",
+      "file_id": "YizsqMyh",
+      "frame_seconds": "907",
+      "width": 480,
+      "height": 270,
+      "format": "JPEG",
+      "sha256": "9476033e90def869401d728071d780b27b70fb86bb2985eff12487cfe0eec9fa",
+      "dhash": "c080a092b631f3c3",
+      "mean_luma": 184.318,
+      "stddev_luma": 46.124
+    },
+    {
+      "role": "episode_thumbnail",
+      "file": "assets/expansion/episodes/gc6YnZSs.jpg",
+      "file_id": "gc6YnZSs",
+      "frame_seconds": "775",
+      "width": 480,
+      "height": 270,
+      "format": "JPEG",
+      "sha256": "320e7949e22c606a739fd3dbe5e5b66cea6ecf1311b3d86275dd55938dab9d1e",
+      "dhash": "b0b0f0466c683232",
+      "mean_luma": 126.876,
+      "stddev_luma": 70.823
+    },
+    {
+      "role": "episode_thumbnail",
+      "file": "assets/expansion/episodes/QP29aCmT.jpg",
+      "file_id": "QP29aCmT",
+      "frame_seconds": "637",
+      "width": 480,
+      "height": 270,
+      "format": "JPEG",
+      "sha256": "66bebc87ded1659f80ce8595aebdfd8252359d9c310cb43dc2b69c3fe10932dd",
+      "dhash": "1933121caaf8f868",
+      "mean_luma": 58.831,
+      "stddev_luma": 36.795
+    }
+  ]
+}

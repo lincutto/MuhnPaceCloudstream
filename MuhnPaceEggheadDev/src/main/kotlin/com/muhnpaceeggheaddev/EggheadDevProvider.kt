@@ -23,6 +23,7 @@ internal class EggheadDevProvider(
     override val mainPage = mainPageOf("muhn-egghead-dev" to "One Piece • Muhn Pace (English dub)")
 
     private val baseline = MuhnPaceProvider().also { it.name = name }
+    private val gapFillKeys = ExpansionMetadata.gapFills.map { it.key }.toSet()
     private val legacyEdits by lazy { EditResearchRegistry.entries.associateBy { it.fileId } }
     private val baselineIds by lazy { legacyEdits.keys }
     internal val previousSeriesUrl get() = "$mainUrl/muhnpace-egghead-dev/one-piece"
@@ -47,13 +48,14 @@ internal class EggheadDevProvider(
             "ZQhstabS" -> "Fish-Man Island Arc"
             else -> "${arc.seasonTitle} Arc"
         }
-    } + catalogue.availableEpisodes.map { it.season }.distinct().associateWith {
+    } + catalogue.availableEpisodes.filter { it.key !in gapFillKeys }.map { it.season }.distinct().associateWith {
         ExpansionMetadata.seasonNames.getValue(it)
     }
 
     override suspend fun search(query: String): List<SearchResponse> {
         val term = query.trim()
-        val matchesArc = term.isNotEmpty() && arcNames.values.any { it.contains(term, ignoreCase = true) }
+        val matchesArc = term.isNotEmpty() &&
+            (arcNames.values + ExpansionMetadata.seasonNames.values).any { it.contains(term, ignoreCase = true) }
         return if (matchesArc || baseline.search(query).isNotEmpty()) listOf(card()) else emptyList()
     }
 
@@ -67,8 +69,11 @@ internal class EggheadDevProvider(
         url = pageUrl
         uniqueUrl = pageUrl
         apiName = this@EggheadDevProvider.name
-        plot = "${SeriesCatalogue.DESCRIPTION} Egghead features One Pace, Kuma Cut and Shaved Egghead edits."
-        episodes = episodes.mapNotNull { legacy ->
+        plot = "${SeriesCatalogue.DESCRIPTION} " + (if (useAnimeNumbers) "Reverie and the opening of Wano use One Pace edits. " else "") +
+            "Egghead features One Pace, Kuma Cut and Shaved Egghead edits."
+        // Only the numbered series lists the gap fills. Reverie takes season 15 there, so Wano moves to 16.
+        // The older series keeps its v5 seasons and numbers for saved entries.
+        episodes = (episodes.mapNotNull { legacy ->
             val fileId = legacy.data.substringAfterLast('/')
             // Only this reviewed second copy of Fish-Man edit 15 is hidden.
             if (fileId == FISHMAN_DUPLICATE) return@mapNotNull null
@@ -86,14 +91,17 @@ internal class EggheadDevProvider(
                 val coverage = edit.acceptedEpisodes.ifEmpty {
                     reviewedWanoCoverage[edit.fileId to edit.sourceSha256].orEmpty()
                 }
-                if (useAnimeNumbers) episode = originalNumber(edit.fileId, coverage) ?: episode
+                if (useAnimeNumbers) {
+                    episode = originalNumber(edit.fileId, coverage) ?: episode
+                    if (season == WANO_SEASON) season = ExpansionMetadata.WANO_SEASON
+                }
                 legacyStoryTitle(name, edit)?.let { storyTitle ->
                     name = storyTitle
                     description = descriptionWithCoverage(description, coverage)
                 }
             }
-        } + expansionByUrl.map { (route, story) ->
-            val release = reviewedEggheadReleases[story.key]
+        } + expansionByUrl.filter { (_, story) -> useAnimeNumbers || story.key !in gapFillKeys }.map { (route, story) ->
+            val release = reviewedReleases[story.key]
             newEpisode(route) {
                 season = story.season
                 episode = if (useAnimeNumbers) originalNumber(story.key, story.originalEpisodes) else story.number
@@ -101,8 +109,14 @@ internal class EggheadDevProvider(
                 description = descriptionWithCoverage(release?.synopsis, story.originalEpisodes)
                 posterUrl = release?.thumbnailUrl
             }
+        }).sortedWith(compareBy({ it.season }, { it.episode }))
+        val names = if (useAnimeNumbers) {
+            arcNames.mapKeys { (season, _) -> if (season == WANO_SEASON) ExpansionMetadata.WANO_SEASON else season } +
+                (ExpansionMetadata.REVERIE_SEASON to ExpansionMetadata.seasonNames.getValue(ExpansionMetadata.REVERIE_SEASON))
+        } else {
+            arcNames
         }
-        seasonNames = arcNames.map { (season, title) -> SeasonData(season, title, displaySeason = null) }
+        seasonNames = names.toSortedMap().map { (season, title) -> SeasonData(season, title, displaySeason = null) }
     }
 
     internal fun descriptionWithCoverage(synopsis: String?, originals: List<Int>): String? {

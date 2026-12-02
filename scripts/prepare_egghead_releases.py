@@ -7,10 +7,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REVIEW = ROOT / "docs/research/egghead-fan-edits.csv"
+# One Pace edits that fill stories Muhn Pace never released (Reverie, Wano 01-04).
+GAP_REVIEW = ROOT / "docs/research/gap-fill-fan-edits.csv"
+GAP_MANIFEST = ROOT / "assets/expansion/manifest.json"
+# Seasons a gap-fill edit may occupy. Legacy Muhn Pace seasons 1-14 are never written here.
+GAP_SEASONS = {15: "Reverie", 16: "Wano"}
 ANIME_TITLES = ROOT / "metadata/egghead-original-anime-titles.csv"
 WANO_REVIEW = ROOT / "metadata/wano-act-3-coverage.json"
 WANO_BASELINE = ROOT / "metadata/phase4b/season-16.json"
-COLLECTION_TYPES = {"nKaeVsMp": "ONE_PACE", "ef1wn8dY": "COMMUNITY_EDIT"}
+COLLECTION_TYPES = {"nKaeVsMp": "ONE_PACE", "ef1wn8dY": "COMMUNITY_EDIT", "Cp4KrdKb": "ONE_PACE", "NADiYYhV": "ONE_PACE"}
 
 
 def kotlin_string(text):
@@ -51,6 +56,34 @@ def wano_coverage():
     return "internal val reviewedWanoCoverage = mapOf(\n" + "".join(rows) + ")\n"
 
 
+def gap_fill_releases(seen_files):
+    """Embed reviewed One Pace gap fills. Every row needs its own still from the expansion manifest."""
+    stills = {image["file_id"]: image for image in json.loads(GAP_MANIFEST.read_text(encoding="utf-8"))["images"]}
+    entries, keys = [], set()
+    with GAP_REVIEW.open(encoding="utf-8", newline="") as source:
+        for row in csv.DictReader(source):
+            if row["native_review"] != "verified":
+                continue
+            season, slot = int(row["season"]), int(row["position"])
+            file_id, digest = row["pixeldrain_file_id"], row["published_sha256"]
+            synopsis, height = row["synopsis"].strip(), int(row["video_height"])
+            key = f"{season}/{slot}"
+            if (GAP_SEASONS.get(season) != row["arc"] or slot <= 0 or key in keys or file_id in seen_files
+                    or not re.fullmatch(r"[A-Za-z0-9_-]{1,64}", file_id) or not re.fullmatch(r"[a-f0-9]{64}", digest)
+                    or not synopsis or height <= 0 or "[En Dub]" not in row["filename"]
+                    or stills.get(file_id, {}).get("file") != f"assets/expansion/episodes/{file_id}.jpg"):
+                raise ValueError(f"Incomplete or duplicate reviewed gap fill at {key}")
+            keys.add(key)
+            seen_files.add(file_id)
+            kind = COLLECTION_TYPES[row["pixeldrain_list_id"]]
+            numbers = anime_episodes(row["editor_anime_episodes"])
+            entries.append(f'    "{key}" to EggheadRelease(\n'
+                           f'        ApprovedFile(SourceType.{kind}, "{file_id}", "{digest}",\n'
+                           f'            setOf("en"), listOf({numbers}), {height}),\n'
+                           f'        {kotlin_string(row["release"])}, {kotlin_string(synopsis)}, GAP_FILL_ARTWORK,\n    ),\n')
+    return "internal val reviewedGapFillReleases = mapOf<String, EggheadRelease>(\n" + "".join(entries) + ")\n"
+
+
 def generate(target):
     titles = {}
     with ANIME_TITLES.open(encoding="utf-8", newline="") as source:
@@ -88,7 +121,7 @@ def generate(target):
                       + "".join(entries) + ")\n\n"
                       + "internal val eggheadAnimeTitles = mapOf(\n"
                       + "".join(f"    {n} to {kotlin_string(t)},\n" for n, t in titles.items())
-                      + ")\n\n" + wano_coverage(), encoding="utf-8")
+                      + ")\n\n" + wano_coverage() + "\n" + gap_fill_releases(files), encoding="utf-8")
 
 
 if __name__ == "__main__":

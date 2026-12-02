@@ -2,10 +2,10 @@
   {
     "internalName": "MuhnPaceEggheadDev",
     "name": "Muhn Pace Rework • Egghead Dev (by lincutto)",
-    "version": 8,
+    "version": 9,
     "apiVersion": 1,
     "status": 3,
-    "description": "English-dub edits in 15 arcs with original anime numbering and full episode coverage.",
+    "description": "English-dub edits in 16 arcs with original anime numbering, including One Pace Reverie and Wano 01–04.",
     "authors": [
       "lincutto"
     ],
@@ -15,7 +15,7 @@
     "language": "en",
     "repositoryUrl": "https://github.com/lincutto/MuhnPaceCloudstream/tree/egghead-test",
     "url": "https://raw.githubusercontent.com/lincutto/MuhnPaceCloudstream/egghead-test/MuhnPaceEggheadDev.cs3",
-    "fileSize": 120419,
-    "fileHash": "sha256-b36382955df6b52c2f3cf71b7de2c013bd38925dc9facfed0115861e3a9b1201"
+    "fileSize": 124774,
+    "fileHash": "sha256-7cec7a311508e346e85b149f9ca857648e8684b5fa37b5ae81d645430554f35c"
   }
 ]
