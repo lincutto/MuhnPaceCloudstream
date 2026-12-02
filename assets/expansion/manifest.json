@@ -91,6 +91,32 @@
       "dhash": "1933121caaf8f868",
       "mean_luma": 58.831,
       "stddev_luma": 36.795
+    },
+    {
+      "role": "episode_thumbnail",
+      "file": "assets/expansion/episodes/BA1YiBCW.jpg",
+      "file_id": "BA1YiBCW",
+      "frame_seconds": "630",
+      "width": 480,
+      "height": 270,
+      "format": "JPEG",
+      "sha256": "6f35a5a37de9b54a3e3eb7728e1cd3d400f321095897a7cf577b90e79a98712c",
+      "dhash": "d755d4968e4ce078",
+      "mean_luma": 82.585,
+      "stddev_luma": 32.443
+    },
+    {
+      "role": "episode_thumbnail",
+      "file": "assets/expansion/episodes/aEb7DHcf.jpg",
+      "file_id": "aEb7DHcf",
+      "frame_seconds": "1424",
+      "width": 480,
+      "height": 270,
+      "format": "JPEG",
+      "sha256": "3160b507b26aecf80260fe5a16e363d9fedef2a40ad6c449256a295d69890ca7",
+      "dhash": "f2d2d6e6e6a6a499",
+      "mean_luma": 174.914,
+      "stddev_luma": 56.1
     }
   ]
 }
