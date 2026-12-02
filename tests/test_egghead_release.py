@@ -48,9 +48,15 @@ class EggheadReleaseChecks(unittest.TestCase):
             self.assertEqual((image["sha256"], image["dhash"]), (decoded["sha256"], decoded["dhash"]))
             self.assertGreater(decoded["stddev_luma"], 10)
             # The poster URL is pinned to artwork_commit, so that commit must hold this exact still.
+            # A shallow CI checkout lacks older commits; any full clone must have them.
             pinned = subprocess.run(["git", "show", f"{row['artwork_commit']}:{image['file']}"],
-                                    cwd=ROOT, capture_output=True, check=True).stdout
-            self.assertEqual(image["sha256"], hashlib.sha256(pinned).hexdigest())
+                                    cwd=ROOT, capture_output=True)
+            if pinned.returncode == 0:
+                self.assertEqual(image["sha256"], hashlib.sha256(pinned.stdout).hexdigest())
+            else:
+                shallow = subprocess.run(["git", "rev-parse", "--is-shallow-repository"], cwd=ROOT,
+                                         capture_output=True, text=True, check=True).stdout.strip()
+                self.assertEqual("true", shallow, f"{row['artwork_commit']} does not hold {image['file']}")
 
         def covered(*keys):
             return {int(n) for r in rows if (r["season"], r["position"]) in keys
