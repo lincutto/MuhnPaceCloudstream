@@ -42,13 +42,13 @@ Status is judged per One Pace edit: *complete* means every One Pace story unit h
 | Zou | 746–747, 751–774, 776 | Muhn Pace | complete | — | — | — | — |
 | Whole Cake Island | 777–779, 783–877 | Muhn Pace | complete | — | — | — | — |
 | Reverie | 878–889 | One Pace | complete | — | — | — | — |
-| Wano | 890–894, 897–906, 908–1028, 1031–1083, 1085 | Muhn Pace, One Pace | incomplete | 31 (957), 32 (958), 33 (959–960), 34 (960–961), 35 (961–963), 36 (963–964), 37 (964–967), 38 (967–968) | —<br>Below 1080p, excluded: 31 (720p), 32 (720p), 33 (720p), 34 (720p), 35 (720p), 36 (720p), 37 (720p), 38 (720p), 39 (480p/720p) | 39 (unclaimed 969–970) | — |
+| Wano | 890–894, 897–906, 908–1028, 1031–1083, 1085 | Muhn Pace, One Pace | complete | — | — | — | — |
 | Egghead | 1086–1155 | Kuma Cut, One Pace, Shaved Egghead | incomplete | — | — | — | 1141–1155 |
 | Special: One Piece Fan Letter | — | — | not included | 01 (One Piece Fan Letter) | —<br>No English dub: 01 | — | — |
 
 ## Gaps between consecutive catalogue edits
 
-- **Wano**: Muhn Pace Enma → One Pace Oden Was Meant to Boil: missing 957–970
+- None
 
 ## Catalogue edits no longer on Pixeldrain
 

@@ -11,7 +11,7 @@ import org.json.JSONObject
 import java.io.DataInputStream
 import java.io.IOException
 
-/** Every catalogue file is an English dub of at least this height. */
+/** Every catalogue file is an English dub of at least this height, except the explicit exceptions in [ExpansionMetadata.below1080Exceptions]. */
 internal const val MIN_QUALITY = 1080
 
 /** Enter a file only after confirming external-player usage, its audio tracks and its complete story cut. */
@@ -35,7 +35,7 @@ internal class ExpansionCatalogue(
         reviewedReleases.mapValues { listOf(it.value.file) },
 ) {
     fun choices(episode: ExpansionEpisode): List<ApprovedFile> = filesByStory[episode.key].orEmpty()
-        .filter { it.audioTracks == setOf("en") && it.quality >= MIN_QUALITY && it.originalEpisodes == episode.originalEpisodes }
+        .filter { it.audioTracks == setOf("en") && it.quality >= ExpansionMetadata.minQuality(episode.key) && it.originalEpisodes == episode.originalEpisodes }
         .sortedBy { it.type.ordinal }
 
     // Missing releases leave their reserved navigation slots open.
@@ -63,8 +63,8 @@ internal class PixeldrainDubAdapter(
         }
     }
 
-    suspend fun resolve(file: ApprovedFile, providerName: String): ExtractorLink? {
-        if (file.audioTracks != setOf("en") || file.quality < MIN_QUALITY) return null
+    suspend fun resolve(file: ApprovedFile, providerName: String, minQuality: Int = MIN_QUALITY): ExtractorLink? {
+        if (file.audioTracks != setOf("en") || file.quality < minQuality) return null
         val url = "$PIXELDRAIN/${file.id}"
         try {
             val row = fileInfo(url) ?: return null

@@ -17,13 +17,13 @@ class CoverageAuditChecks(unittest.TestCase):
             self.assertNotIn(f"One Pace Wano {number:02}", wano_missing)
 
     def test_known_gaps_stay_visible(self):
-        # One Pace Wano 40–62 closed 971–1034. Wano 31–39 (957–970) exist only as 720p dubs, below the 1080p minimum.
-        self.assertEqual(["Muhn Pace Enma → One Pace Oden Was Meant to Boil: 957–970"],
-                         [f"{g['after']} → {g['before']}: {g['missing_story']}" for g in self.report["gaps_between_edits"]])
+        # One Pace Wano 31–62 closed 957–1034 (31–39 are 720p, accepted by owner decision), so Wano has no gap left.
+        self.assertEqual([], self.report["gaps_between_edits"])
         wano = self.arcs["Wano"]
-        self.assertEqual("957–970", wano["missing_story"])
+        self.assertEqual("complete", wano["status"])
+        self.assertEqual("—", wano["missing_story"])
         self.assertEqual([], wano["integrable"])
-        self.assertEqual([f"One Pace Wano {n}" for n in range(31, 40)], [u["release"] for u in wano["below_minimum_quality"]])
+        self.assertEqual([], wano["below_minimum_quality"])
         self.assertEqual("1141–1155", self.arcs["Egghead"]["unedited_story"])
         # Both deleted Muhn Pace files stay listed as unavailable, with the One Pace edit that stands in for them.
         self.assertEqual(

@@ -13,6 +13,9 @@ GAP_MANIFEST = ROOT / "assets/expansion/manifest.json"
 # Seasons a gap-fill edit may occupy. Legacy Muhn Pace seasons 1-14 are never written here.
 # Every catalogue file must be an English dub of at least this height.
 MIN_VIDEO_HEIGHT = 1080
+# Owner decision: no story gap may stay open when the only English dub is 720p. These nine One Pace Wano edits
+# have no 1080p English dub anywhere, so they are the only reviewed files allowed below the minimum.
+BELOW_MINIMUM_EXCEPTIONS = frozenset(f"16/{n}" for n in range(31, 40))
 GAP_SEASONS = {9: "Fishman Island", 15: "Reverie", 16: "Wano"}
 ANIME_TITLES = ROOT / "metadata/egghead-original-anime-titles.csv"
 WANO_REVIEW = ROOT / "metadata/wano-act-3-coverage.json"
@@ -73,7 +76,7 @@ def gap_fill_releases(seen_files):
             key = f"{season}/{slot}"
             if (GAP_SEASONS.get(season) != row["arc"] or slot <= 0 or key in keys or file_id in seen_files
                     or not re.fullmatch(r"[A-Za-z0-9_-]{1,64}", file_id) or not re.fullmatch(r"[a-f0-9]{64}", digest)
-                    or not re.fullmatch(r"[a-f0-9]{40}", commit) or not synopsis or height < MIN_VIDEO_HEIGHT or "[En Dub]" not in row["filename"]
+                    or not re.fullmatch(r"[a-f0-9]{40}", commit) or not synopsis or (height < MIN_VIDEO_HEIGHT and key not in BELOW_MINIMUM_EXCEPTIONS) or "[En Dub]" not in row["filename"]
                     or stills.get(file_id, {}).get("file") != f"assets/expansion/episodes/{file_id}.jpg"):
                 raise ValueError(f"Incomplete or duplicate reviewed gap fill at {key}")
             keys.add(key)

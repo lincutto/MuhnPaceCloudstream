@@ -7,7 +7,7 @@ from pathlib import Path
 import unittest
 
 from scripts.audit_episode_artwork import inspect, near_duplicates
-from scripts.prepare_egghead_releases import GAP_MANIFEST, GAP_REVIEW, REVIEW, anime_episodes
+from scripts.prepare_egghead_releases import BELOW_MINIMUM_EXCEPTIONS, GAP_MANIFEST, GAP_REVIEW, REVIEW, anime_episodes
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -34,13 +34,16 @@ class EggheadReleaseChecks(unittest.TestCase):
         with GAP_REVIEW.open(newline="", encoding="utf-8") as source:
             rows = [r for r in csv.DictReader(source) if r["native_review"] == "verified"]
         self.assertEqual([("9", "1")] + [("15", str(n)) for n in (1, 2, 3)]
-                         + [("16", str(n)) for n in [1, 2, 3, 4] + list(range(40, 63)) + [63]],
+                         + [("16", str(n)) for n in [1, 2, 3, 4] + list(range(31, 63)) + [63]],
                          [(r["season"], r["position"]) for r in rows])
         images = {i["file_id"]: i for i in json.loads(GAP_MANIFEST.read_text())["images"]}
         self.assertEqual(sorted(r["pixeldrain_file_id"] for r in rows), sorted(images))
         for row in rows:
-            # Every catalogue file is an English dub of at least 1080p.
-            self.assertGreaterEqual(int(row["video_height"]), 1080, row["release"])
+            # Every catalogue file is an English dub of at least 1080p, except the named Wano 31–39 exceptions.
+            if f"{row['season']}/{row['position']}" in BELOW_MINIMUM_EXCEPTIONS:
+                self.assertEqual(720, int(row["video_height"]), row["release"])
+            else:
+                self.assertGreaterEqual(int(row["video_height"]), 1080, row["release"])
             self.assertIn("spoken English", row["audio_evidence"])
             image = images[row["pixeldrain_file_id"]]
             self.assertIn("[En Dub]", row["filename"])
@@ -66,11 +69,14 @@ class EggheadReleaseChecks(unittest.TestCase):
                     for n in anime_episodes(r["editor_anime_episodes"]).split(", ")}
         opening = {("15", "1"), ("15", "2"), ("15", "3"), ("16", "1"), ("16", "2"), ("16", "3"), ("16", "4")}
         self.assertEqual(set(range(878, 900)) - {895, 896}, covered(*opening))
-        # One Pace Wano 40–62 fill 971–1034 except the two recap episodes One Pace leaves out. Wano 31–39
-        # (957–971) are 720p-only dubs, below the 1080p minimum, and stay out.
-        middle = {(str(16), str(n)) for n in range(40, 63)}
-        self.assertEqual(set(range(971, 1035)) - {1029, 1030}, covered(*middle))
-        self.assertEqual(23, len({r["pixeldrain_file_id"] for r in rows if (r["season"], r["position"]) in middle}))
+        # One Pace Wano 31–62 fill 957–1034 except the two recap episodes One Pace leaves out. Wano 31–39
+        # (957–971) are 720p-only dubs, included by owner decision as the one named exception to the 1080p minimum.
+        middle = {(str(16), str(n)) for n in range(31, 63)}
+        self.assertEqual(set(range(957, 1035)) - {1029, 1030}, covered(*middle))
+        self.assertEqual({f"16/{n}" for n in range(31, 40)}, BELOW_MINIMUM_EXCEPTIONS)
+        self.assertEqual({f"{r['season']}/{r['position']}" for r in rows if int(r["video_height"]) < 1080},
+                         BELOW_MINIMUM_EXCEPTIONS)
+        self.assertEqual(32, len({r["pixeldrain_file_id"] for r in rows if (r["season"], r["position"]) in middle}))
         # Replacements for the deleted Muhn Pace Fish-Man Island 03 and Wano 71.
         self.assertEqual({526, 527}, covered(("9", "1")))
         self.assertEqual({1034, 1035, 1036}, covered(("16", "63")))

@@ -1,6 +1,6 @@
 {
  "snapshot": "2026-12-02",
- "catalogue_edits": 335,
+ "catalogue_edits": 344,
  "catalogue_unavailable": [
   "Fish-Man Island: Muhn Pace 10,000 Meters Under the Sea (A7NRZuaf, 526–527) — replaced by One Pace 10,000 Meters Under the Sea",
   "Wano: Muhn Pace Robin and Her Friends (8ZxdEP7k, 1034–1036) — replaced by One Pace The Ham"
@@ -4742,222 +4742,19 @@
     "Muhn Pace",
     "One Pace"
    ],
-   "catalogue_edits": 78,
+   "catalogue_edits": 87,
    "unavailable_catalogue_edits": [
     "Muhn Pace Robin and Her Friends (8ZxdEP7k)"
    ],
-   "missing_story": "957–970",
-   "missing_count": 14,
+   "missing_story": "—",
+   "missing_count": 0,
    "unedited_story": "—",
-   "missing_one_pace_edits": [
-    {
-     "release": "One Pace Wano 31",
-     "title": "Big News",
-     "anime": "957",
-     "state": "missing",
-     "uncovered": "957",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    },
-    {
-     "release": "One Pace Wano 32",
-     "title": "Ultimate",
-     "anime": "958",
-     "state": "missing",
-     "uncovered": "958",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    },
-    {
-     "release": "One Pace Wano 33",
-     "title": "The Designated Port",
-     "anime": "959–960",
-     "state": "missing",
-     "uncovered": "959–960",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    },
-    {
-     "release": "One Pace Wano 34",
-     "title": "The Day of the Mountain God",
-     "anime": "960–961",
-     "state": "missing",
-     "uncovered": "960–961",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    },
-    {
-     "release": "One Pace Wano 35",
-     "title": "Daimyo and Retainers",
-     "anime": "961–963",
-     "state": "missing",
-     "uncovered": "961–963",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    },
-    {
-     "release": "One Pace Wano 36",
-     "title": "Oden's Adventure",
-     "anime": "963–964",
-     "state": "missing",
-     "uncovered": "963–964",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    },
-    {
-     "release": "One Pace Wano 37",
-     "title": "Roger and Whitebeard",
-     "anime": "964–967",
-     "state": "missing",
-     "uncovered": "964–967",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    },
-    {
-     "release": "One Pace Wano 38",
-     "title": "Roger's Adventure",
-     "anime": "967–968",
-     "state": "missing",
-     "uncovered": "967–968",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    }
-   ],
-   "partial_one_pace_edits": [
-    {
-     "release": "One Pace Wano 39",
-     "title": "Fool of a Lord",
-     "anime": "969–971",
-     "state": "partial",
-     "uncovered": "969–970",
-     "english_dub": [
-      "480p",
-      "720p"
-     ],
-     "file_id": null
-    }
-   ],
+   "missing_one_pace_edits": [],
+   "partial_one_pace_edits": [],
    "integrable": [],
-   "below_minimum_quality": [
-    {
-     "release": "One Pace Wano 31",
-     "title": "Big News",
-     "anime": "957",
-     "state": "missing",
-     "uncovered": "957",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    },
-    {
-     "release": "One Pace Wano 32",
-     "title": "Ultimate",
-     "anime": "958",
-     "state": "missing",
-     "uncovered": "958",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    },
-    {
-     "release": "One Pace Wano 33",
-     "title": "The Designated Port",
-     "anime": "959–960",
-     "state": "missing",
-     "uncovered": "959–960",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    },
-    {
-     "release": "One Pace Wano 34",
-     "title": "The Day of the Mountain God",
-     "anime": "960–961",
-     "state": "missing",
-     "uncovered": "960–961",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    },
-    {
-     "release": "One Pace Wano 35",
-     "title": "Daimyo and Retainers",
-     "anime": "961–963",
-     "state": "missing",
-     "uncovered": "961–963",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    },
-    {
-     "release": "One Pace Wano 36",
-     "title": "Oden's Adventure",
-     "anime": "963–964",
-     "state": "missing",
-     "uncovered": "963–964",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    },
-    {
-     "release": "One Pace Wano 37",
-     "title": "Roger and Whitebeard",
-     "anime": "964–967",
-     "state": "missing",
-     "uncovered": "964–967",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    },
-    {
-     "release": "One Pace Wano 38",
-     "title": "Roger's Adventure",
-     "anime": "967–968",
-     "state": "missing",
-     "uncovered": "967–968",
-     "english_dub": [
-      "720p"
-     ],
-     "file_id": null
-    },
-    {
-     "release": "One Pace Wano 39",
-     "title": "Fool of a Lord",
-     "anime": "969–971",
-     "state": "partial",
-     "uncovered": "969–970",
-     "english_dub": [
-      "480p",
-      "720p"
-     ],
-     "file_id": null
-    }
-   ],
+   "below_minimum_quality": [],
    "no_english_dub": [],
-   "status": "incomplete"
+   "status": "complete"
   },
   {
    "arc": "Egghead",
@@ -5022,14 +4819,7 @@
    "status": "not included"
   }
  ],
- "gaps_between_edits": [
-  {
-   "season": "Wano",
-   "after": "Muhn Pace Enma",
-   "before": "One Pace Oden Was Meant to Boil",
-   "missing_story": "957–970"
-  }
- ],
+ "gaps_between_edits": [],
  "duplicate_coverage": [],
  "non_story_episodes_in_catalogue": "466, 1084",
  "muhn_pace_not_incorporated": [

@@ -132,7 +132,7 @@ internal class ReworkProvider(
         }
         if (isCasting) return false
         for (file in catalogue.choices(story)) {
-            val link = adapter.resolve(file, name) ?: continue
+            val link = adapter.resolve(file, name, ExpansionMetadata.minQuality(story.key)) ?: continue
             callback(link)
             return true
         }

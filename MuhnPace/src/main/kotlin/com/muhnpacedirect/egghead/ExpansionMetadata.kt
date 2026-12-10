@@ -45,8 +45,9 @@ internal object ExpansionMetadata {
         ExpansionEpisode(season, number, title, originals.toList(), SourceType.ONE_PACE)
 
     // Story Muhn Pace never released, or whose Muhn Pace file is gone. Coverage from onepace.net/en/watch.
-    // One Pace Wano 40–62 (971–1034) fill the stretch Muhn Pace never released. One Pace Wano 31–39 (957–971) exist
-    // only as 720p dubs, below the 1080p minimum, so they are left out until a 1080p English dub exists.
+    // One Pace Wano 31–62 (957–1034) fill the stretch Muhn Pace never released. Wano 31–39 (957–971) exist only as 720p
+    // English dubs; the owner chose to include them rather than leave a hole, so they are the one named exception to
+    // the 1080p minimum (below1080Exceptions). If a 1080p English dub of them appears, swap the file and drop the exception.
     // Fishman Island 03 replaces deleted Muhn Pace Fish-Man Island 03 (A7NRZuaf) in the slot it owned.
     // Wano positions equal edit numbers: 01–04 sit before Muhn Pace Wano 05, and 63 replaces the deleted
     // Muhn Pace Wano 71 (8ZxdEP7k, also 1034–1036). A live Muhn Pace edit in the same slot still wins.
@@ -59,6 +60,15 @@ internal object ExpansionMetadata {
         onePace(WANO_SEASON, 2, "Seppuku", 892, 893, 894),
         onePace(WANO_SEASON, 3, "Amigasa Village", 894, 897),
         onePace(WANO_SEASON, 4, "Tsuru Returns the Favor", 898, 899),
+        onePace(WANO_SEASON, 31, "Big News", 957),
+        onePace(WANO_SEASON, 32, "Ultimate", 958),
+        onePace(WANO_SEASON, 33, "The Designated Port", 959, 960),
+        onePace(WANO_SEASON, 34, "The Day of the Mountain God", 960, 961),
+        onePace(WANO_SEASON, 35, "Daimyo and Retainers", 961, 962, 963),
+        onePace(WANO_SEASON, 36, "Oden's Adventure", 963, 964),
+        onePace(WANO_SEASON, 37, "Roger and Whitebeard", 964, 965, 966, 967),
+        onePace(WANO_SEASON, 38, "Roger's Adventure", 967, 968),
+        onePace(WANO_SEASON, 39, "Fool of a Lord", 969, 970, 971),
         onePace(WANO_SEASON, 40, "Oden Was Meant to Boil", 971, 972, 973, 974, 975),
         onePace(WANO_SEASON, 41, "The Kozuki Clan", 975, 976, 977),
         onePace(WANO_SEASON, 42, "Kin'emon's Clever Ruse", 978, 979, 980),
@@ -122,6 +132,12 @@ internal object ExpansionMetadata {
 
     // Chronological: Reverie and early Wano precede Egghead.
     val episodes = gapFills + egghead
+
+    /** The only edits allowed below [MIN_QUALITY]: One Pace Wano 31–39, which have no 1080p English dub (owner decision). */
+    val below1080Exceptions: Set<String> = (31..39).map { "$WANO_SEASON/$it" }.toSet()
+
+    /** Lowest accepted height for this edit: 720 for the named exceptions, [MIN_QUALITY] for everything else. */
+    fun minQuality(key: String): Int = if (key in below1080Exceptions) 720 else MIN_QUALITY
 
     /** Gap fills standing in for a deleted Muhn Pace file. If that file is listed again, the Muhn Pace edit wins. */
     val replacedMuhnPaceFiles = mapOf("$FISH_MAN_ISLAND_SEASON/1" to "A7NRZuaf", "$WANO_SEASON/63" to "8ZxdEP7k")
