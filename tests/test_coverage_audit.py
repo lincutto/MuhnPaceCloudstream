@@ -17,10 +17,13 @@ class CoverageAuditChecks(unittest.TestCase):
             self.assertNotIn(f"One Pace Wano {number:02}", wano_missing)
 
     def test_known_gaps_stay_visible(self):
-        # One Pace Wano 31–62 closed the 957–1033 stretch, so no consecutive edits in any arc skip story episodes.
-        self.assertEqual([], [f"{g['after']} → {g['before']}: {g['missing_story']}" for g in self.report["gaps_between_edits"]])
-        self.assertEqual("complete", self.arcs["Wano"]["status"])
-        self.assertEqual("—", self.arcs["Wano"]["missing_story"])
+        # One Pace Wano 40–62 closed 971–1034. Wano 31–39 (957–970) exist only as 720p dubs, below the 1080p minimum.
+        self.assertEqual(["Muhn Pace Enma → One Pace Oden Was Meant to Boil: 957–970"],
+                         [f"{g['after']} → {g['before']}: {g['missing_story']}" for g in self.report["gaps_between_edits"]])
+        wano = self.arcs["Wano"]
+        self.assertEqual("957–970", wano["missing_story"])
+        self.assertEqual([], wano["integrable"])
+        self.assertEqual([f"One Pace Wano {n}" for n in range(31, 40)], [u["release"] for u in wano["below_minimum_quality"]])
         self.assertEqual("1141–1155", self.arcs["Egghead"]["unedited_story"])
         # Both deleted Muhn Pace files stay listed as unavailable, with the One Pace edit that stands in for them.
         self.assertEqual(
@@ -31,6 +34,13 @@ class CoverageAuditChecks(unittest.TestCase):
         self.assertEqual("523–525", self.arcs["Fishman Island"]["missing_story"])
         # Whisky Peak has no English-dub fan edit at all, so it must not appear integrable.
         self.assertEqual([], self.arcs["Whisky Peak"]["integrable"])
+
+    def test_dubs_below_1080p_are_never_integrable(self):
+        for arc in self.report["arcs"]:
+            for unit in arc["integrable"]:
+                self.assertIn("1080p", unit["english_dub"], unit["release"])
+            for unit in arc["below_minimum_quality"]:
+                self.assertNotIn("1080p", unit["english_dub"], unit["release"])
 
     def test_filler_omitted_by_one_pace_is_not_missing(self):
         wano = self.arcs["Wano"]

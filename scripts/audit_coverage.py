@@ -119,7 +119,9 @@ def audit():
             unavailable_catalogue_edits=[f"{e['project']} {e['title']} ({e['file_id']})" for e in mine if not e["available"]],
             missing_story=label(missing), missing_count=len(missing), unedited_story=label(unedited),
             missing_one_pace_edits=missing_units, partial_one_pace_edits=partial_units,
-            integrable=[u for u in missing_units if u["english_dub"]],
+            # The catalogue minimum is an English dub of at least 1080p, so lower-quality dubs are not integrable.
+            integrable=[u for u in missing_units if "1080p" in u["english_dub"]],
+            below_minimum_quality=[u for u in missing_units + partial_units if u["english_dub"] and "1080p" not in u["english_dub"]],
             no_english_dub=[u for u in missing_units if not u["english_dub"]],
             status=("complete" if not missing_units and not unedited else "not included" if not mine else "incomplete")))
 
@@ -170,13 +172,16 @@ def markdown(report):
            "Status is judged per One Pace edit: *complete* means every One Pace story unit has an available catalogue edit "
            "covering all of its episodes; *partial* units (catalogue cut claims only some of the episodes) are listed but are "
            "usually the same story cut under a narrower episode mapping.", "",
-           "| Arc | Story episodes | Catalogue project(s) | Status | One Pace edits missing | English dub available for missing edits | Partial units | Story episodes no project has edited |",
+           "| Arc | Story episodes | Catalogue project(s) | Status | One Pace edits missing | 1080p English dub available for missing edits | Partial units | Story episodes no project has edited |",
            "| --- | --- | --- | --- | --- | --- | --- | --- |"]
     for a in report["arcs"]:
         def short(u):
             return u["release"].rsplit(" ", 1)[-1] if u["release"].rsplit(" ", 1)[-1].isdigit() else u["title"]
         missing = ", ".join(f"{short(u)} ({u['anime']})" for u in a["missing_one_pace_edits"]) or "—"
         dub = "; ".join(f"{short(u)}: {'/'.join(u['english_dub'])}" for u in a["integrable"]) or "—"
+        if a["below_minimum_quality"]:
+            dub += ("<br>Below 1080p, excluded: " + ", ".join(
+                f"{short(u)} ({'/'.join(u['english_dub'])})" for u in a["below_minimum_quality"]))
         if a["no_english_dub"]:
             dub += f"<br>No English dub: {', '.join(short(u) for u in a['no_english_dub'])}"
         partial = ", ".join(f"{short(u)} (unclaimed {u['uncovered']})" for u in a["partial_one_pace_edits"]) or "—"
@@ -205,7 +210,7 @@ def main():
     units = sum(len(a["missing_one_pace_edits"]) for a in report["arcs"])
     dub = sum(len(a["integrable"]) for a in report["arcs"])
     print(f"{report['catalogue_edits']} catalogue edits; {units} One Pace story units without an available edit, "
-          f"{dub} of them with an English dub.")
+          f"{dub} of them with a 1080p English dub.")
 
 
 if __name__ == "__main__":

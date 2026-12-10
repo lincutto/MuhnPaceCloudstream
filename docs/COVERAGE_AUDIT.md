@@ -46,7 +46,7 @@ Muhn Pace and One Pace number Wano edits identically: Muhn Pace Wano 16 correspo
 Cloudstream orders seasons by number, and no number fits between Whole Cake Island (14) and Wano (15). The owner chose these changes:
 
 - **Season 15 becomes *Reverie Arc*. Wano moves to season 16.**
-- **Wano positions equal Wano edit numbers:** One Pace 1–4, Muhn Pace 5–30, One Pace 31–63 and Muhn Pace 72–95. Positions 64–71 stay free because Muhn Pace's numbering resumes at 72.
+- **Wano positions equal Wano edit numbers:** One Pace 1–4, Muhn Pace 5–30, One Pace 40–63 and Muhn Pace 72–95. Positions 31–39 stay free for a future 1080p dub, and 64–71 stay free because Muhn Pace's numbering resumes at 72.
 
 Cloudstream keys resume history on season and episode position, so saved Wano progress from v8 will not line up after this update. Cloudstream may show stale v8 progress from Wano positions 1–3 on Reverie 1–3.
 
@@ -65,61 +65,56 @@ Both replacements have one AAC track tagged und. Whisper identified spoken Engli
 
 The provider shows a replacement only while the Muhn Pace file it stands in for is absent from the live Pixeldrain list (`ExpansionMetadata.replacedMuhnPaceFiles`). If Muhn Pace re-uploads either file under the same id, the Muhn Pace edit returns and the One Pace edit is hidden, so the story is never listed twice. Saved progress on the old Muhn Pace Wano 71 position does not carry over to Wano 63.
 
-### 2. Middle of Wano: 957–1033 (fixed on this branch)
+### 2. Middle of Wano: 957–1033 (mostly fixed on this branch)
 
-Muhn Pace never published Wano 31–67, and Wano 68–70 are listed but deleted. One Pace Wano 31–62 now fill the whole stretch at their own One Pace positions, so Wano reads 1–30, 31–62, 63 and 72–95 with no gap between consecutive edits. The only story episodes not covered between 957 and 1036 are 1029–1030, the recap episodes One Pace leaves out.
+Muhn Pace never published Wano 31–67, and Wano 68–70 are listed but deleted. One Pace Wano 40–62 now fill 971–1034 at their own One Pace positions, so Wano reads 1–30, 40–62, 63 and 72–95. The only story episodes not covered between 957 and 1036 are 957–970 and the two recap episodes One Pace leaves out, 1029–1030.
 
-| Wano | Edit | Original episodes | Pixeldrain file | Quality |
-| --- | --- | --- | --- | --- |
-| 31 | Big News | 957 | `dtLNSmBs` | 720p |
-| 32 | Ultimate | 958 | `rDmi21jD` | 720p |
-| 33 | The Designated Port | 959–960 | `Y4Apixyb` | 720p |
-| 34 | The Day of the Mountain God | 960–961 | `mNorEiRN` | 720p |
-| 35 | Daimyo and Retainers | 961–963 | `FqbbU52H` | 720p |
-| 36 | Oden's Adventure | 963–964 | `r6yWNGqb` | 720p |
-| 37 | Roger and Whitebeard | 964–967 | `dze4zHDM` | 720p |
-| 38 | Roger's Adventure | 967–968 | `4XnsxJEa` | 720p |
-| 39 | Fool of a Lord | 969–971 | `haJqw8yQ` | 720p |
-| 40 | Oden Was Meant to Boil | 971–975 | `Usn4fXut` | 1080p |
-| 41 | The Kozuki Clan | 975–977 | `Ug3nkXdy` | 1080p |
-| 42 | Kin'emon's Clever Ruse | 978–980 | `wDkXF1Ay` | 1080p |
-| 43 | The Party's Off!!! | 981–982 | `vr8153Sz` | 1080p |
-| 44 | A Family Matter | 983–985 | `ovDSCWQN` | 1080p |
-| 45 | Fighting Music | 985–988 | `gsdV8Bzf` | 1080p |
-| 46 | Thunder | 988–991 | `U6ZyPaSP` | 1080p |
-| 47 | My Bible | 991–994 | `ecBQqq6n` | 1080p |
-| 48 | Retainers of Glory | 994–997 | `yrnbGExM` | 1080p |
-| 49 | I Can't Imagine Losing | 997–1000 | `VFBFwoVK` | 1080p |
-| 50 | Army of One | 1000–1003 | `r27ZyQk6` | 1080p |
-| 51 | Remnants | 1003–1006 | `pGypGGA8` | 1080p |
-| 52 | A Kunoichi's Oath | 1006–1009 | `aKUp22bQ` | 1080p |
-| 53 | Flame Clouds | 1009–1011 | `pbCbveKU` | 1080p |
-| 54 | The Sake I Brewed To Drink With You | 1012–1014 | `AzaAjTrS` | 1080p |
-| 55 | Straw Hat Luffy | 1015 | `xqVMHPPz` | 1080p |
-| 56 | Battle of Monsters on Onigashima | 1016–1017 | `oS3oLTc1` | 1080p |
-| 57 | Millet Dumplings | 1018–1020 | `ZnL4vfwQ` | 1080p |
-| 58 | The Honorable Hyogoro "the Flower" | 1020–1022 | `sNKZ6zXX` | 1080p |
-| 59 | Leader of the Mt. Atama Thieves, Ashura Doji | 1023–1025 | `BJdEfhTA` | 1080p |
-| 60 | Conqueror's Haki | 1025–1028 | `4DUKwnsi` | 1080p |
-| 61 | The Sweet Bean Code | 1028, 1031–1032 | `xPKYVsvY` | 1080p |
-| 62 | Anarchy in the BM (Big Mom) | 1032–1034 | `TUDvhULR` | 1080p |
+| Wano | Edit | Original episodes | Pixeldrain file |
+| --- | --- | --- | --- |
+| 40 | Oden Was Meant to Boil | 971–975 | `Usn4fXut` |
+| 41 | The Kozuki Clan | 975–977 | `Ug3nkXdy` |
+| 42 | Kin'emon's Clever Ruse | 978–980 | `wDkXF1Ay` |
+| 43 | The Party's Off!!! | 981–982 | `vr8153Sz` |
+| 44 | A Family Matter | 983–985 | `ovDSCWQN` |
+| 45 | Fighting Music | 985–988 | `gsdV8Bzf` |
+| 46 | Thunder | 988–991 | `U6ZyPaSP` |
+| 47 | My Bible | 991–994 | `ecBQqq6n` |
+| 48 | Retainers of Glory | 994–997 | `yrnbGExM` |
+| 49 | I Can't Imagine Losing | 997–1000 | `VFBFwoVK` |
+| 50 | Army of One | 1000–1003 | `r27ZyQk6` |
+| 51 | Remnants | 1003–1006 | `pGypGGA8` |
+| 52 | A Kunoichi's Oath | 1006–1009 | `aKUp22bQ` |
+| 53 | Flame Clouds | 1009–1011 | `pbCbveKU` |
+| 54 | The Sake I Brewed To Drink With You | 1012–1014 | `AzaAjTrS` |
+| 55 | Straw Hat Luffy | 1015 | `xqVMHPPz` |
+| 56 | Battle of Monsters on Onigashima | 1016–1017 | `oS3oLTc1` |
+| 57 | Millet Dumplings | 1018–1020 | `ZnL4vfwQ` |
+| 58 | The Honorable Hyogoro "the Flower" | 1020–1022 | `sNKZ6zXX` |
+| 59 | Leader of the Mt. Atama Thieves, Ashura Doji | 1023–1025 | `BJdEfhTA` |
+| 60 | Conqueror's Haki | 1025–1028 | `4DUKwnsi` |
+| 61 | The Sweet Bean Code | 1028, 1031–1032 | `xPKYVsvY` |
+| 62 | Anarchy in the BM (Big Mom) | 1032–1034 | `TUDvhULR` |
 
-Every file is the English-dub release listed on onepace.net, in the `[909-1057] Wano [En Dub][1080p]` Pixeldrain list (`NADiYYhV`). Wano 31–39 exist **only as 720p** dubs, so they play at 720p. Each file is live, an MP4 with one video and one AAC track, and its SHA-256 matches the list's published hash. Spoken English was found by Whisper in at least two 25 s passages per file at 0.9 or higher, and no file had Japanese dialogue. Wano 41 has an inserted Japanese song in one passage, and the quieter battle passages in several files returned no speech, so each was sampled at more points. Each edit has its own still, none a near-duplicate of any other still, and its synopsis is original text written from the episode summaries.
+Every file is the English-dub release listed on onepace.net, in the `[909-1057] Wano [En Dub][1080p]` Pixeldrain list (`NADiYYhV`). Each is live, a 1080p MP4 with one video and one AAC track, and its SHA-256 matches the list's published hash. Whisper found spoken English in at least two 25 s passages per file at 0.9 or higher, and no file had Japanese dialogue. Wano 41 has an inserted Japanese song in one passage, and the quieter battle passages in several files returned no speech, so each was sampled at more points. Each edit has its own still, none a near-duplicate of any other still, and its synopsis is original text written from the episode summaries.
 
-### 3. Arc openings and endings, where One Pace already had a dub
+**The remaining gap, 957–970, stays open on purpose.** One Pace Wano 31–39 (`dtLNSmBs`, `rDmi21jD`, `Y4Apixyb`, `mNorEiRN`, `FqbbU52H`, `r6yWNGqb`, `dze4zHDM`, `4XnsxJEa`, `haJqw8yQ`) were verified as English dubs but exist only at 720p. The catalogue minimum is an English dub of at least 1080p, so they were removed and the generator, the catalogue and the playback adapter now reject any file below it.
+
+### 3. Arc openings and endings, where One Pace already had a 1080p dub
+
+Only 1080p English dubs qualify. Rows marked *excluded* have a One Pace dub below 1080p.
 
 | Arc | Missing original episodes | One Pace English dub |
 | --- | --- | --- |
 | Enies Lobby | 263–278 | Enies Lobby 01–10, 1080p |
-| Enies Lobby | 308–312 | Enies Lobby 23 (partial) and 24–25, 720p |
+| Enies Lobby | 308–312 | Enies Lobby 23 (partial) and 24–25, 720p only: *excluded* |
 | Post-Enies Lobby | 313–322 | Post-Enies Lobby 01–04, 1080p (Muhn Pace 01–03 are deleted) |
-| Post-War | 490–509 | Post-War 01–06, 720p |
-| Return to Sabaody | 517–522 | Return to Sabaody 01–03, 720p |
+| Post-War | 490–509 | Post-War 01–06, 720p only: *excluded* |
+| Return to Sabaody | 517–522 | Return to Sabaody 01–03, 720p only: *excluded* |
 | Fish-Man Island | 523–525 | Fishman Island 01–02, 1080p (Muhn Pace 01–02 are deleted) |
 
 ### 4. Before Enies Lobby: episodes 1–262
 
-The catalogue starts at Enies Lobby. One Pace has English dubs for every arc from Romance Dawn to Water Seven, including the side stories *Gaimon*, *Buggy's Crew*, *Koby-Meppo* and *Daddy the Father*. Jaya, most of Skypiea, Long Ring Long Land, Water Seven and most of Alabasta are 720p only. **Whisky Peak (64–67) has no One Pace English dub.** Other projects were not researched for it.
+The catalogue starts at Enies Lobby. One Pace has English dubs for every arc from Romance Dawn to Water Seven, including the side stories *Gaimon*, *Buggy's Crew*, *Koby-Meppo* and *Daddy the Father*. The audit counts 87 One Pace story units with a 1080p dub, including most of Romance Dawn through Drum Island, 12 of Skypiea and 7 of Alabasta. Jaya, Water Seven, *Koby-Meppo*, 13 of Skypiea, 14 of Alabasta and 6 of Long Ring Long Land are 720p only and are *excluded*. **Whisky Peak (64–67) has no One Pace English dub at any quality.** Other projects were not researched for it.
 
 ### 5. No fan edit exists
 

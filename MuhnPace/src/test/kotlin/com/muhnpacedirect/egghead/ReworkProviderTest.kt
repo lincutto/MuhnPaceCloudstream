@@ -3,6 +3,7 @@ package com.muhnpacedirect.egghead
 import com.lagradost.cloudstream3.APIHolder
 import com.lagradost.cloudstream3.MainPageRequest
 import com.lagradost.cloudstream3.utils.ExtractorLink
+import com.lagradost.cloudstream3.utils.Qualities
 import com.lagradost.cloudstream3.utils.ExtractorLinkType
 import com.muhnpacedirect.EditResearchRegistry
 import com.muhnpacedirect.MuhnPaceProvider
@@ -20,7 +21,7 @@ import java.io.IOException
 class ReworkProviderTest {
     private val first = ExpansionMetadata.egghead.first()
     // Offline transport fixtures only. No fixture file is registered in the shipped provider.
-    private val file = ApprovedFile(SourceType.ONE_PACE, "testFixture", "a".repeat(64), setOf("en"), first.originalEpisodes)
+    private val file = ApprovedFile(SourceType.ONE_PACE, "testFixture", "a".repeat(64), setOf("en"), first.originalEpisodes, 1080)
 
     private fun resource(name: String) = javaClass.getResourceAsStream("/$name")!!.bufferedReader().use { it.readText() }
 
@@ -41,7 +42,7 @@ class ReworkProviderTest {
             val api = APIHolder.getApiFromNameNull("Muhn Pace Rework (by lincutto)") as ReworkProvider
             assertEquals(plugin.filename, api.sourcePlugin)
             assertEquals("https://pixeldrain.dev/muhnpace/one-piece", api.seriesUrl)
-            assertEquals(342, api.savedSeries().episodes.size)
+            assertEquals(333, api.savedSeries().episodes.size)
             val oldUrl = "https://pixeldrain.com/muhnpace/one-piece"
             assertEquals(oldUrl, api.seriesFromFiles(oldUrl, savedFiles)!!.uniqueUrl)
             for (host in listOf("pixeldrain.dev", "pixeldrain.com")) {
@@ -78,7 +79,9 @@ class ReworkProviderTest {
         }
         assertEquals(catalogue.availableEpisodes.map { it.key }.toSet(), reviewedReleases.keys)
         assertEquals(30, reviewedEggheadReleases.values.map { it.file.id }.toSet().size)
-        assertEquals(71, reviewedReleases.values.map { it.file.id }.toSet().size)
+        assertEquals(62, reviewedReleases.values.map { it.file.id }.toSet().size)
+        // The catalogue minimum: every reviewed file is an English dub of at least 1080p.
+        assertTrue(reviewedReleases.values.all { it.file.quality >= MIN_QUALITY && it.file.audioTracks == setOf("en") })
     }
 
     @Test
@@ -87,12 +90,17 @@ class ReworkProviderTest {
         val partial = file.copy(type = SourceType.ORIGINAL, originalEpisodes = listOf(1086))
         val japanese = file.copy(audioTracks = setOf("ja"))
         val dual = file.copy(audioTracks = setOf("ja", "en"))
+        val lowRes = file.copy(quality = 720)
+        val unknownRes = file.copy(quality = Qualities.Unknown.value)
         val third = ExpansionMetadata.egghead[2]
-        val catalogue = ExpansionCatalogue(mapOf(first.key to (sources + listOf(partial, japanese, dual)),
+        val catalogue = ExpansionCatalogue(mapOf(first.key to (sources + listOf(partial, japanese, dual, lowRes, unknownRes)),
             third.key to listOf(file.copy(originalEpisodes = third.originalEpisodes))))
         assertEquals(SourceType.entries, catalogue.choices(first).map { it.type })
         assertEquals(listOf(first, third), catalogue.availableEpisodes)
         assertTrue(ExpansionCatalogue(mapOf("17/2" to sources)).choices(first).isEmpty())
+        // A file below 1080p never becomes a choice, and the adapter refuses it even if one were passed in.
+        assertTrue(ExpansionCatalogue(mapOf(first.key to listOf(lowRes, unknownRes))).choices(first).isEmpty())
+        assertNull(runBlocking { PixeldrainDubAdapter { _, _ -> error("no request for a sub-1080p file") }.resolve(lowRes, "t") })
     }
 
     private fun info(source: ApprovedFile = file) = JSONObject().put("success", true).put("id", source.id).put("hash_sha256", source.sha256)
@@ -207,7 +215,7 @@ class ReworkProviderTest {
         assertEquals(before.map { it.getString("file_id") }.sorted(), EditResearchRegistry.entries.map { it.fileId }.sorted())
         assertEquals(273, legacy.size)
         assertEquals(retained.map { it.getString("file_id") }, legacy.map { it.data.substringAfterLast('/') })
-        assertEquals(342, result.episodes.size)
+        assertEquals(333, result.episodes.size)
         assertEquals(result.episodes.sortedWith(compareBy({ it.season }, { it.episode })), result.episodes)
         assertTrue(legacy.none { it.season == 15 })
         assertEquals((5..30).toList() + (71..95), legacy.filter { it.season == 16 }.map { it.episode })
@@ -283,7 +291,7 @@ class ReworkProviderTest {
         val expected = resource("wano-reviewed-titles.tsv").trimEnd().lines().drop(1)
         assertEquals(51, expected.size)
         assertEquals((5..30).toList() + (71..95), rows.map { it.episode })
-        assertEquals((1..4).toList() + (31..62), (wano - rows.toSet()).map { it.episode })
+        assertEquals((1..4).toList() + (40..62), (wano - rows.toSet()).map { it.episode })
         assertEquals(expected, rows.map { "${it.data.substringAfterLast('/')}\t${it.name}" })
     }
 
@@ -383,7 +391,7 @@ class ReworkProviderTest {
         for (id in listOf("6dQ6oqti", "8ZxdEP7k")) {
             assertEquals("One Piece", result.episodes.single { it.data.endsWith("/$id") }.name)
         }
-        assertEquals(342, result.episodes.size)
+        assertEquals(333, result.episodes.size)
     }
 
     @Test
@@ -423,36 +431,36 @@ class ReworkProviderTest {
     }
 
     @Test
-    fun onePaceWano31To62FillTheMiddleOfWanoAtTheirOwnNumbers() = runBlocking {
+    fun onePaceWano40To62FillTheMiddleOfWanoAtTheirOwnNumbers() = runBlocking {
         val provider = ReworkProvider()
         val episodes = provider.savedSeries().episodes
-        val middle = episodes.filter { it.season == 16 && it.episode!! in 31..62 }
-        assertEquals((31..62).toList(), middle.map { it.episode })
+        val middle = episodes.filter { it.season == 16 && it.episode!! in 40..62 }
+        assertEquals((40..62).toList(), middle.map { it.episode })
         assertTrue(middle.all { it.data.startsWith("${provider.seriesUrl}/16/") })
         val releases = middle.map { reviewedGapFillReleases.getValue("16/${it.episode}") }
-        assertEquals(32, releases.map { it.file.id }.toSet().size)
-        assertEquals(32, middle.map { it.description }.toSet().size)
-        assertEquals(32, middle.map { it.posterUrl }.toSet().size)
+        assertEquals(23, releases.map { it.file.id }.toSet().size)
+        assertEquals(23, middle.map { it.description }.toSet().size)
+        assertEquals(23, middle.map { it.posterUrl }.toSet().size)
         for ((ep, release) in middle.zip(releases)) {
             assertEquals(SourceType.ONE_PACE, release.file.type)
             assertEquals(setOf("en"), release.file.audioTracks)
-            assertEquals(if (ep.episode!! <= 39) 720 else 1080, release.file.quality)
+            assertEquals(1080, release.file.quality)
             assertEquals("${gapFillArtwork(WANO_MIDDLE_STILLS)}/${release.file.id}.jpg", ep.posterUrl)
             assertEquals(release.synopsis, ep.description)
             assertTrue(release.releaseName.startsWith("One Pace Wano ${ep.episode} - "))
             assertTrue(release.releaseName.endsWith(ep.name!!.substringBefore(" • ")))
         }
-        assertEquals("Big News • Episode 957", middle.first().name)
+        assertEquals("Oden Was Meant to Boil • Episodes 971–975", middle.first().name)
         assertEquals("Anarchy in the BM (Big Mom) • Episodes 1032–1034", middle.last().name)
         assertEquals("The Honorable Hyogoro \"the Flower\" • Episodes 1020–1022", middle.single { it.episode == 58 }.name)
         assertEquals("The Sweet Bean Code • Episodes 1028, 1031–1032", middle.single { it.episode == 61 }.name)
-        // Muhn Pace Wano 30 (955–956) now flows into 957, and 62 (1032–1034) into The Ham (1034–1036).
+        // Wano 62 (1032–1034) flows into The Ham (1034–1036). Wano 31–39 (957–971) are 720p-only and stay out.
         val covered = middle.flatMap { reviewedGapFillReleases.getValue("16/${it.episode}").file.originalEpisodes }.toSet()
         // 1029–1030 are the recap episodes One Pace leaves out.
-        assertEquals((957..1034).toSet() - setOf(1029, 1030), covered)
-        // With the fixture's Muhn Pace Wano 71 still listed, Wano reads 1–30, 31–62 and 71–95 with no number twice.
+        assertEquals((971..1034).toSet() - setOf(1029, 1030), covered)
+        // With the fixture's Muhn Pace Wano 71 still listed, Wano reads 1–30, 40–62 and 71–95 with no number twice.
         val wano = episodes.filter { it.season == 16 }
-        assertEquals((1..30).toList() + (31..62) + (71..95), wano.map { it.episode })
+        assertEquals((1..30).toList() + (40..62) + (71..95), wano.map { it.episode })
         assertEquals(wano.size, wano.map { it.episode }.toSet().size)
     }
 
@@ -468,7 +476,7 @@ class ReworkProviderTest {
             JSONArray((0 until rows.length()).map(rows::getJSONObject).filter { it.getString("id") !in gone })
         }
         val episodes = provider.savedSeries(live).episodes
-        assertEquals(342, episodes.size)
+        assertEquals(333, episodes.size)
         assertEquals(full.filterNot { it.data.substringAfterLast('/') in gone }, episodes.filterNot { it.data in fillRoutes })
         assertEquals(episodes.sortedWith(compareBy({ it.season }, { it.episode })), episodes)
         val fishMan = episodes.single { it.data == "${provider.seriesUrl}/9/1" }
@@ -488,7 +496,7 @@ class ReworkProviderTest {
         }
         // Viewing order: Fish-Man Island 03 opens season 9; The Ham follows One Pace Wano 62 and precedes Muhn Pace Wano 72.
         val wano = episodes.filter { it.season == 16 }.map { it.episode }
-        assertEquals((1..30).toList() + (31..62) + 63 + (72..95), wano)
+        assertEquals((1..30).toList() + (40..62) + 63 + (72..95), wano)
         assertEquals(1, episodes.filter { it.season == 9 }.minOf { it.episode!! })
     }
 
@@ -517,8 +525,7 @@ class ReworkProviderTest {
             assertEquals(url, link.url)
             assertEquals(ExtractorLinkType.VIDEO, link.type)
             assertEquals("${story.preferred.label} • English dub", link.name)
-            // One Pace has no 1080p dub for Wano 31–39, so those play the 720p file.
-            assertEquals(if (story.season == 16 && story.number in 31..39) 720 else 1080, link.quality)
+            assertEquals(1080, link.quality)
             assertTrue(link.headers.isEmpty())
             assertTrue(link.referer.isEmpty())
         }
