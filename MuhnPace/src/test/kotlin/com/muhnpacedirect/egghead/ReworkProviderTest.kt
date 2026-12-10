@@ -41,7 +41,7 @@ class ReworkProviderTest {
             val api = APIHolder.getApiFromNameNull("Muhn Pace Rework (by lincutto)") as ReworkProvider
             assertEquals(plugin.filename, api.sourcePlugin)
             assertEquals("https://pixeldrain.dev/muhnpace/one-piece", api.seriesUrl)
-            assertEquals(310, api.savedSeries().episodes.size)
+            assertEquals(342, api.savedSeries().episodes.size)
             val oldUrl = "https://pixeldrain.com/muhnpace/one-piece"
             assertEquals(oldUrl, api.seriesFromFiles(oldUrl, savedFiles)!!.uniqueUrl)
             for (host in listOf("pixeldrain.dev", "pixeldrain.com")) {
@@ -78,7 +78,7 @@ class ReworkProviderTest {
         }
         assertEquals(catalogue.availableEpisodes.map { it.key }.toSet(), reviewedReleases.keys)
         assertEquals(30, reviewedEggheadReleases.values.map { it.file.id }.toSet().size)
-        assertEquals(39, reviewedReleases.values.map { it.file.id }.toSet().size)
+        assertEquals(71, reviewedReleases.values.map { it.file.id }.toSet().size)
     }
 
     @Test
@@ -207,7 +207,7 @@ class ReworkProviderTest {
         assertEquals(before.map { it.getString("file_id") }.sorted(), EditResearchRegistry.entries.map { it.fileId }.sorted())
         assertEquals(273, legacy.size)
         assertEquals(retained.map { it.getString("file_id") }, legacy.map { it.data.substringAfterLast('/') })
-        assertEquals(310, result.episodes.size)
+        assertEquals(342, result.episodes.size)
         assertEquals(result.episodes.sortedWith(compareBy({ it.season }, { it.episode })), result.episodes)
         assertTrue(legacy.none { it.season == 15 })
         assertEquals((5..30).toList() + (71..95), legacy.filter { it.season == 16 }.map { it.episode })
@@ -283,7 +283,7 @@ class ReworkProviderTest {
         val expected = resource("wano-reviewed-titles.tsv").trimEnd().lines().drop(1)
         assertEquals(51, expected.size)
         assertEquals((5..30).toList() + (71..95), rows.map { it.episode })
-        assertEquals((1..4).toList(), (wano - rows.toSet()).map { it.episode })
+        assertEquals((1..4).toList() + (31..62), (wano - rows.toSet()).map { it.episode })
         assertEquals(expected, rows.map { "${it.data.substringAfterLast('/')}\t${it.name}" })
     }
 
@@ -383,14 +383,14 @@ class ReworkProviderTest {
         for (id in listOf("6dQ6oqti", "8ZxdEP7k")) {
             assertEquals("One Piece", result.episodes.single { it.data.endsWith("/$id") }.name)
         }
-        assertEquals(310, result.episodes.size)
+        assertEquals(342, result.episodes.size)
     }
 
     @Test
     fun reverieAndOpeningWanoFillTheGapBetweenWholeCakeAndMuhnPaceWano05() = runBlocking {
         val provider = ReworkProvider()
         val episodes = provider.savedSeries().episodes
-        val fills = episodes.filter { it.season in 15..16 && it.data.startsWith("${provider.seriesUrl}/") }
+        val fills = episodes.filter { (it.season == 15 || (it.season == 16 && it.episode!! <= 4)) && it.data.startsWith("${provider.seriesUrl}/") }
         assertEquals(listOf(
             "The Fifth Emperor • Episodes 878–880",
             "A Beautiful World • Episodes 881–885",
@@ -423,6 +423,40 @@ class ReworkProviderTest {
     }
 
     @Test
+    fun onePaceWano31To62FillTheMiddleOfWanoAtTheirOwnNumbers() = runBlocking {
+        val provider = ReworkProvider()
+        val episodes = provider.savedSeries().episodes
+        val middle = episodes.filter { it.season == 16 && it.episode!! in 31..62 }
+        assertEquals((31..62).toList(), middle.map { it.episode })
+        assertTrue(middle.all { it.data.startsWith("${provider.seriesUrl}/16/") })
+        val releases = middle.map { reviewedGapFillReleases.getValue("16/${it.episode}") }
+        assertEquals(32, releases.map { it.file.id }.toSet().size)
+        assertEquals(32, middle.map { it.description }.toSet().size)
+        assertEquals(32, middle.map { it.posterUrl }.toSet().size)
+        for ((ep, release) in middle.zip(releases)) {
+            assertEquals(SourceType.ONE_PACE, release.file.type)
+            assertEquals(setOf("en"), release.file.audioTracks)
+            assertEquals(if (ep.episode!! <= 39) 720 else 1080, release.file.quality)
+            assertEquals("${gapFillArtwork(WANO_MIDDLE_STILLS)}/${release.file.id}.jpg", ep.posterUrl)
+            assertEquals(release.synopsis, ep.description)
+            assertTrue(release.releaseName.startsWith("One Pace Wano ${ep.episode} - "))
+            assertTrue(release.releaseName.endsWith(ep.name!!.substringBefore(" • ")))
+        }
+        assertEquals("Big News • Episode 957", middle.first().name)
+        assertEquals("Anarchy in the BM (Big Mom) • Episodes 1032–1034", middle.last().name)
+        assertEquals("The Honorable Hyogoro \"the Flower\" • Episodes 1020–1022", middle.single { it.episode == 58 }.name)
+        assertEquals("The Sweet Bean Code • Episodes 1028, 1031–1032", middle.single { it.episode == 61 }.name)
+        // Muhn Pace Wano 30 (955–956) now flows into 957, and 62 (1032–1034) into The Ham (1034–1036).
+        val covered = middle.flatMap { reviewedGapFillReleases.getValue("16/${it.episode}").file.originalEpisodes }.toSet()
+        // 1029–1030 are the recap episodes One Pace leaves out.
+        assertEquals((957..1034).toSet() - setOf(1029, 1030), covered)
+        // With the fixture's Muhn Pace Wano 71 still listed, Wano reads 1–30, 31–62 and 71–95 with no number twice.
+        val wano = episodes.filter { it.season == 16 }
+        assertEquals((1..30).toList() + (31..62) + (71..95), wano.map { it.episode })
+        assertEquals(wano.size, wano.map { it.episode }.toSet().size)
+    }
+
+    @Test
     fun deletedMuhnPaceEditsAreReplacedByOnePaceOnlyWhileTheirFilesAreGone() = runBlocking {
         val provider = ReworkProvider()
         val full = provider.savedSeries().episodes
@@ -434,7 +468,7 @@ class ReworkProviderTest {
             JSONArray((0 until rows.length()).map(rows::getJSONObject).filter { it.getString("id") !in gone })
         }
         val episodes = provider.savedSeries(live).episodes
-        assertEquals(310, episodes.size)
+        assertEquals(342, episodes.size)
         assertEquals(full.filterNot { it.data.substringAfterLast('/') in gone }, episodes.filterNot { it.data in fillRoutes })
         assertEquals(episodes.sortedWith(compareBy({ it.season }, { it.episode })), episodes)
         val fishMan = episodes.single { it.data == "${provider.seriesUrl}/9/1" }
@@ -452,9 +486,9 @@ class ReworkProviderTest {
             assertEquals("${gapFillArtwork(REPLACEMENT_STILLS)}/$id.jpg", ep.posterUrl)
             assertEquals(release.synopsis, ep.description)
         }
-        // Viewing order: Fish-Man Island 03 opens season 9; The Ham follows Muhn Pace Wano 30 and precedes Wano 72.
+        // Viewing order: Fish-Man Island 03 opens season 9; The Ham follows One Pace Wano 62 and precedes Muhn Pace Wano 72.
         val wano = episodes.filter { it.season == 16 }.map { it.episode }
-        assertEquals((1..30).toList() + 63 + (72..95), wano)
+        assertEquals((1..30).toList() + (31..62) + 63 + (72..95), wano)
         assertEquals(1, episodes.filter { it.season == 9 }.minOf { it.episode!! })
     }
 
@@ -483,7 +517,8 @@ class ReworkProviderTest {
             assertEquals(url, link.url)
             assertEquals(ExtractorLinkType.VIDEO, link.type)
             assertEquals("${story.preferred.label} • English dub", link.name)
-            assertEquals(1080, link.quality)
+            // One Pace has no 1080p dub for Wano 31–39, so those play the 720p file.
+            assertEquals(if (story.season == 16 && story.number in 31..39) 720 else 1080, link.quality)
             assertTrue(link.headers.isEmpty())
             assertTrue(link.referer.isEmpty())
         }
@@ -495,3 +530,4 @@ class ReworkProviderTest {
 
 private const val REVERIE_WANO_STILLS = "71818398402ecd6d3a3e6b8eef38fc7e787d8194"
 private const val REPLACEMENT_STILLS = "edcbb63f605fd063160715b7fbb13825ccbd1d09"
+private const val WANO_MIDDLE_STILLS = "7dd9c0f922dd9fb54ab9f78b8cf4cf13a3df0e0a"

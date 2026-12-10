@@ -45,6 +45,7 @@ internal object ExpansionMetadata {
         ExpansionEpisode(season, number, title, originals.toList(), SourceType.ONE_PACE)
 
     // Story Muhn Pace never released, or whose Muhn Pace file is gone. Coverage from onepace.net/en/watch.
+    // One Pace Wano 31–62 (957–1034) fill the stretch Muhn Pace never released, between its Wano 30 and 72.
     // Fishman Island 03 replaces deleted Muhn Pace Fish-Man Island 03 (A7NRZuaf) in the slot it owned.
     // Wano positions equal edit numbers: 01–04 sit before Muhn Pace Wano 05, and 63 replaces the deleted
     // Muhn Pace Wano 71 (8ZxdEP7k, also 1034–1036). A live Muhn Pace edit in the same slot still wins.
@@ -57,6 +58,38 @@ internal object ExpansionMetadata {
         onePace(WANO_SEASON, 2, "Seppuku", 892, 893, 894),
         onePace(WANO_SEASON, 3, "Amigasa Village", 894, 897),
         onePace(WANO_SEASON, 4, "Tsuru Returns the Favor", 898, 899),
+        onePace(WANO_SEASON, 31, "Big News", 957),
+        onePace(WANO_SEASON, 32, "Ultimate", 958),
+        onePace(WANO_SEASON, 33, "The Designated Port", 959, 960),
+        onePace(WANO_SEASON, 34, "The Day of the Mountain God", 960, 961),
+        onePace(WANO_SEASON, 35, "Daimyo and Retainers", 961, 962, 963),
+        onePace(WANO_SEASON, 36, "Oden's Adventure", 963, 964),
+        onePace(WANO_SEASON, 37, "Roger and Whitebeard", 964, 965, 966, 967),
+        onePace(WANO_SEASON, 38, "Roger's Adventure", 967, 968),
+        onePace(WANO_SEASON, 39, "Fool of a Lord", 969, 970, 971),
+        onePace(WANO_SEASON, 40, "Oden Was Meant to Boil", 971, 972, 973, 974, 975),
+        onePace(WANO_SEASON, 41, "The Kozuki Clan", 975, 976, 977),
+        onePace(WANO_SEASON, 42, "Kin'emon's Clever Ruse", 978, 979, 980),
+        onePace(WANO_SEASON, 43, "The Party's Off!!!", 981, 982),
+        onePace(WANO_SEASON, 44, "A Family Matter", 983, 984, 985),
+        onePace(WANO_SEASON, 45, "Fighting Music", 985, 986, 987, 988),
+        onePace(WANO_SEASON, 46, "Thunder", 988, 989, 990, 991),
+        onePace(WANO_SEASON, 47, "My Bible", 991, 992, 993, 994),
+        onePace(WANO_SEASON, 48, "Retainers of Glory", 994, 995, 996, 997),
+        onePace(WANO_SEASON, 49, "I Can't Imagine Losing", 997, 998, 999, 1000),
+        onePace(WANO_SEASON, 50, "Army of One", 1000, 1001, 1002, 1003),
+        onePace(WANO_SEASON, 51, "Remnants", 1003, 1004, 1005, 1006),
+        onePace(WANO_SEASON, 52, "A Kunoichi's Oath", 1006, 1007, 1008, 1009),
+        onePace(WANO_SEASON, 53, "Flame Clouds", 1009, 1010, 1011),
+        onePace(WANO_SEASON, 54, "The Sake I Brewed To Drink With You", 1012, 1013, 1014),
+        onePace(WANO_SEASON, 55, "Straw Hat Luffy", 1015),
+        onePace(WANO_SEASON, 56, "Battle of Monsters on Onigashima", 1016, 1017),
+        onePace(WANO_SEASON, 57, "Millet Dumplings", 1018, 1019, 1020),
+        onePace(WANO_SEASON, 58, "The Honorable Hyogoro \"the Flower\"", 1020, 1021, 1022),
+        onePace(WANO_SEASON, 59, "Leader of the Mt. Atama Thieves, Ashura Doji", 1023, 1024, 1025),
+        onePace(WANO_SEASON, 60, "Conqueror's Haki", 1025, 1026, 1027, 1028),
+        onePace(WANO_SEASON, 61, "The Sweet Bean Code", 1028, 1031, 1032),
+        onePace(WANO_SEASON, 62, "Anarchy in the BM (Big Mom)", 1032, 1033, 1034),
         onePace(WANO_SEASON, 63, "The Ham", 1034, 1035, 1036),
     )
 

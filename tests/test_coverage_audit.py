@@ -17,8 +17,10 @@ class CoverageAuditChecks(unittest.TestCase):
             self.assertNotIn(f"One Pace Wano {number:02}", wano_missing)
 
     def test_known_gaps_stay_visible(self):
-        self.assertEqual(["Muhn Pace Enma → One Pace The Ham: 957–1028, 1031–1033"],
-                         [f"{g['after']} → {g['before']}: {g['missing_story']}" for g in self.report["gaps_between_edits"]])
+        # One Pace Wano 31–62 closed the 957–1033 stretch, so no consecutive edits in any arc skip story episodes.
+        self.assertEqual([], [f"{g['after']} → {g['before']}: {g['missing_story']}" for g in self.report["gaps_between_edits"]])
+        self.assertEqual("complete", self.arcs["Wano"]["status"])
+        self.assertEqual("—", self.arcs["Wano"]["missing_story"])
         self.assertEqual("1141–1155", self.arcs["Egghead"]["unedited_story"])
         # Both deleted Muhn Pace files stay listed as unavailable, with the One Pace edit that stands in for them.
         self.assertEqual(
